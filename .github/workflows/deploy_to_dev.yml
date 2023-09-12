@@ -1,0 +1,26 @@
+name: deploy_to_dev
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+
+  deploy_to_dev:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v3
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v2
+
+      - name: Run Unit Tests
+        run: ./run-unit-tests.sh
+
+      - name: Run Integration Tests
+        run: ./run-integration-tests.sh
+
+      - name: Build Docker Image
+        run: docker build -t genes .
