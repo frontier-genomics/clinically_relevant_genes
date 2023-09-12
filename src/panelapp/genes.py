@@ -1,3 +1,4 @@
+import re
 import requests
 from . config import Config
 
@@ -17,7 +18,22 @@ class GeneDto:
         location = grch_data.get('location')
         mode = json.get('mode_of_inheritance')
         return GeneDto(id,name, location, mode)
-    
+
+class GeneFilter:
+
+    def __init__(self, filters):
+        self.filters = filters
+
+    def filter(self, panels):
+         return [
+            item 
+            for item in panels 
+            if not any(
+                re.search(filter, item.mode, re.IGNORECASE) 
+                for filter in self.filters
+            )
+        ]
+
 class GeneApiClient:
 
     def fetch_genes(self, panelId):

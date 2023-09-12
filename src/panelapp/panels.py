@@ -1,5 +1,7 @@
+import re
 import requests
 from . config import Config
+
 
 class PanelDto:
     def __init__(self, id, name):
@@ -10,7 +12,23 @@ class PanelDto:
     def parse(json):
         id = json['id']
         name = json['name']
-        return PanelDto(id,name)
+        return PanelDto(id, name)
+
+
+class PanelFilter:
+
+    def __init__(self, filters):
+        self.filters = filters
+
+    def filter(self, panels):
+         return [
+            item 
+            for item in panels 
+            if not any(
+                re.search(filter, item.name, re.IGNORECASE) 
+                for filter in self.filters
+            )
+        ]
     
 class PanelApiClient:
     
