@@ -9,4 +9,3 @@ print(f"Found {len(panels)} panels")
 for panel in panels:
     genes = geneApi.fetch_genes(panel.id)
     print(f"Found {len(genes)} genes")
-
