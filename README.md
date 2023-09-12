@@ -1,5 +1,12 @@
 # GENEie Clinically Relevant Genes
 
+## API Endpoints
+
+### Panel App
+
+- [https://panelapp.genomicsengland.co.uk](https://panelapp.genomicsengland.co.uk)
+- [https://panelapp.genomicsengland.co.uk/api/v1/](https://panelapp.genomicsengland.co.uk/api/v1/)
+
 ## Docker
 
 - run tests
