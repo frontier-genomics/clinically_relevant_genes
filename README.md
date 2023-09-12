@@ -1,7 +1,6 @@
 # GENEie Clinically Relevant Genes
 
-- run 
-
+## Run in python
 ```sh
 python src/main.py
 ```
