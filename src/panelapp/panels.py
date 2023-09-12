@@ -52,6 +52,5 @@ class PanelApiClient:
             uri = json.get('next')
             if uri is None:
                 break
-
         return panels
     
