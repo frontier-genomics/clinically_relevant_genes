@@ -1,6 +1,16 @@
 # GENEie Clinically Relevant Genes
 
-## Run in python
+## Docker
+
+- run tests
+```sh
+./run-unit-tests.sh
+./run-integration-tests.sh
+``` 
+
+## Python     
+
+- run app
 ```sh
 python src/main.py
 ```
