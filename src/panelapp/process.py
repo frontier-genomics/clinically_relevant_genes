@@ -12,17 +12,20 @@ class Process:
     def execute(self):
                 
         panels = self.getPanels()
+        
         print(f"Found {len(panels)} panels (before filtering)")
         panels = self.filterPanels(panels)
         print(f"Found {len(panels)} panels (after filtering)")
         
-        genes = []
+        results = []
 
         for panel in panels:
-            results = self.getGenes(panel.id)
-            print(f"Found {len(results)} genes (before filtering)")
-            results = self.filterGenes(results)
-            print(f"Found {len(results)} genes (after filtering)")
-            genes.extend(results)
+            genes = self.getGenes(panel.id)
 
-        return genes
+            print(f"Found {len(genes)} genes (before filtering)")
+            genes = self.filterGenes(genes)
+            print(f"Found {len(genes)} genes (after filtering)")
+
+            results.extend(genes)
+
+        return results
