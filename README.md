@@ -22,7 +22,7 @@
 python src/main.py
 ```
 
-- export panels
+- run step by step
 ```sh
 # downloads the panels to a csv
 python src/download_panels.py
