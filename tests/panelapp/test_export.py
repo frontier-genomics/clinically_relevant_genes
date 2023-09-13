@@ -4,7 +4,7 @@ import shutil
 import tempfile
 
 import pytest
-from src.panelapp.export import GeneCsvWriter
+from src.panelapp.export import CsvWriter
 from src.panelapp.genes import GeneDto
 
 @pytest.fixture
@@ -20,7 +20,7 @@ def test_genes_can_be_written_to_csv(temp_dir_fixture):
         GeneDto('id1','name1','location1','mode1'),
         GeneDto('id2','name2','location2','mode2'),
         ]
-    writer = GeneCsvWriter(test_file)
+    writer = CsvWriter(test_file)
 
     # act
     writer.write_genes(genes)

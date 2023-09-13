@@ -22,6 +22,16 @@
 python src/main.py
 ```
 
+- export panels
+```sh
+python src/export_panels_unfiltered.py
+```
+
+- export genes
+```sh
+python src/export_genes_unfiltered.py
+```
+
 - test
 ```sh
 python -m pytest
