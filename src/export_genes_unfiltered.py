@@ -9,8 +9,8 @@ geneApi = GeneApiClient()
 
 panels = panelApi.fetch_panels()
 for panel in panels:
-    results = geneApi.getGenes(panel.id)
+    results = geneApi.fetch_genes(panel.id)
     genes.extend(results)
 
 writer = CsvWriter("exports/panelapp/unfiltered_genes.csv")
-writer.write_panels(genes)
+writer.write_genes(genes)
