@@ -15,4 +15,4 @@ for panel in panels:
     genes.extend(results)
 
 Csv.write_genes(file_out, genes)
-print(f'Written {len(genes)} to {file_out}')
+print(f'Downloaded {len(genes)} to {file_out}')
