@@ -24,12 +24,14 @@ python src/main.py
 
 - export panels
 ```sh
-python src/export_panels_unfiltered.py
-```
-
-- export genes
-```sh
-python src/export_genes_unfiltered.py
+# downloads the panels to a csv
+python src/download_panels.py
+# filter out unwanted panels
+python src/filter_panels.py
+# download genes from the filtered list of panels
+python src/download_genes.py
+# filter out unwanted genes
+python src/filter_genes.py
 ```
 
 - test
