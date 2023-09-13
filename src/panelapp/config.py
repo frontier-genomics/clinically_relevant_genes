@@ -2,9 +2,9 @@ class Config:
     BASE_URL = "https://panelapp.genomicsengland.co.uk"
     
     # Expression used to filter panels
-    EXCLUDE_PANELS = []
+    EXCLUDE_PANELS = ['susceptibility','predisposition','covid','additional','viral']
     
     # Expression used to filter genes
-    EXCLUDE_GENES = []
+    EXCLUDE_GENES = ['Other - please specifiy in evaluation comments', 'Unknown']
 
     FILE_NAME="genes.csv"
