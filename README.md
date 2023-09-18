@@ -9,12 +9,12 @@
 
 ## Docker
 
-- run tests
+- run in docker
 ```sh
 ./run.sh
 ``` 
 
-- run tests
+- run tests in docker
 ```sh
 ./run-unit-tests.sh
 ./run-integration-tests.sh
@@ -24,22 +24,7 @@
 
 - run app
 ```sh
-python src/main.py
-```
-
-- run step by step
-```sh
-# downloads the panels to a csv
-python src/download_panels.py
-
-# filter out unwanted panels
-python src/filter_panels.py
-
-# download genes from the filtered list of panels
-python src/download_genes.py
-
-# filter out unwanted genes
-python src/filter_genes.py
+snakemake --cores 1
 ```
 
 - test
