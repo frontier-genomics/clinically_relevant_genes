@@ -11,6 +11,11 @@
 
 - run tests
 ```sh
+./run.sh
+``` 
+
+- run tests
+```sh
 ./run-unit-tests.sh
 ./run-integration-tests.sh
 ``` 
