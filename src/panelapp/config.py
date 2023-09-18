@@ -6,5 +6,3 @@ class Config:
     
     # Expression used to filter genes
     EXCLUDE_GENES = ['Other - please specifiy in evaluation comments', 'Unknown']
-
-    FILE_NAME="genes.csv"

@@ -7,6 +7,9 @@
 - [https://panelapp.genomicsengland.co.uk](https://panelapp.genomicsengland.co.uk)
 - [https://panelapp.genomicsengland.co.uk/api/v1/](https://panelapp.genomicsengland.co.uk/api/v1/)
 
+## Configuration
+- [config.py](./src/config.py)
+
 ## Docker
 
 - run in docker
