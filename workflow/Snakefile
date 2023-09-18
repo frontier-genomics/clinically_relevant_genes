@@ -1,0 +1,114 @@
+panels_unfiltered = "results/panels_unfiltered.csv"
+panels_filtered = "results/panels_filtered.csv"
+panels_filtered_out = "results/panels_filtered_out.csv"
+genes_unfiltered = "results/genes_unfiltered.csv"
+genes_filtered = "results/genes_filtered.csv"
+genes_filtered_out = "results/genes_filtered_out.csv"
+
+
+rule all:
+  input: panels_filtered_out, genes_filtered_out
+
+# Download the panels via the API and write them to a csv file     
+rule download_panels:
+    output: panels_unfiltered
+    run:
+        from src.panelapp.panels import PanelApiClient
+        from src.panelapp.files import Csv
+        file = output[0]
+        api = PanelApiClient()
+        panels = api.fetch_panels()
+        Csv.write_panels(file, panels)
+        print(f"Downloaded {len(panels)} panels to {file}")
+
+# Load the panels from a csv file, filter them and write the results to a csv file
+rule filter_panels:
+    input: rules.download_panels.output
+    output: panels_filtered
+    run:
+        from src.panelapp.config import Config
+        from src.panelapp.files import Csv
+        from src.panelapp.panels import PanelFilter
+                
+        file_in = input[0]
+        file_out = output[0]
+
+        panels = Csv.read_panels(file_in)
+        print(f'Loaded {len(panels)} from {file_in}')
+
+        filter = PanelFilter(Config.EXCLUDE_PANELS)
+        results = filter.filter(panels)
+        Csv.write_panels(file_out, results)
+        print(f'Filtered down to {len(results)} and written to {file_out}')
+        
+# Download the genes by panels via the API and write them to a csv file     
+rule download_genes:
+    input: rules.filter_panels.output
+    output: genes_unfiltered
+    run:
+        from src.panelapp.genes import GeneApiClient
+        from src.panelapp.files import Csv
+        
+        file_in = input[0]
+        file_out = output[0]
+
+        panels = Csv.read_panels(file_in)
+        print(f'Loaded {len(panels)} from {file_in}')
+
+        api = GeneApiClient()
+        genes = []
+        for panel in panels:
+            results = api.fetch_genes(panel.id)
+            genes.extend(results)
+
+        Csv.write_genes(file_out, genes)
+        print(f'Downloaded {len(genes)} to {file_out}')
+
+# Load the genes from a csv file, filter them and write the results to a csv file
+rule filter_genes:
+    input:
+        rules.download_genes.output
+    output:
+        genes_filtered
+    run:
+        from src.panelapp.config import Config
+        from src.panelapp.files import Csv
+        from src.panelapp.genes import GeneFilter
+
+        file_in = input[0]
+        file_out = output[0]
+
+        genes = Csv.read_genes(file_in)
+        print(f'Loaded {len(genes)} genes from {file_in}')
+
+        filter = GeneFilter(Config.EXCLUDE_GENES)
+        results = filter.filter(genes)
+
+        Csv.write_genes(file_out, results)
+        print(f'Filtered down to {len(results)} and written to {file_out}')
+
+# Produce a difference report between the filtered and unfiltered panels
+rule diff_panels:
+    input: rules.download_panels.output, rules.filter_panels.output
+    output: panels_filtered_out
+    run:
+        from src.panelapp.files import Csv
+                
+        file_in = input[0]
+        file_out = input[1]
+        file_diff = output[0]
+
+        Csv.diff(file_in, file_out, file_diff)
+
+# Produce a difference report between the filtered and unfiltered genes
+rule diff_genes:
+    input: rules.download_genes.output, rules.filter_genes.output
+    output: genes_filtered_out
+    run:
+        from src.panelapp.files import Csv
+                
+        file_in = input[0]
+        file_out = input[1]
+        file_diff = output[0]
+
+        Csv.diff(file_in, file_out, file_diff)
