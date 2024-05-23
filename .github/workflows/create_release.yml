@@ -33,11 +33,11 @@ jobs:
       # - name: Run Docker Image
       #   run: docker run --rm -v "/$(pwd)/results:/app/results" genes
 
-      # - name: Upload artifacts
-      #   uses: actions/upload-artifact@v4
-      #   with:
-      #     name: results
-      #     path: results
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: results
+          path: results
 
       - name: Generate version number
         id: tag_version
