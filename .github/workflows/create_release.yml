@@ -10,17 +10,10 @@ on:
       - 'docs/**'
       - '.github/**'
 
-concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
-
 jobs:
 
   create_release:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
-      repository-projects: write
     steps:
       - name: Check out code
         uses: actions/checkout@v4
