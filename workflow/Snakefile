@@ -1,13 +1,14 @@
 panels_unfiltered = "results/panels_unfiltered.tsv"
 panels_filtered = "results/panels_filtered.tsv"
-panels_filtered_out = "results/panels_filtered_out.tsv"
+panels_excluded = "results/panels_excluded.tsv"
 genes_unfiltered = "results/genes_unfiltered.tsv"
 genes_filtered = "results/genes_filtered.tsv"
-genes_filtered_out = "results/genes_filtered_out.tsv"
+genes_excluded = "results/genes_excluded.tsv"
 clinicially_relevant_genes = "results/clinicially_relevant_genes.tsv"
+clinicially_relevant_genes_report = "results/clinicially_relevant_genes_report.txt"
 
 rule all:
-  input: clinicially_relevant_genes
+  input: clinicially_relevant_genes_report, genes_excluded, panels_excluded
 
 # Download the panels via the API and write them to a file     
 rule download_panels:
@@ -87,6 +88,33 @@ rule filter_genes:
         Files.write_genes(file_out, results)
         print(f'Filtered down to {len(results)} and written to {file_out}')
 
+
+# Produce a difference report between the filtered and unfiltered panels
+rule diff_panels:
+    input: rules.download_panels.output, rules.filter_panels.output
+    output: panels_excluded
+    run:
+        from src.panelapp.files import Files
+                
+        file_in = input[0]
+        file_out = input[1]
+        file_diff = output[0]
+
+        Files.diff(file_in, file_out, file_diff)
+
+# Produce a difference report between the filtered and unfiltered genes
+rule diff_genes:
+    input: rules.download_genes.output, rules.filter_genes.output
+    output: genes_excluded
+    run:
+        from src.panelapp.files import Files
+                
+        file_in = input[0]
+        file_out = input[1]
+        file_diff = output[0]
+
+        Files.diff(file_in, file_out, file_diff)
+
 # Load the filtered genes from a file, make them distinct and order them and write the results to a file
 rule export_genes:
     input:
@@ -103,35 +131,15 @@ rule export_genes:
         genes = Files.read_genes(file_in)
         print(f'Loaded {len(genes)} genes from {file_in}')
 
-        extractor = GeneExtractor()
-        distinct_genes = extractor.extract_distinct_genes(genes)
+        distinct_genes = GeneExtractor.get_distinct_names(genes)
 
         Files.write_distinct_genes(file_out, distinct_genes)
         print(f'Extracted {len(distinct_genes)} distinct genes and written to {file_out}')
+
+rule export_report:
+    input:
+        rules.export_genes.output
+    output: 
+        clinicially_relevant_genes_report
+    shell: "wc -l results/*.tsv | sed '$d' > {output}"
         
-
-# Produce a difference report between the filtered and unfiltered panels
-rule diff_panels:
-    input: rules.download_panels.output, rules.filter_panels.output
-    output: panels_filtered_out
-    run:
-        from src.panelapp.files import Files
-                
-        file_in = input[0]
-        file_out = input[1]
-        file_diff = output[0]
-
-        Files.diff(file_in, file_out, file_diff)
-
-# Produce a difference report between the filtered and unfiltered genes
-rule diff_genes:
-    input: rules.download_genes.output, rules.filter_genes.output
-    output: genes_filtered_out
-    run:
-        from src.panelapp.files import Files
-                
-        file_in = input[0]
-        file_out = input[1]
-        file_diff = output[0]
-
-        Files.diff(file_in, file_out, file_diff)

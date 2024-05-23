@@ -65,7 +65,6 @@ class Files:
             contents_2 = file_2.readlines()            
                     
         with open(filename3, 'w', newline='') as file:
-            file.write("Filtered out:\n")
             for l in contents_1:
                 if l not in contents_2:
                     file.write(l)
