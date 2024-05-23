@@ -5,7 +5,7 @@ import sys
 import tempfile
 
 import pytest
-from src.panelapp.files import Csv
+from src.panelapp.files import Files
 from src.panelapp.genes import GeneDto
 from src.panelapp.panels import PanelDto
 
@@ -17,20 +17,20 @@ def temp_dir_fixture():
     shutil.rmtree(temp_dir)  # Cleanup after tests
 
 
-def test_panels_can_be_written_to_csv(temp_dir_fixture):
+def test_panels_can_be_written_to_a_file(temp_dir_fixture):
     # arrange
-    test_file = os.path.join(temp_dir_fixture, 'test_panels_write.csv')
+    test_file = os.path.join(temp_dir_fixture, 'test_panels_write.tsv')
     panels = [
         PanelDto('id1', 'name1'),
         PanelDto('id2', 'name2'),
     ]
 
     # act
-    Csv.write_panels(test_file, panels)
+    Files.write_panels(test_file, panels)
 
     # assert
     with open(test_file, 'r') as file:
-        reader = csv.reader(file)
+        reader = csv.reader(file, delimiter='\t')
         header = next(reader)
         row1 = next(reader)
         row2 = next(reader)
@@ -39,17 +39,17 @@ def test_panels_can_be_written_to_csv(temp_dir_fixture):
         assert row2 == ['id2', 'name2']
 
 
-def test_panels_can_be_written_to_csv_and_read_back(temp_dir_fixture):
+def test_panels_can_be_written_to_a_file_and_read_back(temp_dir_fixture):
     # arrange
-    test_file = os.path.join(temp_dir_fixture, 'test_panels_write_read.csv')
+    test_file = os.path.join(temp_dir_fixture, 'test_panels_write_read.tsv')
     panels = [
         PanelDto('id1', 'name1'),
         PanelDto('id2', 'name2'),
     ]
 
     # act
-    Csv.write_panels(test_file, panels)
-    results = Csv.read_panels(test_file)
+    Files.write_panels(test_file, panels)
+    results = Files.read_panels(test_file)
     print(results)
     
     # assert
@@ -61,17 +61,17 @@ def test_panels_can_be_written_to_csv_and_read_back(temp_dir_fixture):
 
 
 
-def test_genes_can_be_written_to_csv_and_read_back(temp_dir_fixture):
+def test_genes_can_be_written_to_a_file_and_read_back(temp_dir_fixture):
     # arrange
-    test_file = os.path.join(temp_dir_fixture, 'test_genes_write_read.csv')
+    test_file = os.path.join(temp_dir_fixture, 'test_genes_write_read.tsv')
     genes = [
         GeneDto('id1', 'name1', 'location1', 'mode1'),
         GeneDto('id2', 'name2', 'location2', 'mode2'),
     ]
 
     # act
-    Csv.write_genes(test_file, genes)
-    results = Csv.read_genes(test_file)
+    Files.write_genes(test_file, genes)
+    results = Files.read_genes(test_file)
     print(results)
     
     # assert
@@ -85,23 +85,44 @@ def test_genes_can_be_written_to_csv_and_read_back(temp_dir_fixture):
     assert genes[1].location == results[1].location
     assert genes[1].mode == results[1].mode
 
-def test_genes_can_be_written_to_csv(temp_dir_fixture):
+def test_genes_can_be_written_to_a_file(temp_dir_fixture):
     # arrange
-    test_file = os.path.join(temp_dir_fixture, 'test_genes.csv')
+    test_file = os.path.join(temp_dir_fixture, 'test_genes.tsv')
     genes = [
         GeneDto('id1', 'name1', 'location1', 'mode1'),
         GeneDto('id2', 'name2', 'location2', 'mode2'),
     ]
 
     # act
-    Csv.write_genes(test_file, genes)
+    Files.write_genes(test_file, genes)
 
     # assert
     with open(test_file, 'r') as file:
-        reader = csv.reader(file)
+        reader = csv.reader(file, delimiter='\t')
         header = next(reader)
         row1 = next(reader)
         row2 = next(reader)
         assert header == ['id', 'name', 'location', 'mode']
         assert row1 == ['id1', 'name1', 'location1', 'mode1']
         assert row2 == ['id2', 'name2', 'location2', 'mode2']
+
+
+def test_distinct_genes_can_be_written_to_a_file(temp_dir_fixture):
+    # arrange
+    test_file = os.path.join(temp_dir_fixture, 'test_distinct_genes.tsv')
+    genes = ['a', 'b', 'c']
+
+    # act
+    Files.write_distinct_genes(test_file, genes)
+
+    # assert
+    with open(test_file, 'r') as file:
+        reader = csv.reader(file, delimiter='\t')
+        header = next(reader)
+        row1 = next(reader)
+        row2 = next(reader)
+        row3 = next(reader)
+        assert header == ['name']
+        assert row1 == ['a']
+        assert row2 == ['b']
+        assert row3 == ['c']

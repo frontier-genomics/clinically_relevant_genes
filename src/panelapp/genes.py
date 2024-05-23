@@ -33,12 +33,18 @@ class GeneFilter:
                 for filter in self.filters
             )
         ]
-
+         
+class GeneExtractor:
+    def get_distinct_names(self, genes):
+        distinct_names = set(gene.name for gene in genes)
+        sorted_names = sorted(distinct_names)
+        return sorted_names
+    
 class GeneApiClient:
 
     def fetch_genes(self, panelId):
         genes=[]
-        uri = Config.BASE_URL + f"/api/v1/panels/{panelId}/genes/?confidence_level=3"
+        uri = Config.BASE_URL + f"/api/v1/panels/{panelId}/genes/?confidence_level=" + str(Config.CONFIDENCE_LEVEL)
         while True:
             # Call the panel app api
             print(f"Calling {uri}")

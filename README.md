@@ -14,7 +14,7 @@
 
 - run in docker
 ```sh
-./run.sh
+./run-in-docker.sh
 ``` 
 
 - run tests in docker
@@ -33,4 +33,12 @@ snakemake --cores 1
 - test
 ```sh
 python -m pytest
+```
+
+- coverage
+```sh
+coverage run --source=./src --branch -m pytest
+coverage report
+coverage lcov -o coverage.xml
+coverage html
 ```

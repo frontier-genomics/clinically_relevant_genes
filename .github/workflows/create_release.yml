@@ -1,4 +1,4 @@
-name: execute
+name: create_release
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
 
 jobs:
 
-  execute:
+  create_release:
     runs-on: ubuntu-latest
     steps:
       - name: Check out code
@@ -33,3 +33,17 @@ jobs:
         with:
           name: results
           path: results
+
+      - name: Generate version number
+        id: tag_version
+        uses: anothrNick/github-tag-action@1.67.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DEFAULT_BUMP: patch
+
+      - name: Create github release
+        uses: ncipollo/release-action@v1
+        with:
+          tag: ${{ steps.tag_version.outputs.tag }}
+          generateReleaseNotes: true
+          artifacts: "results/*"

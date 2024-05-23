@@ -6,3 +6,6 @@ class Config:
     
     # Expression used to filter genes
     EXCLUDE_GENES = ['Other - please specifiy in evaluation comments', 'Unknown']
+    
+    # Minimum Confidence Level
+    CONFIDENCE_LEVEL = 3

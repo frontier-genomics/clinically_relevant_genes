@@ -5,13 +5,14 @@ from . panels import PanelDto
 from . genes import GeneDto
 
 
-class Csv:
+class Files:
+    delimiter = '\t'
 
     @staticmethod
     def read_panels(filename):
         rows = []
         with open(filename, 'r') as file:
-            reader = csv.reader(file)
+            reader = csv.reader(file, delimiter='\t')
             next(reader)  # skip header
             for row in reader:
                 rows.append(PanelDto(row[0], row[1]))
@@ -21,7 +22,7 @@ class Csv:
     def read_genes(filename):
         rows = []
         with open(filename, 'r') as file:
-            reader = csv.reader(file)
+            reader = csv.reader(file, delimiter='\t')
             next(reader)  # skip header
             for row in reader:
                 rows.append(GeneDto(row[0], row[1], row[2], row[3]))
@@ -30,7 +31,7 @@ class Csv:
     @staticmethod
     def write_panels(filename, panels):
         with open(filename, 'w', newline='') as file:
-            writer = csv.writer(file)
+            writer = csv.writer(file, delimiter='\t')
 
             writer.writerow(["id", "name"])
 
@@ -40,12 +41,22 @@ class Csv:
     @staticmethod
     def write_genes(filename, genes):
         with open(filename, 'w', newline='') as file:
-            writer = csv.writer(file)
+            writer = csv.writer(file, delimiter='\t')
 
             writer.writerow(["id", "name", "location", "mode"])
 
             for gene in genes:
                 writer.writerow([gene.id, gene.name, gene.location, gene.mode])
+                
+    @staticmethod
+    def write_distinct_genes(filename, genes):
+        with open(filename, 'w', newline='') as file:
+            writer = csv.writer(file, delimiter='\t')
+
+            writer.writerow(["name"])
+
+            for gene in genes:
+                writer.writerow([gene])
 
     @staticmethod
     def diff(filename1, filename2, filename3):
