@@ -34,7 +34,7 @@ jobs:
       #   run: docker run --rm -v "/$(pwd)/results:/app/results" genes
 
       - name: Stamp
-        run: touch /app/results/stamp.txt
+        run: touch -c /app/results/stamp.txt
       
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
