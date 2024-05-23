@@ -4,11 +4,11 @@ panels_excluded = "results/panels_excluded.tsv"
 genes_unfiltered = "results/genes_unfiltered.tsv"
 genes_filtered = "results/genes_filtered.tsv"
 genes_excluded = "results/genes_excluded.tsv"
-clinicially_relevant_genes = "results/clinicially_relevant_genes.tsv"
-clinicially_relevant_genes_report = "results/clinicially_relevant_genes_report.txt"
+clinically_relevant_genes = "results/clinically_relevant_genes.tsv"
+clinically_relevant_genes_report = "results/clinically_relevant_genes_report.txt"
 
 rule all:
-  input: clinicially_relevant_genes_report, genes_excluded, panels_excluded
+  input: clinically_relevant_genes_report, genes_excluded, panels_excluded
 
 # Download the panels via the API and write them to a file     
 rule download_panels:
@@ -120,7 +120,7 @@ rule export_genes:
     input:
         rules.filter_genes.output
     output:
-        clinicially_relevant_genes
+        clinically_relevant_genes
     run:
         from src.panelapp.files import Files
         from src.panelapp.genes import GeneExtractor
@@ -140,6 +140,6 @@ rule export_report:
     input:
         rules.export_genes.output
     output: 
-        clinicially_relevant_genes_report
+        clinically_relevant_genes_report
     shell: "wc -l results/*.tsv | sed '$d' > {output}"
         
