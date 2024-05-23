@@ -97,7 +97,7 @@ rule export_genes:
         from src.panelapp.files import Files
         from src.panelapp.genes import GeneExtractor
 
-        file_in = input[1]
+        file_in = input[0]
         file_out = output[0]
 
         genes = Files.read_genes(file_in)
