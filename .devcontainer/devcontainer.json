@@ -4,5 +4,12 @@
 	"containerEnv": {
 		"PIP_DISABLE_PIP_VERSION_CHECK":"1"
 	},
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ryanluker.vscode-coverage-gutters"
+			]
+		}
+	},
 	"postCreateCommand": "pip3 install -r requirements.txt -r requirements-dev.txt"
 }
