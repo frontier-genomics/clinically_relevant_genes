@@ -7,7 +7,7 @@ genes_filtered_out = "results/genes_filtered_out.tsv"
 clinicially_relevant_genes = "results/clinicially_relevant_genes.tsv"
 
 rule all:
-  input: panels_filtered_out, genes_filtered_out
+  input: clinicially_relevant_genes
 
 # Download the panels via the API and write them to a file     
 rule download_panels:
