@@ -1,0 +1,38 @@
+@startuml
+
+start
+note left
+  Genomics England PanelApp API
+end note
+
+:Download Panels;
+note right
+  ~450 Panels
+end note
+
+:Filter Panels;
+note right
+  ~400 Panels
+end note
+
+:Download Genes;
+note right
+  ~35,000 Genes
+end note
+
+:Filter Genes;
+note right
+  ~30,000 Genes
+end note
+
+:Extract Distinct Genes;
+note right
+  ~3,500 Genes
+end note
+
+stop
+note left
+  3,500 Clinically Relevant Genes
+end note
+
+@enduml
