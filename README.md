@@ -9,18 +9,13 @@ To do this it:
 - These `genes` are then further filtered using a configurable set of criteria
 - A distinct list of these `Clinically Relevant Genes` is then produced.
 
-
 ![Flow](docs/flow.svg)
 
+## Credits
 
-[!NOTE]
-This tool is configured to use the `Genomics England PanelApp` which is self-described as `A crowdsourcing tool to allow gene panels to be shared, downloaded, viewed and evaluated by the Scientific Community`
+Credit to the `Genomics England PanelApp`
 
-- [https://panelapp.genomicsengland.co.uk](https://panelapp.genomicsengland.co.uk)
-- [https://panelapp.genomicsengland.co.uk/api/v1/](https://panelapp.genomicsengland.co.uk/api/v1/)
-
-## Development Environment
-This repository contains a devcontainer configuration file [devcontainer.json](/.devcontainer/devcontainer.json). Opening this repository in VS Code and then opening the folder in a container will ensure a consistant development environment.
+> A crowdsourcing tool to allow gene panels to be shared, downloaded, viewed and evaluated by the Scientific Community [https://panelapp.genomicsengland.co.uk](https://panelapp.genomicsengland.co.uk)
 
 ## Configuration
 The panel app api endpoint, exclusion criteria and other configuration options are present in [config.py](./src/panelapp/config.py)
@@ -58,3 +53,7 @@ coverage html
 ./run-unit-tests.sh
 ./run-integration-tests.sh
 ``` 
+
+
+## Development Environment
+This repository contains a devcontainer configuration file [devcontainer.json](/.devcontainer/devcontainer.json). Opening this repository in VS Code and then opening the folder in a container will ensure a consistant development environment.
