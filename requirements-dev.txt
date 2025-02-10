@@ -1,2 +1,2 @@
 pytest==7.4.4
-coverage==7.6.10
+coverage==7.6.11
