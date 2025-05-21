@@ -1,7 +1,7 @@
 #################################################################################
 # STAGE - BUILD
 #################################################################################
-FROM python:3.11-slim as build
+FROM python:3.12-slim as build
 
 RUN apt-get update && apt-get install -y wget build-essential
 
@@ -24,7 +24,7 @@ RUN python -m pip install --no-cache-dir --disable-pip-version-check -r requirem
 #################################################################################
 # STAGE - RUNTIME
 #################################################################################
-FROM python:3.11-slim AS runtime
+FROM python:3.12-slim AS runtime
 ENV PYTHONUNBUFFERED=1
 WORKDIR /app
 COPY --from=build /app /app
