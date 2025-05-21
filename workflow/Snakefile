@@ -1,3 +1,11 @@
+from panelapp.config import Config
+from panelapp.files import Files
+from panelapp.genes.GeneApi import GeneApi
+from panelapp.genes.GeneFilter import GeneFilter
+from panelapp.genes.GeneExtractor import GeneExtractor
+from panelapp.panels.PanelFilter import PanelFilter
+from panelapp.panels.PanelApi import PanelApi
+
 panels_unfiltered = "results/panels_unfiltered.tsv"
 panels_filtered = "results/panels_filtered.tsv"
 panels_excluded = "results/panels_excluded.tsv"
@@ -7,6 +15,7 @@ genes_excluded = "results/genes_excluded.tsv"
 clinically_relevant_genes = "results/clinically_relevant_genes.tsv"
 clinically_relevant_genes_report = "results/clinically_relevant_genes_report.txt"
 
+        
 rule all:
   input: clinically_relevant_genes_report, genes_excluded, panels_excluded
 
@@ -14,10 +23,8 @@ rule all:
 rule download_panels:
     output: panels_unfiltered
     run:
-        from src.panelapp.panels import PanelApiClient
-        from src.panelapp.files import Files
         file = output[0]
-        api = PanelApiClient()
+        api = PanelApi()
         panels = api.fetch_panels()
         Files.write_panels(file, panels)
         print(f"Downloaded {len(panels)} panels to {file}")
@@ -26,11 +33,7 @@ rule download_panels:
 rule filter_panels:
     input: rules.download_panels.output
     output: panels_filtered
-    run:
-        from src.panelapp.config import Config
-        from src.panelapp.files import Files
-        from src.panelapp.panels import PanelFilter
-                
+    run: 
         file_in = input[0]
         file_out = output[0]
 
@@ -47,16 +50,13 @@ rule download_genes:
     input: rules.filter_panels.output
     output: genes_unfiltered
     run:
-        from src.panelapp.genes import GeneApiClient
-        from src.panelapp.files import Files
-        
         file_in = input[0]
         file_out = output[0]
 
         panels = Files.read_panels(file_in)
         print(f'Loaded {len(panels)} from {file_in}')
 
-        api = GeneApiClient()
+        api = GeneApi()
         genes = []
         for panel in panels:
             results = api.fetch_genes(panel.id)
@@ -72,10 +72,6 @@ rule filter_genes:
     output:
         genes_filtered
     run:
-        from src.panelapp.config import Config
-        from src.panelapp.files import Files
-        from src.panelapp.genes import GeneFilter
-
         file_in = input[0]
         file_out = output[0]
 
@@ -93,9 +89,7 @@ rule filter_genes:
 rule diff_panels:
     input: rules.download_panels.output, rules.filter_panels.output
     output: panels_excluded
-    run:
-        from src.panelapp.files import Files
-                
+    run:                
         file_in = input[0]
         file_out = input[1]
         file_diff = output[0]
@@ -107,8 +101,6 @@ rule diff_genes:
     input: rules.download_genes.output, rules.filter_genes.output
     output: genes_excluded
     run:
-        from src.panelapp.files import Files
-                
         file_in = input[0]
         file_out = input[1]
         file_diff = output[0]
@@ -122,9 +114,6 @@ rule export_genes:
     output:
         clinically_relevant_genes
     run:
-        from src.panelapp.files import Files
-        from src.panelapp.genes import GeneExtractor
-
         file_in = input[0]
         file_out = output[0]
 

@@ -2,7 +2,8 @@
 	"name": "Python 3",
 	"image": "mcr.microsoft.com/devcontainers/python:1-3.12-bullseye",
 	"containerEnv": {
-		"PIP_DISABLE_PIP_VERSION_CHECK":"1"
+		"PIP_DISABLE_PIP_VERSION_CHECK":"1",
+		"PYTHONPATH": "/workspaces/${localWorkspaceFolderBasename}/src"
 	},
 	"mounts": [
 		"source=${localWorkspaceFolder}/.ssh,target=/root/.ssh,type=bind,consistency=cached"
@@ -10,8 +11,7 @@
 	"customizations": {
 		"vscode": {
 			"extensions": [
-				"ryanluker.vscode-coverage-gutters",
-				"ms-python.python"
+				"ryanluker.vscode-coverage-gutters"
 			]
 		}
 	},

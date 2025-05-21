@@ -1,4 +1,5 @@
-from src.panelapp.panels import PanelDto,PanelFilter
+from panelapp.panels.PanelDto import PanelDto
+from panelapp.panels.PanelFilter import PanelFilter
 
 def test_filters_are_not_case_sensitive():
     # arrange

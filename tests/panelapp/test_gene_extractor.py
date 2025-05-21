@@ -1,4 +1,5 @@
-from src.panelapp.genes import GeneDto,GeneExtractor
+from panelapp.genes.GeneDto import GeneDto
+from panelapp.genes.GeneExtractor import GeneExtractor
 
 def test_distinct_names_when_all_values_are_distinct():
     #arrange

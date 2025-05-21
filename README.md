@@ -18,8 +18,8 @@ Credit to the `Genomics England PanelApp`
 > A crowdsourcing tool to allow gene panels to be shared, downloaded, viewed and evaluated by the Scientific Community [https://panelapp.genomicsengland.co.uk](https://panelapp.genomicsengland.co.uk)
 
 ## Configuration
-The panel app api endpoint, exclusion criteria and other configuration options are present in [config.py](./src/panelapp/config.py)
-
+- The panel app api endpoint, exclusion criteria and other configuration options are present in [config.py](./src/panelapp/config.py)
+- The python path needs to contain the src folder as per the devcontainer configuration
 
 ## Executing in a python environment
 
@@ -30,6 +30,8 @@ snakemake --cores 1
 
 - To execute the tests using `pytest`
 ```sh
+pytest
+# or 
 python -m pytest
 ```
 

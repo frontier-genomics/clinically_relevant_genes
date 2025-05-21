@@ -1,8 +1,7 @@
 import csv
-import difflib
 
-from . panels import PanelDto
-from . genes import GeneDto
+from .panels.PanelDto import PanelDto
+from .genes.GeneDto import GeneDto
 
 
 class Files:

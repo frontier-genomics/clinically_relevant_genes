@@ -1,5 +1,4 @@
-
-from src.panelapp.genes import GeneDto
+from panelapp.genes.GeneDto import GeneDto
 
 def test_gene_can_be_parsed():
     result = {

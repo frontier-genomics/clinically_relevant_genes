@@ -1,13 +1,12 @@
 import csv
 import os
 import shutil
-import sys
 import tempfile
 
 import pytest
-from src.panelapp.files import Files
-from src.panelapp.genes import GeneDto
-from src.panelapp.panels import PanelDto
+from panelapp.files import Files
+from panelapp.genes.GeneDto import GeneDto
+from panelapp.panels.PanelDto import PanelDto
 
 
 @pytest.fixture
