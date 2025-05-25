@@ -88,15 +88,15 @@ rule generate_results:
     input:  rules.filter_panels.output, rules.filter_genes.output
     output: clinically_relevant_genes
     run:
-        file_genes = input[0]
-        file_panels = input[1]
+        file_panels = input[0]
+        file_genes = input[1]
         file_out = output[0]
-
-        genes = GeneDto.read_from_csv(file_genes)
-        print(f'Loaded {len(genes)} genes from {file_genes}')
 
         panels = PanelDto.read_from_csv(file_panels)
         print(f'Loaded {len(panels)} panels from {file_panels}')
+
+        genes = GeneDto.read_from_csv(file_genes)
+        print(f'Loaded {len(genes)} genes from {file_genes}')
 
         results = ResultDto.transform(panels, genes)
 

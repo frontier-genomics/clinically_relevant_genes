@@ -14,13 +14,13 @@ class ResultDto:
     confidence_level: str
     panels:str
     
-    @staticmethod    
-    def transform(panels: list[PanelDto], genes: list[GeneDto])->list["ResultDto"]:
+    @staticmethod
+    def transform(panels: list[PanelDto], genes: list[GeneDto]) -> list["ResultDto"]:
         results: list[ResultDto] = []
         for gene in genes:
             print(f"🔵 Processing gene: {gene.gene_symbol} (HGNC ID: {gene.hgnc_id})")
-            panels = [panel for panel in panels if gene.panel_id == panel.id]
-            result = ResultDto.create(gene, panels)
+            matched_panels = [panel for panel in panels if gene.panel_id == panel.id]
+            result = ResultDto.create(gene, matched_panels)
             results.append(result)
         return results
 
@@ -51,7 +51,7 @@ class ResultDto:
             hgnc_symbol=gene.hgnc_symbol,
             ensembl_gene_id=gene.ensembl_gene_id,
             confidence_level=Config.CONFIDENCE_LEVEL,
-            panels=",".join(str(panels.id) for panels in panels)
+            panels=",".join(str(panel.id) for panel in panels)
         )
     
 
