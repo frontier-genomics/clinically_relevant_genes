@@ -37,7 +37,7 @@ def test_panel_can_be_parsed():
             ]
         }
     
-    dto = PanelDto.parse(result)
+    dto = PanelDto.read_from_json(result)
 
     assert dto.id == 1141
     assert dto.name == 'Acute rhabdomyolysis'

@@ -25,7 +25,8 @@ Credit to the `Genomics England PanelApp`
 
 - To execute the `snakemake` process run the below command. 
 ```sh
-snakemake --cores 1
+snakemake --delete-all-output --cores 1
+snakemake --cores 4
 ```
 
 - To execute the equivalent without snakemake

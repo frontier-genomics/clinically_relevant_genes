@@ -33,7 +33,7 @@ def panel_dto_factory():
             name="Test Panel",
             status="public",
             version="1.0",
-            version_created=datetime.now(),
+            version_created=str(datetime.now()),
             disease_group="Skeletal disorders",
             disease_sub_group="Skeletal dysplasias"
         )

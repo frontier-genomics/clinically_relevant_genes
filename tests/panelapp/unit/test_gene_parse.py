@@ -89,7 +89,7 @@ def test_gene_can_be_parsed():
             "transcript": None
         }
     
-    dto = GeneDto.parse(result)
+    dto = GeneDto.read_from_json(result)
 
     assert dto.hgnc_id == 'HGNC:21497'
     assert dto.gene_symbol == 'ACAD9'
