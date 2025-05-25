@@ -1,3 +1,6 @@
+from datetime import datetime
+import random
+from typing import Any, Optional
 from panelapp.genes.GeneApi import IGeneApi
 from panelapp.genes.GeneDto import GeneDto
 from panelapp.panels.PanelApi import IPanelApi
@@ -8,21 +11,13 @@ from panelapp.process import Process
 from unittest.mock import create_autospec
 
 
-def get_test_data():
-    return [
-        PanelDto(id=1, name='A', status='x', version='1',version_created='2023-10-01T00:00:00Z'),
-        PanelDto(id=2, name='B', status='x', version='1',version_created='2023-10-01T00:00:00Z')
-    ]
-
-
-def test_process_with_no_filters():
+def test_process_with_no_filters(gene_dto_factory, panel_dto_factory):
     # arrange
     mock_panel_api = create_autospec(IPanelApi, instance=True)
-    mock_panel_api.fetch_panels.return_value = get_test_data()
+    mock_panel_api.fetch_panels.return_value = [ panel_dto_factory(), panel_dto_factory()]
 
     mock_gene_api = create_autospec(IGeneApi, instance=True)
-    mock_gene_api.fetch_genes.return_value = [
-        GeneDto(1, 'A', 'A', 'A'), GeneDto(2, 'B', 'B', 'B')]
+    mock_gene_api.fetch_genes.return_value = [ gene_dto_factory(), gene_dto_factory()]
 
     mock_panel_filter = create_autospec(PanelFilter, instance=True)
     mock_panel_filter.filter.side_effect = lambda x: x
@@ -38,14 +33,13 @@ def test_process_with_no_filters():
     # assert
     assert len(results) == 4
 
-def test_process_with_some_panels_filtered_out():
+def test_process_with_some_panels_filtered_out(gene_dto_factory, panel_dto_factory):
     # arrange
     mock_panel_api = create_autospec(IPanelApi, instance=True)
-    mock_panel_api.fetch_panels.return_value = get_test_data()
+    mock_panel_api.fetch_panels.return_value = [panel_dto_factory(name="A"), panel_dto_factory(name="B")]
 
     mock_gene_api = create_autospec(IGeneApi, instance=True)
-    mock_gene_api.fetch_genes.return_value = [
-        GeneDto(1, 'A', 'A', 'A'), GeneDto(2, 'B', 'B', 'B')]
+    mock_gene_api.fetch_genes.return_value = [gene_dto_factory(mode='A'), gene_dto_factory(mode='B')]
 
     panel_filter = PanelFilter(['A'])  # Filter out half of panels
     gene_filter = GeneFilter([])  # No gene filtering
@@ -58,14 +52,13 @@ def test_process_with_some_panels_filtered_out():
     assert len(results) == 2
 
 
-def test_process_with_all_panels_filtered_out():
+def test_process_with_all_panels_filtered_out(gene_dto_factory, panel_dto_factory):
     # arrange
     mock_panel_api = create_autospec(IPanelApi, instance=True)
-    mock_panel_api.fetch_panels.return_value = get_test_data()
+    mock_panel_api.fetch_panels.return_value = [panel_dto_factory(name="A"), panel_dto_factory(name="B")]
 
     mock_gene_api = create_autospec(IGeneApi, instance=True)
-    mock_gene_api.fetch_genes.return_value = [
-        GeneDto(1, 'A', 'A', 'A'), GeneDto(2, 'B', 'B', 'B')]
+    mock_gene_api.fetch_genes.return_value = [gene_dto_factory(mode='A'), gene_dto_factory(mode='B')]
 
     panel_filter = PanelFilter(['A', 'B'])  # Filter out all panels
     gene_filter = GeneFilter([])  # No gene filtering
@@ -78,14 +71,13 @@ def test_process_with_all_panels_filtered_out():
     assert len(results) == 0
 
 
-def test_process_with_some_genes_filtered_out():
+def test_process_with_some_genes_filtered_out(gene_dto_factory, panel_dto_factory):
     # arrange
     mock_panel_api = create_autospec(IPanelApi, instance=True)
-    mock_panel_api.fetch_panels.return_value = get_test_data()
+    mock_panel_api.fetch_panels.return_value = [panel_dto_factory(name="A"), panel_dto_factory(name="B")]
 
     mock_gene_api = create_autospec(IGeneApi, instance=True)
-    mock_gene_api.fetch_genes.return_value = [
-        GeneDto(1, 'A', 'A', 'A'), GeneDto(2, 'B', 'B', 'B')]
+    mock_gene_api.fetch_genes.return_value = [gene_dto_factory(mode='A'), gene_dto_factory(mode='B')]
 
     panel_filter = PanelFilter([])
     gene_filter = GeneFilter(['A'])  # Filter out half of genes
@@ -98,14 +90,13 @@ def test_process_with_some_genes_filtered_out():
     assert len(results) == 2
 
 
-def test_process_with_all_genes_filtered_out():
+def test_process_with_all_genes_filtered_out(gene_dto_factory, panel_dto_factory):
     # arrange
     mock_panel_api = create_autospec(IPanelApi, instance=True)
-    mock_panel_api.fetch_panels.return_value = get_test_data()
+    mock_panel_api.fetch_panels.return_value = [panel_dto_factory(name="A"), panel_dto_factory(name="B")]
 
     mock_gene_api = create_autospec(IGeneApi, instance=True)
-    mock_gene_api.fetch_genes.return_value = [
-        GeneDto(1, 'A', 'A', 'A'), GeneDto(2, 'B', 'B', 'B')]
+    mock_gene_api.fetch_genes.return_value = [gene_dto_factory(mode='A'), gene_dto_factory(mode='B')]
 
     panel_filter = PanelFilter([])
     gene_filter = GeneFilter(['A', 'B'])

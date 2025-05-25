@@ -4,13 +4,13 @@ from typing import Optional, Dict, Any
 
 @dataclass
 class PanelDto:
-    id: int
-    name: str
-    status: str
-    version: str
-    version_created: datetime
-    disease_group: Optional[str] = None
-    disease_sub_group: Optional[str] = None
+    id: int    
+    name: str # Unique identifier for the panel. Example: 123
+    status: str # public
+    version: str # 4.4
+    version_created: datetime # 2024-04-17T10:27:01.898431Z
+    disease_group: Optional[str] = None # Skeletal disorders
+    disease_sub_group: Optional[str] = None # Skeletal dysplasias
 
     @staticmethod
     def parse(json: Dict[str, Any]) -> "PanelDto":

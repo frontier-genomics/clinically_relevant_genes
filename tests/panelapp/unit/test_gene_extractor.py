@@ -1,12 +1,12 @@
 from panelapp.genes.GeneDto import GeneDto
 from panelapp.genes.GeneExtractor import GeneExtractor
 
-def test_distinct_names_when_all_values_are_distinct():
+def test_distinct_names_when_all_values_are_distinct(gene_dto_factory):
     #arrange
     genes = [
-        GeneDto('id1','name1','location1','mode1'),
-        GeneDto('id2','name2','location2','mode2'),
-        GeneDto('id3','name3','location3','mode3'),
+        gene_dto_factory(gene_symbol="name1"),
+        gene_dto_factory(gene_symbol="name2"),
+        gene_dto_factory(gene_symbol="name3")
     ]
     expected = ['name1','name2','name3']
     
@@ -16,12 +16,12 @@ def test_distinct_names_when_all_values_are_distinct():
     # assert
     assert actual == expected
     
-def test_distinct_names_when_one_value_is_repeated():
+def test_distinct_names_when_one_value_is_repeated(gene_dto_factory):
     #arrange
     genes = [
-        GeneDto('id1','name1','location1','mode1'),
-        GeneDto('id2','name1','location2','mode2'),
-        GeneDto('id3','name1','location3','mode3'),
+        gene_dto_factory(gene_symbol="name1"),
+        gene_dto_factory(gene_symbol="name1"),
+        gene_dto_factory(gene_symbol="name1")
     ]
     expected = ['name1']
     
@@ -31,13 +31,13 @@ def test_distinct_names_when_one_value_is_repeated():
     # assert
     assert actual == expected
     
-def test_distinct_names_when_two_values_are_repeated():
+def test_distinct_names_when_two_values_are_repeated(gene_dto_factory):
     # arrange
     genes = [
-        GeneDto('id1', 'name1', 'location1', 'mode1'),
-        GeneDto('id2', 'name1', 'location2', 'mode2'),
-        GeneDto('id3', 'name2', 'location3', 'mode3'),
-        GeneDto('id4', 'name2', 'location4', 'mode4'),
+        gene_dto_factory(gene_symbol="name1"),
+        gene_dto_factory(gene_symbol="name1"),
+        gene_dto_factory(gene_symbol="name2"),
+        gene_dto_factory(gene_symbol="name2")
     ]
     expected = ['name1', 'name2']
 

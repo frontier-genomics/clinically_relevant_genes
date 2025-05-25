@@ -14,7 +14,7 @@ def load_json(filename: str) -> dict:
 @patch("panelapp.panels.PanelApi.requests.get")
 def test_fetch_panels_maps_json_to_dto(mock_get):
     # Load test JSON from file
-    fake_json = load_json("test_fetch_panels_maps_json_to_dto.json")
+    fake_json = load_json("test_panel_api.json")
 
     # Setup the mock response
     mock_response = Mock()

@@ -1,12 +1,16 @@
 from dataclasses import dataclass
 from typing import Optional, Dict, Any
 
+
 @dataclass
 class GeneDto:
-    id: Optional[str]
-    name: Optional[str]
-    location: Optional[str]
-    mode: Optional[str]
+    panel_id: int
+    hgnc_id: str
+    gene_symbol: str
+    hgnc_symbol: str
+    ensembl_gene_id: str
+    location: str
+    mode: str
 
     @staticmethod
     def parse(json: Dict[str, Any]) -> "GeneDto":
@@ -14,8 +18,11 @@ class GeneDto:
         grch_data = gene_data.get('ensembl_genes', {}).get('GRch38', {}).get('90', {})
 
         return GeneDto(
-            id=grch_data.get('ensembl_id'),
-            name=gene_data.get('hgnc_symbol'),
+            panel_id=json.get('panel').get('id'),
+            hgnc_id=gene_data.get('hgnc_id'),
+            gene_symbol=gene_data.get('gene_symbol'),
+            hgnc_symbol=gene_data.get('hgnc_symbol'),
+            ensembl_gene_id=grch_data.get('ensembl_id'),
             location=grch_data.get('location'),
             mode=json.get('mode_of_inheritance')
         )

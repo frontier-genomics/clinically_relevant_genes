@@ -5,6 +5,6 @@ class GeneExtractor:
 
     @staticmethod
     def get_distinct_names(genes: list[GeneDto]) -> list[str]:
-        distinct_names = set(gene.name for gene in genes)
+        distinct_names = set(gene.gene_symbol for gene in genes)
         sorted_names = sorted(distinct_names)
         return sorted_names

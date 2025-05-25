@@ -91,7 +91,7 @@ def test_gene_can_be_parsed():
     
     dto = GeneDto.parse(result)
 
-    assert dto.id == 'ENSG00000177646'
-    assert dto.name == 'ACAD9'
+    assert dto.hgnc_id == 'HGNC:21497'
+    assert dto.gene_symbol == 'ACAD9'
     assert dto.location == '3:128879596-128916067'
     assert dto.mode == 'BIALLELIC, autosomal or pseudoautosomal'

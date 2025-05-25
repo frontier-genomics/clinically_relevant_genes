@@ -14,7 +14,7 @@ class Files:
             reader = csv.reader(file, delimiter='\t')
             next(reader)  # skip header
             for row in reader:
-                rows.append(PanelDto(row[0], row[1],row[2], row[3], row[4],row[5], row[6]))
+                rows.append(PanelDto(row[0], row[1],row[2], row[3], row[4], row[5], row[6]))
         return rows
 
     @staticmethod
@@ -24,7 +24,7 @@ class Files:
             reader = csv.reader(file, delimiter='\t')
             next(reader)  # skip header
             for row in reader:
-                rows.append(GeneDto(row[0], row[1], row[2], row[3]))
+                rows.append(GeneDto(row[0], row[1], row[2], row[3], row[4], row[5], row[6]))
         return rows
 
     @staticmethod
@@ -34,18 +34,18 @@ class Files:
 
             writer.writerow(["id", "name", "status", "version", "date", "disease_group", "disease_sub_group"])
 
-            for panel in panels:
-                writer.writerow([panel.id, panel.name, panel.status, panel.version, panel.version_created.isoformat(), panel.disease_group, panel.disease_sub_group])
+            for p in panels:
+                writer.writerow([p.id, p.name, p.status, p.version, p.version_created.isoformat(), p.disease_group, p.disease_sub_group])
 
     @staticmethod
     def write_genes(filename:str, genes: list[GeneDto]):
         with open(filename, 'w', newline='') as file:
             writer = csv.writer(file, delimiter='\t')
 
-            writer.writerow(["id", "name", "location", "mode"])
+            writer.writerow(["panel_id","hgnc_id", "gene_symbol", "hgnc_symbol","ensembl_gene_id","location", "mode"])
 
-            for gene in genes:
-                writer.writerow([gene.id, gene.name, gene.location, gene.mode])
+            for g in genes:
+                writer.writerow([g.panel_id,g.hgnc_id, g.gene_symbol,g.hgnc_symbol,g.ensembl_gene_id, g.location, g.mode])
                 
     @staticmethod
     def write_distinct_genes(filename:str, genes: list[str]):
