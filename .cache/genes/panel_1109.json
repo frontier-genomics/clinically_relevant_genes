@@ -1,0 +1,451 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "ECAT1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:33699",
+      "gene_name": "KH domain containing 3 like, subcortical maternal complex member",
+      "omim_gene": [
+        "611687"
+      ],
+      "alias_name": [
+        "ES cell associated transcript 1"
+      ],
+      "gene_symbol": "KHDC3L",
+      "hgnc_symbol": "KHDC3L",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:74072400-74073894",
+            "ensembl_id": "ENSG00000203908"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:73362677-73364171",
+            "ensembl_id": "ENSG00000203908"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2012-06-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "KHDC3L",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "21885028",
+      "23232697",
+      "31847873",
+      "31201414"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Imprinting GeCIP Subdomain"
+    ],
+    "phenotypes": [
+      "Hydatidiform mole, recurrent, 2 OMIM:614293",
+      "hydatidiform mole, recurrent, 2 MONDO:0013671"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 1109,
+      "hash_id": null,
+      "name": "Multi locus imprinting disorders",
+      "disease_group": "Endocrinology",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.6",
+      "version_created": "2023-10-26T10:48:46.602864Z",
+      "relevant_disorders": [
+        "R417.2"
+      ],
+      "stats": {
+        "number_of_genes": 9,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ20510",
+        "PYPAF2",
+        "NBS1",
+        "PAN1",
+        "CLR19.9"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:22948",
+      "gene_name": "NLR family pyrin domain containing 2",
+      "omim_gene": [
+        "609364"
+      ],
+      "alias_name": [
+        "nucleotide-binding oligomerization domain, leucine rich repeat and pyrin domain containing 2"
+      ],
+      "gene_symbol": "NLRP2",
+      "hgnc_symbol": "NLRP2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:55464498-55512510",
+            "ensembl_id": "ENSG00000022556"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:54953130-55001142",
+            "ensembl_id": "ENSG00000022556"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-12-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "NLRP2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Other",
+    "publications": [
+      "19300480",
+      "30221575",
+      "32169557",
+      "28422141",
+      "28317850",
+      "26323243",
+      "29574422",
+      "30877238",
+      "33090377"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Imprinting GeCIP Subdomain"
+    ],
+    "phenotypes": [
+      "Beckwith-Wiedemann syndrome due to imprinting defect of 11p15 MONDO:0016475"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [
+      "watchlist",
+      "gene-checked"
+    ],
+    "panel": {
+      "id": 1109,
+      "hash_id": null,
+      "name": "Multi locus imprinting disorders",
+      "disease_group": "Endocrinology",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.6",
+      "version_created": "2023-10-26T10:48:46.602864Z",
+      "relevant_disorders": [
+        "R417.2"
+      ],
+      "stats": {
+        "number_of_genes": 9,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PYPAF8",
+        "MATER",
+        "PAN11",
+        "CLR19.8"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:21269",
+      "gene_name": "NLR family pyrin domain containing 5",
+      "omim_gene": [
+        "609658"
+      ],
+      "alias_name": [
+        "nucleotide-binding oligomerization domain, leucine rich repeat and pyrin domain containing 5",
+        "maternal antigen that embryos require"
+      ],
+      "gene_symbol": "NLRP5",
+      "hgnc_symbol": "NLRP5",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:56511092-56573179",
+            "ensembl_id": "ENSG00000171487"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:55999726-56061813",
+            "ensembl_id": "ENSG00000171487"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-12-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "NLRP5",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "26323243",
+      "31201414",
+      "31829238"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Imprinting GeCIP Subdomain"
+    ],
+    "phenotypes": [
+      "Phenotype resulting from under expression: Biparental complete hydatidiform mole, Beckwith-Wiedemann Syndrome, Multi-locus imprinting disorder",
+      "Affected tissue: all"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [
+      "gene-checked"
+    ],
+    "panel": {
+      "id": 1109,
+      "hash_id": null,
+      "name": "Multi locus imprinting disorders",
+      "disease_group": "Endocrinology",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.6",
+      "version_created": "2023-10-26T10:48:46.602864Z",
+      "relevant_disorders": [
+        "R417.2"
+      ],
+      "stats": {
+        "number_of_genes": 9,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PYPAF3",
+        "NOD12",
+        "PAN7",
+        "CLR19.4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:22947",
+      "gene_name": "NLR family pyrin domain containing 7",
+      "omim_gene": [
+        "609661"
+      ],
+      "alias_name": [
+        "nucleotide-binding oligomerization domain, leucine rich repeat and pyrin domain containing 7"
+      ],
+      "gene_symbol": "NLRP7",
+      "hgnc_symbol": "NLRP7",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:55434877-55477680",
+            "ensembl_id": "ENSG00000167634"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:54923509-54966312",
+            "ensembl_id": "ENSG00000167634"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-12-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "NLRP7",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "16462743",
+      "19246479",
+      "31201414",
+      "29574422",
+      "28916717"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Imprinting GeCIP Subdomain"
+    ],
+    "phenotypes": [
+      "Phenotype resulting from under expression: Biparental complete hydatidiform mole",
+      "Affected tissue: all (incompatible with life)",
+      "Multi Locus Imprinting Disturbance",
+      "hydatidiform mole, recurrent, 1 MONDO:0009273"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 1109,
+      "hash_id": null,
+      "name": "Multi locus imprinting disorders",
+      "disease_group": "Endocrinology",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.6",
+      "version_created": "2023-10-26T10:48:46.602864Z",
+      "relevant_disorders": [
+        "R417.2"
+      ],
+      "stats": {
+        "number_of_genes": 9,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": null,
+      "hgnc_id": "HGNC:20449",
+      "gene_name": "peptidyl arginine deiminase 6",
+      "omim_gene": [
+        "610363"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PADI6",
+      "hgnc_symbol": "PADI6",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:17698691-17728195",
+            "ensembl_id": "ENSG00000256049"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:17372196-17401699",
+            "ensembl_id": "ENSG00000276747"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-05-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "PADI6",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "32928291",
+      "33221824",
+      "27545678"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Preimplantation embryonic lethality 2 OMIM:617234",
+      "preimplantation embryonic lethality 2 MONDO:0014978",
+      "Beckwith-Wiedemann syndrome",
+      "Multi Locus Imprinting Disturbance"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 1109,
+      "hash_id": null,
+      "name": "Multi locus imprinting disorders",
+      "disease_group": "Endocrinology",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.6",
+      "version_created": "2023-10-26T10:48:46.602864Z",
+      "relevant_disorders": [
+        "R417.2"
+      ],
+      "stats": {
+        "number_of_genes": 9,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  }
+]

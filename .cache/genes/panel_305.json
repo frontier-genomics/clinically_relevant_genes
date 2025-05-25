@@ -1,0 +1,81 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "S2P"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15455",
+      "gene_name": "membrane bound transcription factor peptidase, site 2",
+      "omim_gene": [
+        "300294"
+      ],
+      "alias_name": [
+        "site-2 protease"
+      ],
+      "gene_symbol": "MBTPS2",
+      "hgnc_symbol": "MBTPS2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:21857754-21903542",
+            "ensembl_id": "ENSG00000012174"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:21839636-21885424",
+            "ensembl_id": "ENSG00000012174"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-03-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "MBTPS2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22816986",
+      "20672378",
+      "23316014"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Keratosis follicularis spinulosa decalvans, X-linked, 208800 (includes progressive cicatricial alopecia of the scalp)",
+      "KFSDX",
+      "scarring alopecia"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 305,
+      "hash_id": "568e844522c1fc1c78b67156",
+      "name": "Familial cicatricial alopecia",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Skin adnexa disorders",
+      "status": "public",
+      "version": "1.5",
+      "version_created": "2022-06-08T11:03:55.380426Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 25,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

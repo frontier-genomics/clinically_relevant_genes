@@ -1,0 +1,747 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "STSL"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:13886",
+      "gene_name": "ATP binding cassette subfamily G member 5",
+      "omim_gene": [
+        "605459"
+      ],
+      "alias_name": [
+        "sterolin 1"
+      ],
+      "gene_symbol": "ABCG5",
+      "hgnc_symbol": "ABCG5",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:44039611-44066004",
+            "ensembl_id": "ENSG00000138075"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:43812472-43838865",
+            "ensembl_id": "ENSG00000138075"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-12-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "ABCG5",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Hypercholesterolemia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 6,
+      "hash_id": "561518be22c1fc212900fb84",
+      "name": "Familial hypercholesterolaemia",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Arteriopathies",
+      "status": "public",
+      "version": "1.30",
+      "version_created": "2022-07-27T15:15:52.422518Z",
+      "relevant_disorders": [
+        "Familial Hypercholesterolaemia",
+        "Familial Hypercholesterolemia"
+      ],
+      "stats": {
+        "number_of_genes": 43,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GBD4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:13887",
+      "gene_name": "ATP binding cassette subfamily G member 8",
+      "omim_gene": [
+        "605460"
+      ],
+      "alias_name": [
+        "gallbladder disease 4",
+        "sterolin 2"
+      ],
+      "gene_symbol": "ABCG8",
+      "hgnc_symbol": "ABCG8",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:44066103-44105605",
+            "ensembl_id": "ENSG00000143921"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:43838964-43878466",
+            "ensembl_id": "ENSG00000143921"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-12-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "ABCG8",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "PMID: 23433573",
+      "25414277"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Gene part of the Global Lipid Genetic Consortium 12-SNP LDL-C gene score calculation (Talmud et al, 2013)",
+      "Gene part of the 6-SNP LDL-C gene score calculation (Futema et al, 2015)",
+      "Hypercholesterolemia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 6,
+      "hash_id": "561518be22c1fc212900fb84",
+      "name": "Familial hypercholesterolaemia",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Arteriopathies",
+      "status": "public",
+      "version": "1.30",
+      "version_created": "2022-07-27T15:15:52.422518Z",
+      "relevant_disorders": [
+        "Familial Hypercholesterolaemia",
+        "Familial Hypercholesterolemia"
+      ],
+      "stats": {
+        "number_of_genes": 43,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:603",
+      "gene_name": "apolipoprotein B",
+      "omim_gene": [
+        "107730"
+      ],
+      "alias_name": null,
+      "gene_symbol": "APOB",
+      "hgnc_symbol": "APOB",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:21224301-21266945",
+            "ensembl_id": "ENSG00000084674"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:21001429-21044073",
+            "ensembl_id": "ENSG00000084674"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "APOB",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "PMID: 23433573",
+      "25414277"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Hypercholesterolemia, familial, 2, OMIM:144010"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 6,
+      "hash_id": "561518be22c1fc212900fb84",
+      "name": "Familial hypercholesterolaemia",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Arteriopathies",
+      "status": "public",
+      "version": "1.30",
+      "version_created": "2022-07-27T15:15:52.422518Z",
+      "relevant_disorders": [
+        "Familial Hypercholesterolaemia",
+        "Familial Hypercholesterolemia"
+      ],
+      "stats": {
+        "number_of_genes": 43,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:613",
+      "gene_name": "apolipoprotein E",
+      "omim_gene": [
+        "107741"
+      ],
+      "alias_name": null,
+      "gene_symbol": "APOE",
+      "hgnc_symbol": "APOE",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:45409011-45412650",
+            "ensembl_id": "ENSG00000130203"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:44905754-44909393",
+            "ensembl_id": "ENSG00000130203"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "APOE",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23433584",
+      "22949395",
+      "26802169",
+      "11095479",
+      "16094309",
+      "22481068",
+      "24267230",
+      "34058468"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Hyperlipoproteinemia, type III\t617347"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 6,
+      "hash_id": "561518be22c1fc212900fb84",
+      "name": "Familial hypercholesterolaemia",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Arteriopathies",
+      "status": "public",
+      "version": "1.30",
+      "version_created": "2022-07-27T15:15:52.422518Z",
+      "relevant_disorders": [
+        "Familial Hypercholesterolaemia",
+        "Familial Hypercholesterolemia"
+      ],
+      "stats": {
+        "number_of_genes": 43,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CTX",
+        "CP27"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2605",
+      "gene_name": "cytochrome P450 family 27 subfamily A member 1",
+      "omim_gene": [
+        "606530"
+      ],
+      "alias_name": [
+        "cerebrotendinous xanthomatosis"
+      ],
+      "gene_symbol": "CYP27A1",
+      "hgnc_symbol": "CYP27A1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:219646472-219680016",
+            "ensembl_id": "ENSG00000135929"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:218781749-218815293",
+            "ensembl_id": "ENSG00000135929"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-08-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "CYP27A1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24442603: 29484516"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Cerebrotendinous xanthomatosis, 213700",
+      "Cerebrotendinous Xanthomatosis",
+      "CEREBROTENDINOUS XANTHOMATOSIS"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 6,
+      "hash_id": "561518be22c1fc212900fb84",
+      "name": "Familial hypercholesterolaemia",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Arteriopathies",
+      "status": "public",
+      "version": "1.30",
+      "version_created": "2022-07-27T15:15:52.422518Z",
+      "relevant_disorders": [
+        "Familial Hypercholesterolaemia",
+        "Familial Hypercholesterolemia"
+      ],
+      "stats": {
+        "number_of_genes": 43,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "LDLCQ2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6547",
+      "gene_name": "low density lipoprotein receptor",
+      "omim_gene": [
+        "606945"
+      ],
+      "alias_name": [
+        "familial hypercholesterolemia"
+      ],
+      "gene_symbol": "LDLR",
+      "hgnc_symbol": "LDLR",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:11200038-11244492",
+            "ensembl_id": "ENSG00000130164"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:11089362-11133816",
+            "ensembl_id": "ENSG00000130164"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "LDLR",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23433573",
+      "25414277",
+      "27821657"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Gene part of the Global Lipid Genetic Consortium 12-SNP LDL-C gene score calculation (Talmud et al, 2013)",
+      "Gene part of the 6-SNP LDL-C gene score calculation (Futema et al, 2015)",
+      "C3 Hypercholesterolemia, familial, 143890",
+      "LDL cholesterol level QTL2, 143890",
+      "Familial Hypercholesterolemia",
+      "Hypercholesterolemia",
+      "Familial Hypercholesterolaemia"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 6,
+      "hash_id": "561518be22c1fc212900fb84",
+      "name": "Familial hypercholesterolaemia",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Arteriopathies",
+      "status": "public",
+      "version": "1.30",
+      "version_created": "2022-07-27T15:15:52.422518Z",
+      "relevant_disorders": [
+        "Familial Hypercholesterolaemia",
+        "Familial Hypercholesterolemia"
+      ],
+      "stats": {
+        "number_of_genes": 43,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ARH",
+        "ARH2",
+        "FHCB1",
+        "FHCB2",
+        "MGC34705",
+        "DKFZp586D0624"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18640",
+      "gene_name": "low density lipoprotein receptor adaptor protein 1",
+      "omim_gene": [
+        "605747"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LDLRAP1",
+      "hgnc_symbol": "LDLRAP1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:25870071-25895377",
+            "ensembl_id": "ENSG00000157978"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:25543580-25568886",
+            "ensembl_id": "ENSG00000157978"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-02-24"
+    },
+    "entity_type": "gene",
+    "entity_name": "LDLRAP1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Hypercholesterolemia, familial, autosomal recessive, 603813",
+      "Familial Hypercholesterolemia",
+      "Hypercholesterolemia",
+      "Familial Hypercholesterolaemia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 6,
+      "hash_id": "561518be22c1fc212900fb84",
+      "name": "Familial hypercholesterolaemia",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Arteriopathies",
+      "status": "public",
+      "version": "1.30",
+      "version_created": "2022-07-27T15:15:52.422518Z",
+      "relevant_disorders": [
+        "Familial Hypercholesterolaemia",
+        "Familial Hypercholesterolemia"
+      ],
+      "stats": {
+        "number_of_genes": 43,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "LAL",
+        "CESD"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6617",
+      "gene_name": "lipase A, lysosomal acid type",
+      "omim_gene": [
+        "613497"
+      ],
+      "alias_name": [
+        "Wolman disease",
+        "lysosomal acid lipase",
+        "sterol esterase"
+      ],
+      "gene_symbol": "LIPA",
+      "hgnc_symbol": "LIPA",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:90973326-91174314",
+            "ensembl_id": "ENSG00000107798"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:89213569-89414557",
+            "ensembl_id": "ENSG00000107798"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "LIPA",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Hypercholesterolemia",
+      "Lysosomal acid lipase deficiency"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 6,
+      "hash_id": "561518be22c1fc212900fb84",
+      "name": "Familial hypercholesterolaemia",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Arteriopathies",
+      "status": "public",
+      "version": "1.30",
+      "version_created": "2022-07-27T15:15:52.422518Z",
+      "relevant_disorders": [
+        "Familial Hypercholesterolaemia",
+        "Familial Hypercholesterolemia"
+      ],
+      "stats": {
+        "number_of_genes": 43,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NARC-1",
+        "FH3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20001",
+      "gene_name": "proprotein convertase subtilisin/kexin type 9",
+      "omim_gene": [
+        "607786"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PCSK9",
+      "hgnc_symbol": "PCSK9",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:55505221-55530525",
+            "ensembl_id": "ENSG00000169174"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:55039548-55064852",
+            "ensembl_id": "ENSG00000169174"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-05-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "PCSK9",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "PMID: 23433573"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Gene part of the Global Lipid Genetic Consortium 12-SNP LDL-C gene score calculation (Talmud et al, 2013)",
+      "Hypercholesterolemia, familial, 3, 603776",
+      "{Low density lipoprotein cholesterol level QTL 1}, 603776",
+      "Familial Hypercholesterolemia",
+      "Hypercholesterolemia",
+      "Familial Hypercholesterolaemia"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 6,
+      "hash_id": "561518be22c1fc212900fb84",
+      "name": "Familial hypercholesterolaemia",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Arteriopathies",
+      "status": "public",
+      "version": "1.30",
+      "version_created": "2022-07-27T15:15:52.422518Z",
+      "relevant_disorders": [
+        "Familial Hypercholesterolaemia",
+        "Familial Hypercholesterolemia"
+      ],
+      "stats": {
+        "number_of_genes": 43,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

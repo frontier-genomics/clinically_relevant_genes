@@ -1,0 +1,306 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "PGA1",
+        "APS1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:360",
+      "gene_name": "autoimmune regulator",
+      "omim_gene": [
+        "607358"
+      ],
+      "alias_name": [
+        "autoimmune polyendocrinopathy candidiasis ectodermal dystrophy"
+      ],
+      "gene_symbol": "AIRE",
+      "hgnc_symbol": "AIRE",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "21:45705721-45718531",
+            "ensembl_id": "ENSG00000160224"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "21:44285838-44298648",
+            "ensembl_id": "ENSG00000160224"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-09-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "AIRE",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Addisons disease"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 87,
+      "hash_id": "55d1e3f522c1fc237fbd46e9",
+      "name": "Multi-organ autoimmune diabetes",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Disorders of unusual phenotypes",
+      "status": "public",
+      "version": "1.11",
+      "version_created": "2022-06-07T10:32:58.649996Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 42,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "JM2",
+        "XPID",
+        "AIID",
+        "PIDX",
+        "DIETER",
+        "SCURFIN"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6106",
+      "gene_name": "forkhead box P3",
+      "omim_gene": [
+        "300292"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FOXP3",
+      "hgnc_symbol": "FOXP3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:49106897-49121288",
+            "ensembl_id": "ENSG00000049768"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:49250436-49264826",
+            "ensembl_id": "ENSG00000049768"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-09-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "FOXP3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Immunodysregulation, polyendocrinopathy, and enteropathy, X-linked, 304790",
+      "{Diabetes mellitus, type I, susceptibility to}, 222100",
+      "Neonatal Diabetes"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 87,
+      "hash_id": "55d1e3f522c1fc237fbd46e9",
+      "name": "Multi-organ autoimmune diabetes",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Disorders of unusual phenotypes",
+      "status": "public",
+      "version": "1.11",
+      "version_created": "2022-06-07T10:32:58.649996Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 42,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BGL",
+        "LAB300",
+        "LBA"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1742",
+      "gene_name": "LPS responsive beige-like anchor protein",
+      "omim_gene": [
+        "606453"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LRBA",
+      "hgnc_symbol": "LRBA",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:151185594-151936879",
+            "ensembl_id": "ENSG00000198589"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:150264531-151015727",
+            "ensembl_id": "ENSG00000198589"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-10-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "LRBA",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25468195",
+      "26206937",
+      "26745254",
+      "27057999",
+      "25479458"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 87,
+      "hash_id": "55d1e3f522c1fc237fbd46e9",
+      "name": "Multi-organ autoimmune diabetes",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Disorders of unusual phenotypes",
+      "status": "public",
+      "version": "1.11",
+      "version_created": "2022-06-07T10:32:58.649996Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 42,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "APRF"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11364",
+      "gene_name": "signal transducer and activator of transcription 3",
+      "omim_gene": [
+        "102582"
+      ],
+      "alias_name": null,
+      "gene_symbol": "STAT3",
+      "hgnc_symbol": "STAT3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:40465342-40540586",
+            "ensembl_id": "ENSG00000168610"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:42313324-42388568",
+            "ensembl_id": "ENSG00000168610"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-11-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "STAT3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "25038750",
+      "25359994"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Neonatal Diabetes"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 87,
+      "hash_id": "55d1e3f522c1fc237fbd46e9",
+      "name": "Multi-organ autoimmune diabetes",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Disorders of unusual phenotypes",
+      "status": "public",
+      "version": "1.11",
+      "version_created": "2022-06-07T10:32:58.649996Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 42,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

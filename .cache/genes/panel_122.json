@@ -1,0 +1,2127 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "YF5",
+        "A2",
+        "LRRC76"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1260",
+      "gene_name": "chromosome 21 open reading frame 2",
+      "omim_gene": [
+        "603191"
+      ],
+      "alias_name": [
+        "nuclear encoded mitochondrial protein",
+        "leucine rich repeat containing 76"
+      ],
+      "gene_symbol": "C21orf2",
+      "hgnc_symbol": "C21orf2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "21:45748827-45759285",
+            "ensembl_id": "ENSG00000160226"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "21:44328944-44339402",
+            "ensembl_id": "ENSG00000160226"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-08-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "C21orf2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26974433"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Jeune/Axial Spondylomethaphyseal dysplasia",
+      "Axial Spondylometaphyseal Dysplasia 602271"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "new-gene-name"
+    ],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DKFZP586P0123"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:24564",
+      "gene_name": "C2 calcium dependent domain containing 3",
+      "omim_gene": [
+        "615944"
+      ],
+      "alias_name": null,
+      "gene_symbol": "C2CD3",
+      "hgnc_symbol": "C2CD3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:73723763-73882255",
+            "ensembl_id": "ENSG00000168014"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:74012714-74171210",
+            "ensembl_id": "ENSG00000168014"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-10-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "C2CD3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "OROFACIODIGITAL SYNDROME XIV",
+      "OFD14, #615948"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ36090"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:26690",
+      "gene_name": "centrosomal protein 120",
+      "omim_gene": [
+        "613446"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CEP120",
+      "hgnc_symbol": "CEP120",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:122680579-122759286",
+            "ensembl_id": "ENSG00000168944"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:123344885-123423592",
+            "ensembl_id": "ENSG00000168944"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2008-08-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "CEP120",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25361962",
+      "27208211"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Short-rib thoracic dysplasia 13 with or without polydactyly \t616300",
+      "ORPHA:474  Jeune syndrome",
+      "ORPHA:475  Joubert syndrome",
+      "ORPHA:220493  Joubert syndrome with ocular defect"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ22490",
+        "CSPP",
+        "JBTS21"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:26193",
+      "gene_name": "centrosome and spindle pole associated protein 1",
+      "omim_gene": [
+        "611654"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CSPP1",
+      "hgnc_symbol": "CSPP1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:67974661-68108498",
+            "ensembl_id": "ENSG00000104218"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:67062426-67196263",
+            "ensembl_id": "ENSG00000104218"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-09-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "CSPP1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Joubert syndrome 21 \t615636",
+      "ORPHA:475  Joubert syndrome",
+      "ORPHA:397715  Joubert syndrome with Jeune asphyxiating thoracic dystrophy",
+      "ORPHA:564  Meckel syndrome"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "hdhc11",
+        "DHC2",
+        "DHC1b",
+        "DYH1B"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2962",
+      "gene_name": "dynein cytoplasmic 2 heavy chain 1",
+      "omim_gene": [
+        "603297"
+      ],
+      "alias_name": null,
+      "gene_symbol": "DYNC2H1",
+      "hgnc_symbol": "DYNC2H1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:102980160-103350591",
+            "ensembl_id": "ENSG00000187240"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:103109431-103479863",
+            "ensembl_id": "ENSG00000187240"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-11-24"
+    },
+    "entity_type": "gene",
+    "entity_name": "DYNC2H1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Short-rib thoracic dysplasia 3 with or without polydactyly, OMIM:613091"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "D2LIC",
+        "LIC3",
+        "CGI-60",
+        "DKFZP564A033"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:24595",
+      "gene_name": "dynein cytoplasmic 2 light intermediate chain 1",
+      "omim_gene": [
+        "617083"
+      ],
+      "alias_name": null,
+      "gene_symbol": "DYNC2LI1",
+      "hgnc_symbol": "DYNC2LI1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:44001178-44037149",
+            "ensembl_id": "ENSG00000138036"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:43774039-43810010",
+            "ensembl_id": "ENSG00000138036"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-11-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "DYNC2LI1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "SHORT-RIB THORACIC DYSPLASIA 15 WITH POLYDACTYLY",
+      "SRTD15 #617088"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DWF-1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3497",
+      "gene_name": "EvC ciliary complex subunit 1",
+      "omim_gene": [
+        "604831"
+      ],
+      "alias_name": null,
+      "gene_symbol": "EVC",
+      "hgnc_symbol": "EVC",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:5712924-5830772",
+            "ensembl_id": "ENSG00000072840"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:5711197-5814305",
+            "ensembl_id": "ENSG00000072840"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-04-24"
+    },
+    "entity_type": "gene",
+    "entity_name": "EVC",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Ellis-van Creveld Syndrome",
+      "Ellis-van Creveld syndrome, 225500Weyers acrodental dysostosis, 193530"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "LBN"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:19747",
+      "gene_name": "EvC ciliary complex subunit 2",
+      "omim_gene": [
+        "607261"
+      ],
+      "alias_name": [
+        "limbin"
+      ],
+      "gene_symbol": "EVC2",
+      "hgnc_symbol": "EVC2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:5544499-5711275",
+            "ensembl_id": "ENSG00000173040"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:5542772-5709548",
+            "ensembl_id": "ENSG00000173040"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-04-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "EVC2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Ellis-van Creveld syndrome"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ32915"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:26558",
+      "gene_name": "HYLS1, centriolar and ciliogenesis associated",
+      "omim_gene": [
+        "610693"
+      ],
+      "alias_name": null,
+      "gene_symbol": "HYLS1",
+      "hgnc_symbol": "HYLS1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:125753509-125770543",
+            "ensembl_id": "ENSG00000198331"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:125883614-125900648",
+            "ensembl_id": "ENSG00000198331"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-05-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "HYLS1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "HYDROLETHALUS SYNDROME 1",
+      "HLS1, # 236680"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MRK",
+        "LCK2",
+        "KIAA0936",
+        "MGC46090"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:21219",
+      "gene_name": "intestinal cell kinase",
+      "omim_gene": [
+        "612325"
+      ],
+      "alias_name": [
+        "serine/threonine-protein kinase ICK",
+        "MAK-related kinase"
+      ],
+      "gene_symbol": "ICK",
+      "hgnc_symbol": "ICK",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:52866077-52926600",
+            "ensembl_id": "ENSG00000112144"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:53001279-53061802",
+            "ensembl_id": "ENSG00000112144"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-08-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "ICK",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27466187",
+      "27069622",
+      "19185282"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Endocrine-cerebroosteodysplasia, OMIM:612651",
+      "Endocrine-cerebro-osteodysplasia syndrome, MONDO:0012980"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "new-gene-name"
+    ],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "WDR140",
+        "WDR10p",
+        "SPG"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:13556",
+      "gene_name": "intraflagellar transport 122",
+      "omim_gene": [
+        "606045"
+      ],
+      "alias_name": null,
+      "gene_symbol": "IFT122",
+      "hgnc_symbol": "IFT122",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:129158968-129239198",
+            "ensembl_id": "ENSG00000163913"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:129440036-129520507",
+            "ensembl_id": "ENSG00000163913"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-11-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "IFT122",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20493458"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "CED"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "gs114",
+        "KIAA0590"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:29077",
+      "gene_name": "intraflagellar transport 140",
+      "omim_gene": [
+        "614620"
+      ],
+      "alias_name": null,
+      "gene_symbol": "IFT140",
+      "hgnc_symbol": "IFT140",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:1560428-1662111",
+            "ensembl_id": "ENSG00000187535"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:1510427-1612110",
+            "ensembl_id": "ENSG00000187535"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-11-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "IFT140",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22503633"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Mainzer-Saldino Syndrome",
+      "Short-rib thoracic dysplasia 9 with of without polydactyly, 266920"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SLB",
+        "wim",
+        "osm-1",
+        "NPHP17",
+        "BBS20"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:30391",
+      "gene_name": "intraflagellar transport 172",
+      "omim_gene": [
+        "607386"
+      ],
+      "alias_name": [
+        "wimple homolog"
+      ],
+      "gene_symbol": "IFT172",
+      "hgnc_symbol": "IFT172",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:27667238-27712656",
+            "ensembl_id": "ENSG00000138002"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:27444371-27489789",
+            "ensembl_id": "ENSG00000138002"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-11-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "IFT172",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Short-rib thoracic dysplasia 10 with or without polydactyly, 615630"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ32173",
+        "MGC16028"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:29669",
+      "gene_name": "intraflagellar transport 43",
+      "omim_gene": [
+        "614068"
+      ],
+      "alias_name": null,
+      "gene_symbol": "IFT43",
+      "hgnc_symbol": "IFT43",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:76368479-76550928",
+            "ensembl_id": "ENSG00000119650"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:75902136-76084585",
+            "ensembl_id": "ENSG00000119650"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2011-06-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "IFT43",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21378380",
+      "22791528",
+      "26892345",
+      "24027799"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Cranioectodermal dysplasia 3 \t614099"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CGI-53",
+        "NGD5",
+        "dJ1028D15.1",
+        "NGD2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15901",
+      "gene_name": "intraflagellar transport 52",
+      "omim_gene": [
+        "617094"
+      ],
+      "alias_name": null,
+      "gene_symbol": "IFT52",
+      "hgnc_symbol": "IFT52",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:42219571-42275936",
+            "ensembl_id": "ENSG00000101052"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:43590931-43647296",
+            "ensembl_id": "ENSG00000101052"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-11-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "IFT52",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27466190",
+      "26880018"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Short-rib thoracic dysplasia 16 with or without polydactyly, OMIM:617102",
+      "Short-rib thoracic dysplasia 16 with or without polydactyly, MONDO:0014915"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1374"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:29262",
+      "gene_name": "intraflagellar transport 80",
+      "omim_gene": [
+        "611177"
+      ],
+      "alias_name": null,
+      "gene_symbol": "IFT80",
+      "hgnc_symbol": "IFT80",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:159974774-160117668",
+            "ensembl_id": "ENSG00000068885"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:160256986-160399880",
+            "ensembl_id": "ENSG00000068885"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-11-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "IFT80",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "17468754",
+      "19648123",
+      "19610081"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Short-rib thoracic dysplasia 2 with or without polydactyly, 611263"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CDV-1R",
+        "MGC4027"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:14313",
+      "gene_name": "intraflagellar transport 81",
+      "omim_gene": [
+        "605489"
+      ],
+      "alias_name": null,
+      "gene_symbol": "IFT81",
+      "hgnc_symbol": "IFT81",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:110562140-110656602",
+            "ensembl_id": "ENSG00000122970"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:110124335-110218797",
+            "ensembl_id": "ENSG00000122970"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-11-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "IFT81",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26275418",
+      "28460050",
+      "27666822"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Short-Rib Polydactyly Syndrome"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Talpid3",
+        "JBTS23"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:19960",
+      "gene_name": "KIAA0586",
+      "omim_gene": [
+        "610178"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KIAA0586",
+      "hgnc_symbol": "KIAA0586",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:58894103-59015216",
+            "ensembl_id": "ENSG00000100578"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:58427385-58551289",
+            "ensembl_id": "ENSG00000100578"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-11-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "KIAA0586",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "SHORT-RIB THORACIC DYSPLASIA 14 WITH POLYDACTYLY, SRTD14 #616546"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "JBTS12"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:30497",
+      "gene_name": "kinesin family member 7",
+      "omim_gene": [
+        "611254"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KIF7",
+      "hgnc_symbol": "KIF7",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:90152020-90198682",
+            "ensembl_id": "ENSG00000166813"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:89608789-89655451",
+            "ensembl_id": "ENSG00000166813"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-02-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "KIF7",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21552264"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "ACROCALLOSAL SYNDROME, ACLS / JOUBERT SYNDROME 12 #200990"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NY-REN-55",
+        "KIAA1901"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7744",
+      "gene_name": "NIMA related kinase 1",
+      "omim_gene": [
+        "604588"
+      ],
+      "alias_name": null,
+      "gene_symbol": "NEK1",
+      "hgnc_symbol": "NEK1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:170314426-170533780",
+            "ensembl_id": "ENSG00000137601"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:169392857-169612629",
+            "ensembl_id": "ENSG00000137601"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-08-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "NEK1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Short rib-polydactyly syndrome, type IIA, 263520",
+      "Short Rib Polydactyly Syndrome"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "71-7A",
+        "JBTS10"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2567",
+      "gene_name": "OFD1, centriole and centriolar satellite protein",
+      "omim_gene": [
+        "300170"
+      ],
+      "alias_name": null,
+      "gene_symbol": "OFD1",
+      "hgnc_symbol": "OFD1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:13752832-13787480",
+            "ensembl_id": "ENSG00000046651"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:13734745-13769353",
+            "ensembl_id": "ENSG00000046651"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-10-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "OFD1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "OROFACIODIGITAL SYNDROME I, OFD1 #311200"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MGC33212"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:28482",
+      "gene_name": "Tctex1 domain containing 2",
+      "omim_gene": [
+        "617353"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TCTEX1D2",
+      "hgnc_symbol": "TCTEX1D2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:196018090-196045170",
+            "ensembl_id": "ENSG00000213123"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:196291219-196318299",
+            "ensembl_id": "ENSG00000213123"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-12-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "TCTEX1D2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26044572"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Short-rib thoracic dysplasia 17 with or without polydactyly, OMIM:617405",
+      "Short-rib thoracic dysplasia 17 with or without polydactyly, MONDO:0054565",
+      "Jeune asphyxiating thoracic dystrophy",
+      "JATD"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "new-gene-name"
+    ],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CaT1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:14006",
+      "gene_name": "transient receptor potential cation channel subfamily V member 6",
+      "omim_gene": [
+        "606680"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TRPV6",
+      "hgnc_symbol": "TRPV6",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:142568956-142583507",
+            "ensembl_id": "ENSG00000165125"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:142871203-142885762",
+            "ensembl_id": "ENSG00000165125"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-02-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "TRPV6",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "29861107"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Hyperparathyroidism, transient neonatal, 618188"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ11457",
+        "JBTS11",
+        "NPHP12",
+        "IFT139B",
+        "THM1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25660",
+      "gene_name": "tetratricopeptide repeat domain 21B",
+      "omim_gene": [
+        "612014"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TTC21B",
+      "hgnc_symbol": "TTC21B",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:166713985-166810353",
+            "ensembl_id": "ENSG00000123607"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:165857475-165953843",
+            "ensembl_id": "ENSG00000123607"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-01-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "TTC21B",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Asphyxiating Thoracic Dystrophy",
+      "Nephronophthisis 12, 613820"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Pwdmp",
+        "KIAA1638",
+        "FLJ23127",
+        "ORF26",
+        "DYF-2",
+        "Oseg6",
+        "IFT144",
+        "NPHP13"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18340",
+      "gene_name": "WD repeat domain 19",
+      "omim_gene": [
+        "608151"
+      ],
+      "alias_name": [
+        "intraflagellar transport 144 homolog (Chlamydomonas)"
+      ],
+      "gene_symbol": "WDR19",
+      "hgnc_symbol": "WDR19",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:39184024-39287430",
+            "ensembl_id": "ENSG00000157796"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:39182404-39285810",
+            "ensembl_id": "ENSG00000157796"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-04-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "WDR19",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Asphyxiating thoracic dystrophy 5, 614376"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DIC5",
+        "MGC20486",
+        "bA216B9.3",
+        "FAP133"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:28296",
+      "gene_name": "WD repeat domain 34",
+      "omim_gene": [
+        "613363"
+      ],
+      "alias_name": null,
+      "gene_symbol": "WDR34",
+      "hgnc_symbol": "WDR34",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:131395940-131419066",
+            "ensembl_id": "ENSG00000119333"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:128633661-128656787",
+            "ensembl_id": "ENSG00000119333"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2013-02-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "WDR34",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24183451"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Short-rib thoracic dysplasia 11 with or without polydactyly, 615633",
+      "Jeune Asphyxiating Thoracic Dystrophy"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "new-gene-name"
+    ],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MGC33196",
+        "KIAA1336",
+        "IFT121",
+        "IFTA1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:29250",
+      "gene_name": "WD repeat domain 35",
+      "omim_gene": [
+        "613602"
+      ],
+      "alias_name": null,
+      "gene_symbol": "WDR35",
+      "hgnc_symbol": "WDR35",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:20110021-20189892",
+            "ensembl_id": "ENSG00000118965"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:19910260-19990131",
+            "ensembl_id": "ENSG00000118965"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-03-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "WDR35",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Cranioectodermal dysplasia 2, 613610Short rib-polydactyly syndrome, type V, 614091"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ10300",
+        "FAP163"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:21862",
+      "gene_name": "WD repeat domain 60",
+      "omim_gene": [
+        "615462"
+      ],
+      "alias_name": null,
+      "gene_symbol": "WDR60",
+      "hgnc_symbol": "WDR60",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:158649269-158749438",
+            "ensembl_id": "ENSG00000126870"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:158856578-158956747",
+            "ensembl_id": "ENSG00000126870"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-04-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "WDR60",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Short-rib thoracic dysplasia 8 with or without polydactyly, 615503",
+      "Jeune Asphyxiating Thoracic Dystrophy"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "new-gene-name"
+    ],
+    "panel": {
+      "id": 122,
+      "hash_id": "554a0ac9bb5a167e4ccd1ec2",
+      "name": "Thoracic dystrophies",
+      "disease_group": "Skeletal disorders",
+      "disease_sub_group": "Skeletal dysplasias",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2025-04-23T14:31:23.116790Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 133,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

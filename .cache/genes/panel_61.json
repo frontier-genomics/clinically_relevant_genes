@@ -1,0 +1,1475 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "ACTSA"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:130",
+      "gene_name": "actin, alpha 2, smooth muscle, aorta",
+      "omim_gene": [
+        "102620"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ACTA2",
+      "hgnc_symbol": "ACTA2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:90694831-90751147",
+            "ensembl_id": "ENSG00000107796"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:88935074-88991339",
+            "ensembl_id": "ENSG00000107796"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-12-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "ACTA2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "20734336",
+      "29300374"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Multisystemic smooth muscle dysfunction syndrome, OMIM:613834"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 61,
+      "hash_id": "578e26918f62031b478bdb68",
+      "name": "Gastrointestinal neuromuscular disorders",
+      "disease_group": "Gastroenterological disorders",
+      "disease_sub_group": "Gastrointestinal disorders",
+      "status": "public",
+      "version": "1.29",
+      "version_created": "2024-08-13T09:37:43.962911Z",
+      "relevant_disorders": [
+        "Neonatal and familial gastrointestinal neuromuscular disorders",
+        "Infantile pseudo-obstruction",
+        "Early onset or familial intestinal pseudo obstruction"
+      ],
+      "stats": {
+        "number_of_genes": 30,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ACTSG"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:145",
+      "gene_name": "actin, gamma 2, smooth muscle, enteric",
+      "omim_gene": [
+        "102545"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ACTG2",
+      "hgnc_symbol": "ACTG2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:74119441-74146992",
+            "ensembl_id": "ENSG00000163017"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:73892314-73919865",
+            "ensembl_id": "ENSG00000163017"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-12-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "ACTG2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24676022",
+      "24337657"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Visceral myopathy 155310"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 61,
+      "hash_id": "578e26918f62031b478bdb68",
+      "name": "Gastrointestinal neuromuscular disorders",
+      "disease_group": "Gastroenterological disorders",
+      "disease_sub_group": "Gastrointestinal disorders",
+      "status": "public",
+      "version": "1.29",
+      "version_created": "2024-08-13T09:37:43.962911Z",
+      "relevant_disorders": [
+        "Neonatal and familial gastrointestinal neuromuscular disorders",
+        "Infantile pseudo-obstruction",
+        "Early onset or familial intestinal pseudo obstruction"
+      ],
+      "stats": {
+        "number_of_genes": 30,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "XH2",
+        "XNP"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:886",
+      "gene_name": "ATRX, chromatin remodeler",
+      "omim_gene": [
+        "300032",
+        "300504"
+      ],
+      "alias_name": [
+        "RAD54 homolog (S. cerevisiae)"
+      ],
+      "gene_symbol": "ATRX",
+      "hgnc_symbol": "ATRX",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:76760356-77041702",
+            "ensembl_id": "ENSG00000085224"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:77504878-77786269",
+            "ensembl_id": "ENSG00000085224"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-11-27"
+    },
+    "entity_type": "gene",
+    "entity_name": "ATRX",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "16688741"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Alpha-thalassemia/mental retardation syndrome 301040"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 61,
+      "hash_id": "578e26918f62031b478bdb68",
+      "name": "Gastrointestinal neuromuscular disorders",
+      "disease_group": "Gastroenterological disorders",
+      "disease_sub_group": "Gastrointestinal disorders",
+      "status": "public",
+      "version": "1.29",
+      "version_created": "2024-08-13T09:37:43.962911Z",
+      "relevant_disorders": [
+        "Neonatal and familial gastrointestinal neuromuscular disorders",
+        "Infantile pseudo-obstruction",
+        "Early onset or familial intestinal pseudo obstruction"
+      ],
+      "stats": {
+        "number_of_genes": 30,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ASAM",
+        "FLJ22415",
+        "ACAM"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:24039",
+      "gene_name": "CXADR like membrane protein",
+      "omim_gene": [
+        "611693"
+      ],
+      "alias_name": [
+        "adipocyte-specific adhesion molecule",
+        "coxsackie- and adenovirus receptor-like membrane protein",
+        "adipocyte adhesion molecule"
+      ],
+      "gene_symbol": "CLMP",
+      "hgnc_symbol": "CLMP",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:122943035-123065989",
+            "ensembl_id": "ENSG00000166250"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:123069865-123195281",
+            "ensembl_id": "ENSG00000166250"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2011-01-27"
+    },
+    "entity_type": "gene",
+    "entity_name": "CLMP",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "22155368"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Congenital short bowel syndrome  615237"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 61,
+      "hash_id": "578e26918f62031b478bdb68",
+      "name": "Gastrointestinal neuromuscular disorders",
+      "disease_group": "Gastroenterological disorders",
+      "disease_sub_group": "Gastrointestinal disorders",
+      "status": "public",
+      "version": "1.29",
+      "version_created": "2024-08-13T09:37:43.962911Z",
+      "relevant_disorders": [
+        "Neonatal and familial gastrointestinal neuromuscular disorders",
+        "Infantile pseudo-obstruction",
+        "Early onset or familial intestinal pseudo obstruction"
+      ],
+      "stats": {
+        "number_of_genes": 30,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CMD1I",
+        "CSM1",
+        "CSM2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2770",
+      "gene_name": "desmin",
+      "omim_gene": [
+        "125660"
+      ],
+      "alias_name": [
+        "intermediate filament protein"
+      ],
+      "gene_symbol": "DES",
+      "hgnc_symbol": "DES",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:220283099-220291461",
+            "ensembl_id": "ENSG00000175084"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:219418377-219426739",
+            "ensembl_id": "ENSG00000175084"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "DES",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Myopathy, myofibrillar, 1 601419"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 61,
+      "hash_id": "578e26918f62031b478bdb68",
+      "name": "Gastrointestinal neuromuscular disorders",
+      "disease_group": "Gastroenterological disorders",
+      "disease_sub_group": "Gastrointestinal disorders",
+      "status": "public",
+      "version": "1.29",
+      "version_created": "2024-08-13T09:37:43.962911Z",
+      "relevant_disorders": [
+        "Neonatal and familial gastrointestinal neuromuscular disorders",
+        "Infantile pseudo-obstruction",
+        "Early onset or familial intestinal pseudo obstruction"
+      ],
+      "stats": {
+        "number_of_genes": 30,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BMD",
+        "DXS142",
+        "DXS164",
+        "DXS206",
+        "DXS230",
+        "DXS239",
+        "DXS268",
+        "DXS269",
+        "DXS270",
+        "DXS272"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2928",
+      "gene_name": "dystrophin",
+      "omim_gene": [
+        "300377"
+      ],
+      "alias_name": [
+        "muscular dystrophy, Duchenne and Becker types"
+      ],
+      "gene_symbol": "DMD",
+      "hgnc_symbol": "DMD",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:31115794-33357558",
+            "ensembl_id": "ENSG00000198947"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:31097677-33339441",
+            "ensembl_id": "ENSG00000198947"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "DMD",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "3380114",
+      "26920808 - dystrophin deficient mice display GI disease symptoms",
+      "7999513 (article in Spanish)"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Duchenne muscular dystrophy 310200"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [
+      "gene-therapy-trial",
+      "Skewed X-inactivation"
+    ],
+    "panel": {
+      "id": 61,
+      "hash_id": "578e26918f62031b478bdb68",
+      "name": "Gastrointestinal neuromuscular disorders",
+      "disease_group": "Gastroenterological disorders",
+      "disease_sub_group": "Gastrointestinal disorders",
+      "status": "public",
+      "version": "1.29",
+      "version_created": "2024-08-13T09:37:43.962911Z",
+      "relevant_disorders": [
+        "Neonatal and familial gastrointestinal neuromuscular disorders",
+        "Infantile pseudo-obstruction",
+        "Early onset or familial intestinal pseudo obstruction"
+      ],
+      "stats": {
+        "number_of_genes": 30,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ABP-280"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3754",
+      "gene_name": "filamin A",
+      "omim_gene": [
+        "300017"
+      ],
+      "alias_name": [
+        "actin binding protein 280",
+        "alpha filamin"
+      ],
+      "gene_symbol": "FLNA",
+      "hgnc_symbol": "FLNA",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:153576892-153603006",
+            "ensembl_id": "ENSG00000196924"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:154348524-154374638",
+            "ensembl_id": "ENSG00000196924"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-03-18"
+    },
+    "entity_type": "gene",
+    "entity_name": "FLNA",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "17357080",
+      "23037936",
+      "26059841 - the two siblings who had atypical clinical courses, such as a lack of PVNH and a spontaneous improvement of CIPO. A 4-bp deletion in exon 40 was reported, and functional studies revealed that the variant induced in-frame skipping of the mutated exon, which led to the translation of a mutant FLNA missing an internal region of 41 amino acids. \"Functional analyses of the mutant protein suggested that its binding affinity to integrin, as well as its capacity to induce focal adhesions, were comparable to those of the wild-type protein. These results suggested that exon skipping of FLNA partially restored its protein function, which could contribute to amelioration of the siblings' clinical courses.\"",
+      "20871226",
+      "18854860"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Congenital short bowel syndrome, OMIM:300048",
+      "Intestinal pseudoobstruction, neuronal, OMIM:300048"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 61,
+      "hash_id": "578e26918f62031b478bdb68",
+      "name": "Gastrointestinal neuromuscular disorders",
+      "disease_group": "Gastroenterological disorders",
+      "disease_sub_group": "Gastrointestinal disorders",
+      "status": "public",
+      "version": "1.29",
+      "version_created": "2024-08-13T09:37:43.962911Z",
+      "relevant_disorders": [
+        "Neonatal and familial gastrointestinal neuromuscular disorders",
+        "Infantile pseudo-obstruction",
+        "Early onset or familial intestinal pseudo obstruction"
+      ],
+      "stats": {
+        "number_of_genes": 30,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:5389",
+      "gene_name": "iduronate 2-sulfatase",
+      "omim_gene": [
+        "300823"
+      ],
+      "alias_name": [
+        "Hunter syndrome"
+      ],
+      "gene_symbol": "IDS",
+      "hgnc_symbol": "IDS",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:148558521-148615470",
+            "ensembl_id": "ENSG00000010404"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:149476990-149521096",
+            "ensembl_id": "ENSG00000010404"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "IDS",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Mucopolysaccharidosis II 309900"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 61,
+      "hash_id": "578e26918f62031b478bdb68",
+      "name": "Gastrointestinal neuromuscular disorders",
+      "disease_group": "Gastroenterological disorders",
+      "disease_sub_group": "Gastrointestinal disorders",
+      "status": "public",
+      "version": "1.29",
+      "version_created": "2024-08-13T09:37:43.962911Z",
+      "relevant_disorders": [
+        "Neonatal and familial gastrointestinal neuromuscular disorders",
+        "Infantile pseudo-obstruction",
+        "Early onset or familial intestinal pseudo obstruction"
+      ],
+      "stats": {
+        "number_of_genes": 30,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6600",
+      "gene_name": "DNA ligase 3",
+      "omim_gene": [
+        "600940"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LIG3",
+      "hgnc_symbol": "LIG3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:33307513-33332083",
+            "ensembl_id": "ENSG00000005156"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:34980494-35009743",
+            "ensembl_id": "ENSG00000005156"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-05-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "LIG3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "33855352"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "gut dysmotility",
+      "spasticity",
+      "ataxia",
+      "repetitive behaviours",
+      "neurogenic bladder",
+      "macular degeneration",
+      "leukoencephalopathy",
+      "cerebellar atrophy",
+      "mitochondrial DNA depletion"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 61,
+      "hash_id": "578e26918f62031b478bdb68",
+      "name": "Gastrointestinal neuromuscular disorders",
+      "disease_group": "Gastroenterological disorders",
+      "disease_sub_group": "Gastrointestinal disorders",
+      "status": "public",
+      "version": "1.29",
+      "version_created": "2024-08-13T09:37:43.962911Z",
+      "relevant_disorders": [
+        "Neonatal and familial gastrointestinal neuromuscular disorders",
+        "Infantile pseudo-obstruction",
+        "Early onset or familial intestinal pseudo obstruction"
+      ],
+      "stats": {
+        "number_of_genes": 30,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SMMHC",
+        "SMHC"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7569",
+      "gene_name": "myosin heavy chain 11",
+      "omim_gene": [
+        "160745"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MYH11",
+      "hgnc_symbol": "MYH11",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:15797029-15950890",
+            "ensembl_id": "ENSG00000133392"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:15703172-15857033",
+            "ensembl_id": "ENSG00000133392"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-09-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "MYH11",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "31944481",
+      "29575632",
+      "31427716",
+      "25407000"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Megacystis-microcolon-intestinal hypoperistalsis syndrome 2 OMIM:619351, MONDO:0025708"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 61,
+      "hash_id": "578e26918f62031b478bdb68",
+      "name": "Gastrointestinal neuromuscular disorders",
+      "disease_group": "Gastroenterological disorders",
+      "disease_sub_group": "Gastrointestinal disorders",
+      "status": "public",
+      "version": "1.29",
+      "version_created": "2024-08-13T09:37:43.962911Z",
+      "relevant_disorders": [
+        "Neonatal and familial gastrointestinal neuromuscular disorders",
+        "Infantile pseudo-obstruction",
+        "Early onset or familial intestinal pseudo obstruction"
+      ],
+      "stats": {
+        "number_of_genes": 30,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "POLG1",
+        "POLGA"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9179",
+      "gene_name": "DNA polymerase gamma, catalytic subunit",
+      "omim_gene": [
+        "174763"
+      ],
+      "alias_name": null,
+      "gene_symbol": "POLG",
+      "hgnc_symbol": "POLG",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:89859534-89878092",
+            "ensembl_id": "ENSG00000140521"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:89305198-89334861",
+            "ensembl_id": "ENSG00000140521"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-02-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "POLG",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Mitochondrial DNA depletion syndrome 4B (MNGIE type) 613662"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 61,
+      "hash_id": "578e26918f62031b478bdb68",
+      "name": "Gastrointestinal neuromuscular disorders",
+      "disease_group": "Gastroenterological disorders",
+      "disease_sub_group": "Gastrointestinal disorders",
+      "status": "public",
+      "version": "1.29",
+      "version_created": "2024-08-13T09:37:43.962911Z",
+      "relevant_disorders": [
+        "Neonatal and familial gastrointestinal neuromuscular disorders",
+        "Infantile pseudo-obstruction",
+        "Early onset or familial intestinal pseudo obstruction"
+      ],
+      "stats": {
+        "number_of_genes": 30,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PTC",
+        "CDHF12",
+        "RET51",
+        "CDHR16"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9967",
+      "gene_name": "ret proto-oncogene",
+      "omim_gene": [
+        "164761"
+      ],
+      "alias_name": [
+        "cadherin-related family member 16",
+        "RET receptor tyrosine kinase",
+        "rearranged during transfection"
+      ],
+      "gene_symbol": "RET",
+      "hgnc_symbol": "RET",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:43572475-43625799",
+            "ensembl_id": "ENSG00000165731"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:43077027-43130351",
+            "ensembl_id": "ENSG00000165731"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1990-07-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "RET",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "8114938",
+      "8114939",
+      "9090527",
+      "7581377",
+      "9700200",
+      "9760196",
+      "10090908",
+      "8001158",
+      "10090908",
+      "10922382",
+      "15829955",
+      "11953745"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "{Hirschsprung disease, susceptibility to, 1} 142623"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [
+      "polygenic"
+    ],
+    "panel": {
+      "id": 61,
+      "hash_id": "578e26918f62031b478bdb68",
+      "name": "Gastrointestinal neuromuscular disorders",
+      "disease_group": "Gastroenterological disorders",
+      "disease_sub_group": "Gastrointestinal disorders",
+      "status": "public",
+      "version": "1.29",
+      "version_created": "2024-08-13T09:37:43.962911Z",
+      "relevant_disorders": [
+        "Neonatal and familial gastrointestinal neuromuscular disorders",
+        "Infantile pseudo-obstruction",
+        "Early onset or familial intestinal pseudo obstruction"
+      ],
+      "stats": {
+        "number_of_genes": 30,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "p53R2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17296",
+      "gene_name": "ribonucleotide reductase regulatory TP53 inducible subunit M2B",
+      "omim_gene": [
+        "604712"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RRM2B",
+      "hgnc_symbol": "RRM2B",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:103216730-103251346",
+            "ensembl_id": "ENSG00000048392"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:102204502-102239118",
+            "ensembl_id": "ENSG00000048392"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-01-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "RRM2B",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Mitochondrial DNA depletion syndrome 8B (MNGIE type) 612075",
+      "Mitochondrial DNA depletion syndrome 8A (encephalomyopathic type with renal tubulopathy)"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 61,
+      "hash_id": "578e26918f62031b478bdb68",
+      "name": "Gastrointestinal neuromuscular disorders",
+      "disease_group": "Gastroenterological disorders",
+      "disease_sub_group": "Gastrointestinal disorders",
+      "status": "public",
+      "version": "1.29",
+      "version_created": "2024-08-13T09:37:43.962911Z",
+      "relevant_disorders": [
+        "Neonatal and familial gastrointestinal neuromuscular disorders",
+        "Infantile pseudo-obstruction",
+        "Early onset or familial intestinal pseudo obstruction"
+      ],
+      "stats": {
+        "number_of_genes": 30,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA2004",
+        "FLJ20073"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1348",
+      "gene_name": "sterile alpha motif domain containing 9",
+      "omim_gene": [
+        "610456"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SAMD9",
+      "hgnc_symbol": "SAMD9",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:92728829-92747336",
+            "ensembl_id": "ENSG00000205413"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:93099513-93118023",
+            "ensembl_id": "ENSG00000205413"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-07-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "SAMD9",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Other - please provide details in the comments",
+    "publications": [
+      "27182967"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "MIRAGE syndrome  617053"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [
+      "missense"
+    ],
+    "panel": {
+      "id": 61,
+      "hash_id": "578e26918f62031b478bdb68",
+      "name": "Gastrointestinal neuromuscular disorders",
+      "disease_group": "Gastroenterological disorders",
+      "disease_sub_group": "Gastrointestinal disorders",
+      "status": "public",
+      "version": "1.29",
+      "version_created": "2024-08-13T09:37:43.962911Z",
+      "relevant_disorders": [
+        "Neonatal and familial gastrointestinal neuromuscular disorders",
+        "Infantile pseudo-obstruction",
+        "Early onset or familial intestinal pseudo obstruction"
+      ],
+      "stats": {
+        "number_of_genes": 30,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Nav1.9",
+        "NaN",
+        "SNS-2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10583",
+      "gene_name": "sodium voltage-gated channel alpha subunit 11",
+      "omim_gene": [
+        "604385"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SCN11A",
+      "hgnc_symbol": "SCN11A",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:38887260-38992052",
+            "ensembl_id": "ENSG00000168356"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:38845769-38950561",
+            "ensembl_id": "ENSG00000168356"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-11-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "SCN11A",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27503742\r\n25118027"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Neuropathy, hereditary sensory and autonomic, type VII 615548"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 61,
+      "hash_id": "578e26918f62031b478bdb68",
+      "name": "Gastrointestinal neuromuscular disorders",
+      "disease_group": "Gastroenterological disorders",
+      "disease_sub_group": "Gastrointestinal disorders",
+      "status": "public",
+      "version": "1.29",
+      "version_created": "2024-08-13T09:37:43.962911Z",
+      "relevant_disorders": [
+        "Neonatal and familial gastrointestinal neuromuscular disorders",
+        "Infantile pseudo-obstruction",
+        "Early onset or familial intestinal pseudo obstruction"
+      ],
+      "stats": {
+        "number_of_genes": 30,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DOM",
+        "WS4",
+        "WS2E"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11190",
+      "gene_name": "SRY-box 10",
+      "omim_gene": [
+        "602229"
+      ],
+      "alias_name": [
+        "dominant megacolon, mouse, human homolog of"
+      ],
+      "gene_symbol": "SOX10",
+      "hgnc_symbol": "SOX10",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:38366693-38383429",
+            "ensembl_id": "ENSG00000100146"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:37970686-37987422",
+            "ensembl_id": "ENSG00000100146"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-01-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "SOX10",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Waardenburg syndrome, type 4C 613266"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 61,
+      "hash_id": "578e26918f62031b478bdb68",
+      "name": "Gastrointestinal neuromuscular disorders",
+      "disease_group": "Gastroenterological disorders",
+      "disease_sub_group": "Gastrointestinal disorders",
+      "status": "public",
+      "version": "1.29",
+      "version_created": "2024-08-13T09:37:43.962911Z",
+      "relevant_disorders": [
+        "Neonatal and familial gastrointestinal neuromuscular disorders",
+        "Infantile pseudo-obstruction",
+        "Early onset or familial intestinal pseudo obstruction"
+      ],
+      "stats": {
+        "number_of_genes": 30,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ20533"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:26050",
+      "gene_name": "transmembrane protein 70",
+      "omim_gene": [
+        "612418"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TMEM70",
+      "hgnc_symbol": "TMEM70",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:74884672-74895018",
+            "ensembl_id": "ENSG00000175606"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:73972437-73982783",
+            "ensembl_id": "ENSG00000175606"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-08-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "TMEM70",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Mitochondrial complex V (ATP synthase) deficiency, nuclear type 2 614052"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 61,
+      "hash_id": "578e26918f62031b478bdb68",
+      "name": "Gastrointestinal neuromuscular disorders",
+      "disease_group": "Gastroenterological disorders",
+      "disease_sub_group": "Gastrointestinal disorders",
+      "status": "public",
+      "version": "1.29",
+      "version_created": "2024-08-13T09:37:43.962911Z",
+      "relevant_disorders": [
+        "Neonatal and familial gastrointestinal neuromuscular disorders",
+        "Infantile pseudo-obstruction",
+        "Early onset or familial intestinal pseudo obstruction"
+      ],
+      "stats": {
+        "number_of_genes": 30,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3148",
+      "gene_name": "thymidine phosphorylase",
+      "omim_gene": [
+        "131222"
+      ],
+      "alias_name": [
+        "gliostatin"
+      ],
+      "gene_symbol": "TYMP",
+      "hgnc_symbol": "TYMP",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:50964181-50968485",
+            "ensembl_id": "ENSG00000025708"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:50525752-50530056",
+            "ensembl_id": "ENSG00000025708"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2008-01-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "TYMP",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Mitochondrial DNA depletion syndrome 1 (MNGIE type) 603041"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 61,
+      "hash_id": "578e26918f62031b478bdb68",
+      "name": "Gastrointestinal neuromuscular disorders",
+      "disease_group": "Gastroenterological disorders",
+      "disease_sub_group": "Gastrointestinal disorders",
+      "status": "public",
+      "version": "1.29",
+      "version_created": "2024-08-13T09:37:43.962911Z",
+      "relevant_disorders": [
+        "Neonatal and familial gastrointestinal neuromuscular disorders",
+        "Infantile pseudo-obstruction",
+        "Early onset or familial intestinal pseudo obstruction"
+      ],
+      "stats": {
+        "number_of_genes": 30,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

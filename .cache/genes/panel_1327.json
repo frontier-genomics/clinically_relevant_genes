@@ -1,0 +1,76 @@
+[
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3542",
+      "gene_name": "coagulation factor V",
+      "omim_gene": [
+        "612309"
+      ],
+      "alias_name": null,
+      "gene_symbol": "F5",
+      "hgnc_symbol": "F5",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:169483404-169555826",
+            "ensembl_id": "ENSG00000198734"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:169514166-169586588",
+            "ensembl_id": "ENSG00000198734"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "F5",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green"
+    ],
+    "phenotypes": [],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 1327,
+      "hash_id": null,
+      "name": "Factor V deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.1",
+      "version_created": "2023-09-14T12:49:07.251128Z",
+      "relevant_disorders": [
+        "R115"
+      ],
+      "stats": {
+        "number_of_genes": 1,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

@@ -1,0 +1,2146 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "DKFZp761P0710",
+        "KIAA0686",
+        "FEB4",
+        "VLGR1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17416",
+      "gene_name": "adhesion G protein-coupled receptor V1",
+      "omim_gene": [
+        "602851"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ADGRV1",
+      "hgnc_symbol": "ADGRV1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:89825161-90460038",
+            "ensembl_id": "ENSG00000164199"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:90529344-91164437",
+            "ensembl_id": "ENSG00000164199"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2015-03-03"
+    },
+    "entity_type": "gene",
+    "entity_name": "ADGRV1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "14740321",
+      "26432996",
+      "25743181",
+      "25572244",
+      "14740321",
+      "25743181",
+      "25572244",
+      "23035094",
+      "25406310",
+      "17295842",
+      "16775142"
+    ],
+    "evidence": [
+      "ClinGen",
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Usher Syndrome, Type 2C",
+      "Orphanet:231178",
+      "OMIM:605472"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0328"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:428",
+      "gene_name": "ALMS1, centrosome and basal body associated protein",
+      "omim_gene": [
+        "606844"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ALMS1",
+      "hgnc_symbol": "ALMS1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:73612886-73837920",
+            "ensembl_id": "ENSG00000116127"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:73385758-73610793",
+            "ensembl_id": "ENSG00000116127"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-10-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "ALMS1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11941369",
+      "27523285",
+      "11941369",
+      "16000322",
+      "21071598",
+      "11941370"
+    ],
+    "evidence": [
+      "ClinGen",
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Alstrom syndrome",
+      "ORPHA64",
+      "OMIM:203800"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ATF6A"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:791",
+      "gene_name": "activating transcription factor 6",
+      "omim_gene": [
+        "605537"
+      ],
+      "alias_name": [
+        "activating transcription factor 6 alpha"
+      ],
+      "gene_symbol": "ATF6",
+      "hgnc_symbol": "ATF6",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:161736084-161933860",
+            "ensembl_id": "ENSG00000118217"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:161766294-161964070",
+            "ensembl_id": "ENSG00000118217"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-12-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "ATF6",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26063662",
+      "26029869"
+    ],
+    "evidence": [
+      "ClinGen",
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Achromatopsia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:939",
+      "gene_name": "BCL2 associated athanogene 3",
+      "omim_gene": [
+        "603883"
+      ],
+      "alias_name": null,
+      "gene_symbol": "BAG3",
+      "hgnc_symbol": "BAG3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:121410882-121437331",
+            "ensembl_id": "ENSG00000151929"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:119651370-119677819",
+            "ensembl_id": "ENSG00000151929"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-04-23"
+    },
+    "entity_type": "gene",
+    "entity_name": "BAG3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "19085932",
+      "20605452",
+      "25208129",
+      "25728519",
+      "26545904",
+      "27443559",
+      "22734908",
+      "16936253",
+      "19085932",
+      "16936253",
+      "20884878"
+    ],
+    "evidence": [
+      "ClinGen",
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "myofibrillar myopathy 6",
+      "ORPHA593",
+      "OMIM 612954"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1242",
+      "gene_name": "complement C1q B chain",
+      "omim_gene": [
+        "120570"
+      ],
+      "alias_name": null,
+      "gene_symbol": "C1QB",
+      "hgnc_symbol": "C1QB",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:22979255-22988031",
+            "ensembl_id": "ENSG00000173369"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:22652762-22661538",
+            "ensembl_id": "ENSG00000173369"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "C1QB",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "9476130",
+      "17513176",
+      "2894352",
+      "23651859",
+      "24160257",
+      "25454803",
+      "17513176",
+      "24160257",
+      "12133956"
+    ],
+    "evidence": [
+      "ClinGen",
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Immunodeficiency due to an early component of complement deficiency",
+      "ORPHA169147",
+      "OMIM 613652"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1674",
+      "gene_name": "CD3e molecule",
+      "omim_gene": [
+        "186830"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CD3E",
+      "hgnc_symbol": "CD3E",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:118175260-118186890",
+            "ensembl_id": "ENSG00000198851"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:118304545-118316175",
+            "ensembl_id": "ENSG00000198851"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "CD3E",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "8490660",
+      "15546002",
+      "24515816",
+      "1828760",
+      "1370449",
+      "24515816",
+      "15546002",
+      "7937778"
+    ],
+    "evidence": [
+      "ClinGen",
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Immunodeficiency 18",
+      "ORPHA183660",
+      "OMIM 615615"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CDHR23"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:13733",
+      "gene_name": "cadherin related 23",
+      "omim_gene": [
+        "605516"
+      ],
+      "alias_name": [
+        "cadherin-related family member 23"
+      ],
+      "gene_symbol": "CDH23",
+      "hgnc_symbol": "CDH23",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:73156691-73575702",
+            "ensembl_id": "ENSG00000107736"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:71396934-71815947",
+            "ensembl_id": "ENSG00000107736"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-10-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "CDH23",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11090341",
+      "12075507",
+      "11090341",
+      "12407180",
+      "20513143",
+      "11750125",
+      "21689626"
+    ],
+    "evidence": [
+      "ClinGen",
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Usher Syndrome, Type 1",
+      "OrphaNet 231169",
+      "OMIM 276900"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ12643"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25740",
+      "gene_name": "centrosomal protein 78",
+      "omim_gene": [
+        "617110"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CEP78",
+      "hgnc_symbol": "CEP78",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:80850978-80894606",
+            "ensembl_id": "ENSG00000148019"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:78236062-78279690",
+            "ensembl_id": "ENSG00000148019"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-12-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "CEP78",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "28005958",
+      "27588451",
+      "27588452",
+      "27627988"
+    ],
+    "evidence": [
+      "ClinGen",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Cone-Rod Dystrophy and Hearing Loss",
+      "CRDHL",
+      "OMIM:617236"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Dicer",
+        "KIAA0928",
+        "K12H4.8-LIKE",
+        "HERNA"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17098",
+      "gene_name": "dicer 1, ribonuclease III",
+      "omim_gene": [
+        "606241"
+      ],
+      "alias_name": [
+        "dicer 1, double-stranded RNA-specific endoribonuclease"
+      ],
+      "gene_symbol": "DICER1",
+      "hgnc_symbol": "DICER1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:95552565-95624347",
+            "ensembl_id": "ENSG00000100697"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:95086228-95158010",
+            "ensembl_id": "ENSG00000100697"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-05-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "DICER1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "19556464",
+      "22180160",
+      "25118636",
+      "19556464",
+      "16452165"
+    ],
+    "evidence": [
+      "ClinGen",
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Pleuropulmonary Blastoma",
+      "ORPHA64742",
+      "OMIM 601200"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MCMT",
+        "CXXC9"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2976",
+      "gene_name": "DNA methyltransferase 1",
+      "omim_gene": [
+        "126375"
+      ],
+      "alias_name": null,
+      "gene_symbol": "DNMT1",
+      "hgnc_symbol": "DNMT1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:10244021-10341962",
+            "ensembl_id": "ENSG00000130816"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:10133345-10231286",
+            "ensembl_id": "ENSG00000130816"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-06-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "DNMT1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22328086",
+      "23904686",
+      "24727570",
+      "25678562",
+      "22328086",
+      "27602171",
+      "21532572",
+      "23521649",
+      "23365052",
+      "21532572",
+      "25033457"
+    ],
+    "evidence": [
+      "ClinGen",
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "DNMT1 Methylopathy",
+      "ORPHA314404",
+      "OMIM 604121",
+      "autosomal dominant cerebellar ataxia, deafness and narcolepsy"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CEK2",
+        "JTK4",
+        "CD333"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3690",
+      "gene_name": "fibroblast growth factor receptor 3",
+      "omim_gene": [
+        "134934"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FGFR3",
+      "hgnc_symbol": "FGFR3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:1795034-1810599",
+            "ensembl_id": "ENSG00000068078"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:1793307-1808872",
+            "ensembl_id": "ENSG00000068078"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-06-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "FGFR3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "8078586",
+      "7913883",
+      "9811582",
+      "10200283"
+    ],
+    "evidence": [
+      "ClinGen",
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Achondroplasia",
+      "ORPHA15",
+      "OMIM 100800"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "COMT2",
+        "CFAP111"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25033",
+      "gene_name": "leucine rich transmembrane and O-methyltransferase domain containing",
+      "omim_gene": [
+        "612414"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LRTOMT",
+      "hgnc_symbol": "LRTOMT",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:71791382-71821828",
+            "ensembl_id": "ENSG00000184154"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:72080331-72110782",
+            "ensembl_id": "ENSG00000184154"
+          },
+          "107": {
+            "location": "11:72080331-72110782",
+            "ensembl_id": "ENSG00000284922"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2008-11-27"
+    },
+    "entity_type": "gene",
+    "entity_name": "LRTOMT",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18953341",
+      "18794526",
+      "21739586",
+      "18953341",
+      "18794526",
+      "21739586",
+      "23053991",
+      "18794526",
+      "18953341",
+      "18794526"
+    ],
+    "evidence": [
+      "ClinGen",
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Sensorineural hearing loss",
+      "OrphaNet: ORPHA90636",
+      "OMIM:611451"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ11005",
+        "PNG1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17646",
+      "gene_name": "N-glycanase 1",
+      "omim_gene": [
+        "610661"
+      ],
+      "alias_name": [
+        "peptide-N(4)-(N-acetyl-beta-glucosaminyl)asparagine amidase"
+      ],
+      "gene_symbol": "NGLY1",
+      "hgnc_symbol": "NGLY1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:25760435-25831530",
+            "ensembl_id": "ENSG00000151092"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:25718944-25790039",
+            "ensembl_id": "ENSG00000151092"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-06-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "NGLY1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22581936",
+      "25220016",
+      "24651605",
+      "26350515",
+      "25707956",
+      "25900930",
+      "25605922"
+    ],
+    "evidence": [
+      "ClinGen",
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Alacrimia-choreoathetosis-liver dysfunction syndrome",
+      "OrphaNet: ORPHA404454",
+      "OMIM:615273"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FER1L2",
+        "DFNB6"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8515",
+      "gene_name": "otoferlin",
+      "omim_gene": [
+        "603681"
+      ],
+      "alias_name": [
+        "fer-1-like family member 2"
+      ],
+      "gene_symbol": "OTOF",
+      "hgnc_symbol": "OTOF",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:26680071-26781566",
+            "ensembl_id": "ENSG00000115155"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:26457203-26558698",
+            "ensembl_id": "ENSG00000115155"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-03-31"
+    },
+    "entity_type": "gene",
+    "entity_name": "OTOF",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "10192385",
+      "12127154",
+      "24135434",
+      "11483641",
+      "17055430",
+      "19417007"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "ClinGen"
+    ],
+    "phenotypes": [
+      "Sensorineural Hearing Loss (Auditory Neuropathy)",
+      "OrphaNet 90636",
+      "OMIM 601071"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ21816",
+        "FANCN"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:26144",
+      "gene_name": "partner and localizer of BRCA2",
+      "omim_gene": [
+        "610355"
+      ],
+      "alias_name": [
+        "Fanconi anemia, complementation group N"
+      ],
+      "gene_symbol": "PALB2",
+      "hgnc_symbol": "PALB2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:23614488-23652631",
+            "ensembl_id": "ENSG00000083093"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:23603160-23641310",
+            "ensembl_id": "ENSG00000083093"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-01-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "PALB2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "17287723",
+      "21285249",
+      "24136930",
+      "25225577",
+      "19383810",
+      "25959805",
+      "16793542",
+      "23657012"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "ClinGen"
+    ],
+    "phenotypes": [
+      "Hereditary breast cancer",
+      "OrphaNet ORPHA227535",
+      "OMIM114480"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CDHR15"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:14674",
+      "gene_name": "protocadherin related 15",
+      "omim_gene": [
+        "605514"
+      ],
+      "alias_name": [
+        "cadherin-related family member 15"
+      ],
+      "gene_symbol": "PCDH15",
+      "hgnc_symbol": "PCDH15",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:55562531-57387702",
+            "ensembl_id": "ENSG00000150275"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:53802771-55627942",
+            "ensembl_id": "ENSG00000150275"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-02-27"
+    },
+    "entity_type": "gene",
+    "entity_name": "PCDH15",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11398101",
+      "11487575",
+      "15928608",
+      "11138007",
+      "16260500",
+      "15634702"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "ClinGen"
+    ],
+    "phenotypes": [
+      "Usher syndrome type 1F",
+      "OrphaNet ORPHA231169",
+      "OMIM602083"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0386",
+        "DIFF48",
+        "MYONAP"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:13872",
+      "gene_name": "RHO family interacting cell polarization regulator 2",
+      "omim_gene": [
+        "611410"
+      ],
+      "alias_name": [
+        "myogenesis-related and NCAM-associated protein homolog (chicken)"
+      ],
+      "gene_symbol": "RIPOR2",
+      "hgnc_symbol": "RIPOR2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:24797601-25042238",
+            "ensembl_id": "ENSG00000111913"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:24804282-25042018",
+            "ensembl_id": "ENSG00000111913"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2017-02-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "RIPOR2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24958875",
+      "27269051"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "ClinGen"
+    ],
+    "phenotypes": [
+      "autosomal recessive nonsyndromic deafness 104"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MGC88819",
+        "S10"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10383",
+      "gene_name": "ribosomal protein S10",
+      "omim_gene": [
+        "603632"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RPS10",
+      "hgnc_symbol": "RPS10",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:34385231-34393902",
+            "ensembl_id": "ENSG00000124614"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:34417454-34426125",
+            "ensembl_id": "ENSG00000124614"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-07-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "RPS10",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20116044",
+      "25946618",
+      "22510774",
+      "22939629",
+      "22863883"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "ClinGen"
+    ],
+    "phenotypes": [
+      "Diamond-Blackfan anemia",
+      "OrphaNet ORPHA124",
+      "OMIM 613308"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "S24"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10411",
+      "gene_name": "ribosomal protein S24",
+      "omim_gene": [
+        "602412"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RPS24",
+      "hgnc_symbol": "RPS24",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:79793518-79816570",
+            "ensembl_id": "ENSG00000138326"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:78033760-78056812",
+            "ensembl_id": "ENSG00000138326"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1990-08-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "RPS24",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "19773262",
+      "23812780",
+      "25946618",
+      "17186470",
+      "18230666",
+      "22939629"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "ClinGen"
+    ],
+    "phenotypes": [
+      "Diamond-Blackfan anemia",
+      "OrphaNet ORPHA124",
+      "OMIM 610629"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10896",
+      "gene_name": "SKI proto-oncogene",
+      "omim_gene": [
+        "164780"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SKI",
+      "hgnc_symbol": "SKI",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:2160134-2241558",
+            "ensembl_id": "ENSG00000157933"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:2228695-2310119",
+            "ensembl_id": "ENSG00000157933"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "SKI",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23103230",
+      "23023332"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "ClinGen"
+    ],
+    "phenotypes": [
+      "Shprintzen-Goldberg syndrome",
+      "OrphaNet ORPHA2462",
+      "OMIM182212"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "JV15-2",
+        "HsT17436"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6769",
+      "gene_name": "SMAD family member 3",
+      "omim_gene": [
+        "603109"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SMAD3",
+      "hgnc_symbol": "SMAD3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:67356101-67487533",
+            "ensembl_id": "ENSG00000166949"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:67063763-67195195",
+            "ensembl_id": "ENSG00000166949"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-05-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "SMAD3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21217753",
+      "21778426",
+      "22167769",
+      "17589920",
+      "23782924",
+      "11285272"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "ClinGen"
+    ],
+    "phenotypes": [
+      "Aneurysm-osteoarthritis syndrome",
+      "OrphaNet ORPHA284984",
+      "OMIM 613795"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16513",
+      "gene_name": "transmembrane channel like 1",
+      "omim_gene": [
+        "606706"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TMC1",
+      "hgnc_symbol": "TMC1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:75136717-75451267",
+            "ensembl_id": "ENSG00000165091"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:72521801-72836351",
+            "ensembl_id": "ENSG00000165091"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-10-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "TMC1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11850618",
+      "18616530",
+      "25114259",
+      "16627570",
+      "26157030",
+      "22105175"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "ClinGen"
+    ],
+    "phenotypes": [
+      "Sensorineural hearing loss",
+      "OrphaNet ORPHA90636",
+      "OMIM600974"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PDZ73",
+        "harmonin",
+        "NY-CO-37",
+        "NY-CO-38",
+        "PDZ-73",
+        "AIE-75",
+        "PDZD7C"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12597",
+      "gene_name": "USH1 protein network component harmonin",
+      "omim_gene": [
+        "605242"
+      ],
+      "alias_name": [
+        "harmonin"
+      ],
+      "gene_symbol": "USH1C",
+      "hgnc_symbol": "USH1C",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:17515442-17565963",
+            "ensembl_id": "ENSG00000006611"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:17493895-17544416",
+            "ensembl_id": "ENSG00000006611"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-06-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "USH1C",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "10973247",
+      "10973248",
+      "11239869",
+      "21203349"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "ClinGen"
+    ],
+    "phenotypes": [
+      "Usher Syndrome, Type 1",
+      "OrphaNet ORPHA231169",
+      "OMIM276904"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Sans",
+        "FLJ33924",
+        "ANKS4A"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16356",
+      "gene_name": "USH1 protein network component sans",
+      "omim_gene": [
+        "607696"
+      ],
+      "alias_name": null,
+      "gene_symbol": "USH1G",
+      "hgnc_symbol": "USH1G",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:72912176-72919351",
+            "ensembl_id": "ENSG00000182040"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:74916084-74923256",
+            "ensembl_id": "ENSG00000182040"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-12-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "USH1G",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11941484",
+      "12588794",
+      "27583663",
+      "25798947",
+      "24608321",
+      "17923142",
+      "26936824",
+      "22381527",
+      "21436032"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "ClinGen"
+    ],
+    "phenotypes": [
+      "Usher Syndrome, Type 1",
+      "OrphaNet ORPHA231169",
+      "OMIM606943"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "RP39"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12601",
+      "gene_name": "usherin",
+      "omim_gene": [
+        "608400"
+      ],
+      "alias_name": null,
+      "gene_symbol": "USH2A",
+      "hgnc_symbol": "USH2A",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:215796236-216596738",
+            "ensembl_id": "ENSG00000042781"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:215622894-216423396",
+            "ensembl_id": "ENSG00000042781"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1990-03-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "USH2A",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "9624053",
+      "25211151",
+      "20497194",
+      "16301217",
+      "22004887",
+      "17360538",
+      "19959642",
+      "26401052"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "ClinGen"
+    ],
+    "phenotypes": [
+      "Usher syndrome type 2",
+      "OrphaNet ORPHA231178",
+      "OMIM276901"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CIP98",
+        "USH2D",
+        "PDZD7B"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16361",
+      "gene_name": "whirlin",
+      "omim_gene": [
+        "607928"
+      ],
+      "alias_name": null,
+      "gene_symbol": "WHRN",
+      "hgnc_symbol": "WHRN",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:117164360-117267730",
+            "ensembl_id": "ENSG00000095397"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:114402080-114505450",
+            "ensembl_id": "ENSG00000095397"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2016-05-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "WHRN",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "17171570",
+      "21738389",
+      "22147658",
+      "26338283",
+      "12833159",
+      "16434480",
+      "20502675",
+      "12833159",
+      "20502675",
+      "28254438",
+      "27117407"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "ClinGen"
+    ],
+    "phenotypes": [
+      "Usher syndrome type 2D"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 64,
+      "hash_id": "58ee38f88f62033bda307d54",
+      "name": "ClinGen Gene Validity Curations",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.65",
+      "version_created": "2024-04-09T15:06:35.122440Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "ClinGen Curated genes",
+          "slug": "clingen-curated-genes",
+          "description": "ClinGen Curated genes"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

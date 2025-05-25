@@ -1,0 +1,3237 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "SUR2",
+        "CMD1O"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:60",
+      "gene_name": "ATP binding cassette subfamily C member 9",
+      "omim_gene": [
+        "601439"
+      ],
+      "alias_name": [
+        "sulfonylurea receptor 2"
+      ],
+      "gene_symbol": "ABCC9",
+      "hgnc_symbol": "ABCC9",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:21950335-22094336",
+            "ensembl_id": "ENSG00000069431"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:21797401-21942529",
+            "ensembl_id": "ENSG00000069431"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-10-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "ABCC9",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27532257",
+      "15034580"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Wessex and West Midlands GLH",
+      "Expert Review Green",
+      "UKGTN",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Cardiomyopathy, dilated, 1O",
+      "Cardiomyopathy, dilated, 1O (608569)",
+      "Atrial fibrillation, familial, 12 (614050)",
+      "Dilated Cardiomyopathy, Dominant"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CMD1R"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:143",
+      "gene_name": "actin, alpha, cardiac muscle 1",
+      "omim_gene": [
+        "102540"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ACTC1",
+      "hgnc_symbol": "ACTC1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:35080297-35088340",
+            "ensembl_id": "ENSG00000159251"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:34788096-34796139",
+            "ensembl_id": "ENSG00000159251"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-08-24"
+    },
+    "entity_type": "gene",
+    "entity_name": "ACTC1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27532257",
+      "26061005"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Expert Review Green",
+      "UKGTN",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Atrial septal defect 5 (612794)",
+      "Cardiomyopathy, hypertrophic, 11 (612098)",
+      "Cardiomyopathy, dilated, 1R",
+      "Left ventricular noncompaction 4 (613424)",
+      "Cardiomyopathy, dilated, 1R (613424)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:164",
+      "gene_name": "actinin alpha 2",
+      "omim_gene": [
+        "102573"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ACTN2",
+      "hgnc_symbol": "ACTN2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:236849754-236927931",
+            "ensembl_id": "ENSG00000077522"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:236686454-236764631",
+            "ensembl_id": "ENSG00000077522"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-07-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "ACTN2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27532257",
+      "25224718",
+      "26312134"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Expert Review Green",
+      "UKGTN",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Cardiomyopathy, dilated, 1AA, with or without LVNC (612158)",
+      "Dilated Cardiomyopathy, Dominant",
+      "Cardiomyopathy, hypertrophic, 23, with or without LVNC (612158)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:939",
+      "gene_name": "BCL2 associated athanogene 3",
+      "omim_gene": [
+        "603883"
+      ],
+      "alias_name": null,
+      "gene_symbol": "BAG3",
+      "hgnc_symbol": "BAG3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:121410882-121437331",
+            "ensembl_id": "ENSG00000151929"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:119651370-119677819",
+            "ensembl_id": "ENSG00000151929"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-04-23"
+    },
+    "entity_type": "gene",
+    "entity_name": "BAG3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "Expert Review Green",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Expert list",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Cardiomyopathy, dilated, 1HH"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CLP",
+        "MLP",
+        "CMD1M"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2472",
+      "gene_name": "cysteine and glycine rich protein 3",
+      "omim_gene": [
+        "600824"
+      ],
+      "alias_name": [
+        "cardiac LIM protein"
+      ],
+      "gene_symbol": "CSRP3",
+      "hgnc_symbol": "CSRP3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:19203578-19232120",
+            "ensembl_id": "ENSG00000129170"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:19182030-19210573",
+            "ensembl_id": "ENSG00000129170"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-07-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "CSRP3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27532257",
+      "18505755"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Expert Review Green",
+      "UKGTN",
+      "Emory Genetics Laboratory",
+      "Expert list",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Cardiomyopathy, dilated, 1M",
+      "Cardiomyopathy, hypertrophic, 12 (612124)",
+      "?Cardiomyopathy, dilated, 1M (607482)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CMD1I",
+        "CSM1",
+        "CSM2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2770",
+      "gene_name": "desmin",
+      "omim_gene": [
+        "125660"
+      ],
+      "alias_name": [
+        "intermediate filament protein"
+      ],
+      "gene_symbol": "DES",
+      "hgnc_symbol": "DES",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:220283099-220291461",
+            "ensembl_id": "ENSG00000175084"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:219418377-219426739",
+            "ensembl_id": "ENSG00000175084"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "DES",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27532257",
+      "20186049"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Expert Review Green",
+      "UKGTN",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Scapuloperoneal syndrome, neurogenic, Kaeser type (181400)",
+      "Cardiomyopathy, dilated, 1I,",
+      "Cardiomyopathy, dilated, 1I, (604765)",
+      "Myopathy, myofibrillar, 1 (601419)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BMD",
+        "DXS142",
+        "DXS164",
+        "DXS206",
+        "DXS230",
+        "DXS239",
+        "DXS268",
+        "DXS269",
+        "DXS270",
+        "DXS272"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2928",
+      "gene_name": "dystrophin",
+      "omim_gene": [
+        "300377"
+      ],
+      "alias_name": [
+        "muscular dystrophy, Duchenne and Becker types"
+      ],
+      "gene_symbol": "DMD",
+      "hgnc_symbol": "DMD",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:31115794-33357558",
+            "ensembl_id": "ENSG00000198947"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:31097677-33339441",
+            "ensembl_id": "ENSG00000198947"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "DMD",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Cardiomyopathy, dilated, 3B",
+      "Dilated Cardiomyopathy, X-Linked"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [
+      "Skewed X-inactivation"
+    ],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KPPS2",
+        "PPKS2",
+        "DPI",
+        "DPII"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3052",
+      "gene_name": "desmoplakin",
+      "omim_gene": [
+        "125647"
+      ],
+      "alias_name": null,
+      "gene_symbol": "DSP",
+      "hgnc_symbol": "DSP",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:7541808-7586950",
+            "ensembl_id": "ENSG00000096696"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:7541575-7586717",
+            "ensembl_id": "ENSG00000096696"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-03-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "DSP",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "Expert Review Green",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Cardiomyopathy, dilated, with woolly hair and keratoderma, OMIM:605676 (AR)",
+      "Dilated cardiomyopathy with woolly hair, keratoderma, and tooth agenesis, OMIM:615821 (AD)",
+      "Arrhythmogenic right ventricular dysplasia 8, OMIM:607450 (AD)"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "hEPG5"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:29331",
+      "gene_name": "ectopic P-granules autophagy protein 5 homolog",
+      "omim_gene": [
+        "615068"
+      ],
+      "alias_name": null,
+      "gene_symbol": "EPG5",
+      "hgnc_symbol": "EPG5",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "18:43427574-43547240",
+            "ensembl_id": "ENSG00000152223"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "18:45847609-45967274",
+            "ensembl_id": "ENSG00000152223"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2011-03-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "EPG5",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23222957",
+      "25331754",
+      "26917586",
+      "26395118",
+      "23838600",
+      "23674064",
+      "28624465"
+    ],
+    "evidence": [
+      "South West GLH",
+      "Wessex and West Midlands GLH",
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Vici syndrome, 242840",
+      "IMMUNODEFICIENCY WITH CLEFT LIP/PALATE, CATARACT, HYPOPIGMENTATION, AND ABSENT CORPUS CALLOSUM"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3522",
+      "gene_name": "EYA transcriptional coactivator and phosphatase 4",
+      "omim_gene": [
+        "603550"
+      ],
+      "alias_name": null,
+      "gene_symbol": "EYA4",
+      "hgnc_symbol": "EYA4",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:133561736-133853258",
+            "ensembl_id": "ENSG00000112319"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:133240598-133532120",
+            "ensembl_id": "ENSG00000112319"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-07-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "EYA4",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27532257",
+      "15735644"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Wessex and West Midlands GLH",
+      "Expert Review Green",
+      "UKGTN",
+      "Expert list",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "?Cardiomyopathy, dilated, 1J (605362)",
+      "Deafness, autosomal dominant 10 (601316)",
+      "Cardiomyopathy, dilated, 1J"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "LEAP-1",
+        "HEPC",
+        "HFE2B",
+        "LEAP1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15598",
+      "gene_name": "hepcidin antimicrobial peptide",
+      "omim_gene": [
+        "606464"
+      ],
+      "alias_name": null,
+      "gene_symbol": "HAMP",
+      "hgnc_symbol": "HAMP",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:35771619-35776046",
+            "ensembl_id": "ENSG00000105697"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:35280716-35285143",
+            "ensembl_id": "ENSG00000105697"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-05-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "HAMP",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "South West GLH",
+      "Wessex and West Midlands GLH",
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Hemochromatosis, type 2B 613313"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HLA-H"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4886",
+      "gene_name": "hemochromatosis",
+      "omim_gene": [
+        "613609"
+      ],
+      "alias_name": [
+        "high Fe"
+      ],
+      "gene_symbol": "HFE",
+      "hgnc_symbol": "HFE",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:26087509-26098571",
+            "ensembl_id": "ENSG00000010704"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:26087281-26098343",
+            "ensembl_id": "ENSG00000010704"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "HFE",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "South West GLH",
+      "Wessex and West Midlands GLH",
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Hemochromatosis\t235200"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "JH",
+        "HFE2A",
+        "RGMC",
+        "HJV",
+        "hemojuvelin",
+        "haemojuvelin"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4887",
+      "gene_name": "hemochromatosis type 2 (juvenile)",
+      "omim_gene": [
+        "608374"
+      ],
+      "alias_name": [
+        "repulsive guidance molecule c"
+      ],
+      "gene_symbol": "HFE2",
+      "hgnc_symbol": "HFE2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:145413095-145417545",
+            "ensembl_id": "ENSG00000168509"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:146017468-146036746",
+            "ensembl_id": "ENSG00000168509"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-05-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "HFE2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "South West GLH",
+      "Wessex and West Midlands GLH",
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Hemochromatosis, type 2A, 602390"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "new-gene-name"
+    ],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:5383",
+      "gene_name": "isocitrate dehydrogenase (NADP(+)) 2, mitochondrial",
+      "omim_gene": [
+        "147650"
+      ],
+      "alias_name": null,
+      "gene_symbol": "IDH2",
+      "hgnc_symbol": "IDH2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:90626277-90645736",
+            "ensembl_id": "ENSG00000182054"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:90083045-90102504",
+            "ensembl_id": "ENSG00000182054"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "IDH2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20847235",
+      "24049096"
+    ],
+    "evidence": [
+      "South West GLH",
+      "Wessex and West Midlands GLH",
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "D-2-hydroxyglutaric aciduria 2\t613657"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HGPS",
+        "MADA"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6636",
+      "gene_name": "lamin A/C",
+      "omim_gene": [
+        "150330"
+      ],
+      "alias_name": [
+        "mandibuloacral dysplasia type A"
+      ],
+      "gene_symbol": "LMNA",
+      "hgnc_symbol": "LMNA",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:156052364-156109880",
+            "ensembl_id": "ENSG00000160789"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:156082573-156140089",
+            "ensembl_id": "ENSG00000160789"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-04-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "LMNA",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27532257",
+      "20186049"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Eligibility statement prior genetic testing",
+      "Expert Review Green",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Emery-Dreifuss muscular dystrophy 2, autosomal dominant (181350)",
+      "Lipodystrophy, familial partial, type 2 (151660)",
+      "Malouf syndrome (212112)",
+      "Mandibuloacral dysplasia (248370)",
+      "Cardiomyopathy, dilated, 1A (115200)",
+      "Muscular dystrophy, congenital (613205)",
+      "Hutchinson-Gilford progeria (176670)",
+      "Heart-hand syndrome, Slovenian type (610140)",
+      "Cardiomyopathy, dilated, 1A",
+      "Charcot-Marie-Tooth disease, type 2B1 (605588)",
+      "Restrictive dermopathy, lethal (275210)",
+      "Emery-Dreifuss muscular dystrophy 3, autosomal recessive (616516)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MYBP-C",
+        "FHC"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7551",
+      "gene_name": "myosin binding protein C, cardiac",
+      "omim_gene": [
+        "600958"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MYBPC3",
+      "hgnc_symbol": "MYBPC3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:47352957-47374253",
+            "ensembl_id": "ENSG00000134571"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:47331397-47352702",
+            "ensembl_id": "ENSG00000134571"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-05-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "MYBPC3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27532257",
+      "20186049"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Expert Review Green",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Cardiomyopathy, hypertrophic, 4 (115197)",
+      "Left ventricular noncompaction 10 (615396)",
+      "Cardiomyopathy, dilated, 1MM",
+      "Cardiomyopathy, dilated, 1MM (615396)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7576",
+      "gene_name": "myosin heavy chain 6",
+      "omim_gene": [
+        "160710"
+      ],
+      "alias_name": [
+        "cardiomyopathy, hypertrophic 1"
+      ],
+      "gene_symbol": "MYH6",
+      "hgnc_symbol": "MYH6",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:23851199-23877486",
+            "ensembl_id": "ENSG00000197616"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:23381990-23408277",
+            "ensembl_id": "ENSG00000197616"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "MYH6",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "15998695",
+      "27532257"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Expert Review Green",
+      "UKGTN",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Cardiomyopathy, dilated, 1EE (613252)",
+      "Atrial septal defect 3 (614089)",
+      "{Sick sinus syndrome 3} (614090)",
+      "Cardiomyopathy, hypertrophic, 14 (613251)",
+      "Cardiomyopathy, dilated, 1EE"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CMD1S"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7577",
+      "gene_name": "myosin heavy chain 7",
+      "omim_gene": [
+        "160760"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MYH7",
+      "hgnc_symbol": "MYH7",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:23881947-23904927",
+            "ensembl_id": "ENSG00000092054"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:23412738-23435718",
+            "ensembl_id": "ENSG00000092054"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "MYH7",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27532257",
+      "20186049"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Expert Review Green",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Cardiomyopathy, dilated, 1S, OMIM:613426",
+      "Dilated cardiomyopathy 1S, MONDO:0013262"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [
+      "watchlist_moi"
+    ],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "nexilin",
+        "NELIN"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:29557",
+      "gene_name": "nexilin F-actin binding protein",
+      "omim_gene": [
+        "613121"
+      ],
+      "alias_name": null,
+      "gene_symbol": "NEXN",
+      "hgnc_symbol": "NEXN",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:78354198-78409580",
+            "ensembl_id": "ENSG00000162614"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:77888513-77943895",
+            "ensembl_id": "ENSG00000162614"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-01-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "NEXN",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27532257",
+      "19881492"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Expert Review Green",
+      "UKGTN",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Cardiomyopathy, dilated, 1CC, OMIM:613122"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CMD1P"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9080",
+      "gene_name": "phospholamban",
+      "omim_gene": [
+        "172405"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PLN",
+      "hgnc_symbol": "PLN",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:118869461-118881893",
+            "ensembl_id": "ENSG00000198523"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:118548298-118560730",
+            "ensembl_id": "ENSG00000198523"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-08-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "PLN",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27532257",
+      "20186049"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Expert Review Green",
+      "UKGTN",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Cardiomyopathy, dilated, 1P",
+      "Cardiomyopathy, dilated, 1P (609909)",
+      "Cardiomyopathy, hypertrophic, 18 (613874)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "RAI",
+        "IASPP"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18838",
+      "gene_name": "protein phosphatase 1 regulatory subunit 13 like",
+      "omim_gene": [
+        "607463"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PPP1R13L",
+      "hgnc_symbol": "PPP1R13L",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:45882892-45909607",
+            "ensembl_id": "ENSG00000104881"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:45379634-45406349",
+            "ensembl_id": "ENSG00000104881"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-11-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "PPP1R13L",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "28069640",
+      "25691752",
+      "19016676",
+      "28864777",
+      "15661756"
+    ],
+    "evidence": [
+      "South West GLH",
+      "Wessex and West Midlands GLH",
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Arrhythmogenic cardiomyopathy with variable ectodermal abnormalities, OMIM:620519",
+      "cardio-cutaneous syndrome",
+      "sudden cardiac death"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MEL1",
+        "PFM13",
+        "KIAA1675",
+        "MGC166915",
+        "KMT8F"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:14000",
+      "gene_name": "PR/SET domain 16",
+      "omim_gene": [
+        "605557"
+      ],
+      "alias_name": [
+        "MDS1/EVI1-like",
+        "PR-domain zinc finger protein 16",
+        "transcription factor MEL1"
+      ],
+      "gene_symbol": "PRDM16",
+      "hgnc_symbol": "PRDM16",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:2985732-3355185",
+            "ensembl_id": "ENSG00000142611"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:3069168-3438621",
+            "ensembl_id": "ENSG00000142611"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-11-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "PRDM16",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24387996",
+      "24387995",
+      "29367541",
+      "29447731",
+      "30847666",
+      "33082984",
+      "32183154",
+      "33500567",
+      "34540771",
+      "34350506",
+      "34935411",
+      "35862303",
+      "32083975"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Cardiomyopathy, dilated, 1LL, OMIM:615373",
+      "Left ventricular noncompaction 8, OMIM:615373",
+      "left ventricular noncompaction 8, MONDO:0014152"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:27424",
+      "gene_name": "RNA binding motif protein 20",
+      "omim_gene": [
+        "613171"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RBM20",
+      "hgnc_symbol": "RBM20",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:112404155-112599227",
+            "ensembl_id": "ENSG00000203867"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:110644397-110839469",
+            "ensembl_id": "ENSG00000203867"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-04-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "RBM20",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27532257",
+      "20186049"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Expert Review Green",
+      "UKGTN",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Cardiomyopathy, dilated, 1DD",
+      "Cardiomyopathy, dilated, 1DD (613172)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Nav1.5",
+        "LQT3",
+        "HB1",
+        "HBBD",
+        "PFHB1",
+        "IVF",
+        "HB2",
+        "HH1",
+        "SSS1",
+        "CDCD2",
+        "CMPD2",
+        "ICCD"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10593",
+      "gene_name": "sodium voltage-gated channel alpha subunit 5",
+      "omim_gene": [
+        "600163"
+      ],
+      "alias_name": [
+        "long QT syndrome 3"
+      ],
+      "gene_symbol": "SCN5A",
+      "hgnc_symbol": "SCN5A",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:38589548-38691164",
+            "ensembl_id": "ENSG00000183873"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:38548057-38649673",
+            "ensembl_id": "ENSG00000183873"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-04-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "SCN5A",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27532257",
+      "20186049"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Expert Review Green",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Cardiomyopathy, dilated, 1E"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DAGD",
+        "LGMD2F",
+        "CMD1L"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10807",
+      "gene_name": "sarcoglycan delta",
+      "omim_gene": [
+        "601411"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SGCD",
+      "hgnc_symbol": "SGCD",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:155297354-156194799",
+            "ensembl_id": "ENSG00000170624"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:155870344-156767788",
+            "ensembl_id": "ENSG00000170624"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-07-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "SGCD",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27532257",
+      "20186049",
+      "19259135"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Wessex and West Midlands GLH",
+      "Expert Review Green",
+      "UKGTN",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Cardiomyopathy, dilated, 1L",
+      "Muscular dystrophy, limb-girdle, autosomal recessive 6 (601287)",
+      "Cardiomyopathy, dilated, 1L (606685)"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MTP1",
+        "IREG1",
+        "FPN1",
+        "HFE4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10909",
+      "gene_name": "solute carrier family 40 member 1",
+      "omim_gene": [
+        "604653"
+      ],
+      "alias_name": [
+        "ferroportin 1"
+      ],
+      "gene_symbol": "SLC40A1",
+      "hgnc_symbol": "SLC40A1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:190425305-190448484",
+            "ensembl_id": "ENSG00000138449"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:189560579-189583758",
+            "ensembl_id": "ENSG00000138449"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-06-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLC40A1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "South West GLH",
+      "Wessex and West Midlands GLH",
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Hemochromatosis, type 4 606069"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MGC12676",
+        "KIAA1297",
+        "SPEGalpha",
+        "SPEGbeta",
+        "BPEG"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16901",
+      "gene_name": "SPEG complex locus",
+      "omim_gene": [
+        "615950"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SPEG",
+      "hgnc_symbol": "SPEG",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:220299568-220363009",
+            "ensembl_id": "ENSG00000072195"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:219434846-219498287",
+            "ensembl_id": "ENSG00000072195"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-04-27"
+    },
+    "entity_type": "gene",
+    "entity_name": "SPEG",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "32925938",
+      "33794647",
+      "33926407"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Dilated cardiomyopathy, MONDO:0005021",
+      "Centronuclear myopathy 5, OMIM:615959"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BTHS",
+        "XAP-2",
+        "G4.5",
+        "TAZ1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11577",
+      "gene_name": "tafazzin",
+      "omim_gene": [
+        "300394"
+      ],
+      "alias_name": [
+        "Barth syndrome"
+      ],
+      "gene_symbol": "TAZ",
+      "hgnc_symbol": "TAZ",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:153639854-153650065",
+            "ensembl_id": "ENSG00000102125"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:154411518-154421726",
+            "ensembl_id": "ENSG00000102125"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-05-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "TAZ",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "South West GLH",
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Dilated Cardiomyopathy, X-Linked"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [
+      "new-gene-name"
+    ],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11598",
+      "gene_name": "T-box 20",
+      "omim_gene": [
+        "606061"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TBX20",
+      "hgnc_symbol": "TBX20",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:35242042-35293758",
+            "ensembl_id": "ENSG00000164532"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:35202430-35254147",
+            "ensembl_id": "ENSG00000164532"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-08-31"
+    },
+    "entity_type": "gene",
+    "entity_name": "TBX20",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "17668378",
+      "19762328",
+      "37657916",
+      "33585493",
+      "29089047",
+      "35282022"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Atrial septal defect 4, OMIM:611363",
+      "atrial septal defect 4, MONDO:0012654",
+      "Dilated cardiomyopathy, MONDO:0005021"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "T-cap",
+        "TELE",
+        "telethonin",
+        "CMD1N"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11610",
+      "gene_name": "titin-cap",
+      "omim_gene": [
+        "604488"
+      ],
+      "alias_name": [
+        "19 kDa sarcomeric protein",
+        "teneurin C-terminal associated peptide"
+      ],
+      "gene_symbol": "TCAP",
+      "hgnc_symbol": "TCAP",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:37820440-37822808",
+            "ensembl_id": "ENSG00000173991"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:39664187-39666555",
+            "ensembl_id": "ENSG00000173991"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-02-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "TCAP",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27532257",
+      "15582318",
+      "20186049"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Expert Review Green",
+      "UKGTN",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Cardiomyopathy, dilated, 1N",
+      "Cardiomyopathy, hypertrophic, 25 (607487)",
+      "Muscular dystrophy, limb-girdle, autosomal recessive 7 (601954)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HFE3",
+        "TFRC2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11762",
+      "gene_name": "transferrin receptor 2",
+      "omim_gene": [
+        "604720"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TFR2",
+      "hgnc_symbol": "TFR2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:100218039-100240402",
+            "ensembl_id": "ENSG00000106327"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:100620416-100642779",
+            "ensembl_id": "ENSG00000106327"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-06-03"
+    },
+    "entity_type": "gene",
+    "entity_name": "TFR2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "South West GLH",
+      "Wessex and West Midlands GLH",
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Hemochromatosis, type 3 604250"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11943",
+      "gene_name": "troponin C1, slow skeletal and cardiac type",
+      "omim_gene": [
+        "191040"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TNNC1",
+      "hgnc_symbol": "TNNC1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:52485118-52488086",
+            "ensembl_id": "ENSG00000114854"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:52451102-52454070",
+            "ensembl_id": "ENSG00000114854"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-12-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "TNNC1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27532257",
+      "20186049"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Expert Review Green",
+      "UKGTN",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Cardiomyopathy, dilated, 1Z",
+      "Cardiomyopathy, dilated, 1Z (611879)",
+      "Cardiomyopathy, hypertrophic, 13 (613243)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "TNNC1",
+        "CMH7"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11947",
+      "gene_name": "troponin I3, cardiac type",
+      "omim_gene": [
+        "191044"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TNNI3",
+      "hgnc_symbol": "TNNI3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:55663137-55669141",
+            "ensembl_id": "ENSG00000129991"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:55151767-55157773",
+            "ensembl_id": "ENSG00000129991"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-12-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "TNNI3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27532257",
+      "20186049"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Expert Review Green",
+      "UKGTN",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Cardiomyopathy, dilated, 1FF (613286)",
+      "Cardiomyopathy, dilated, 1FF",
+      "Cardiomyopathy, dilated, 2A,",
+      "Cardiomyopathy, familial restrictive, 1 (115210)",
+      "Cardiomyopathy, hypertrophic, 7 (613690)",
+      "?Cardiomyopathy, dilated, 2A (611880)"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CMPD2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11949",
+      "gene_name": "troponin T2, cardiac type",
+      "omim_gene": [
+        "191045"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TNNT2",
+      "hgnc_symbol": "TNNT2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:201328136-201346890",
+            "ensembl_id": "ENSG00000118194"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:201359008-201377762",
+            "ensembl_id": "ENSG00000118194"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-09-27"
+    },
+    "entity_type": "gene",
+    "entity_name": "TNNT2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27532257",
+      "20186049"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Expert Review Green",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Cardiomyopathy, familial restrictive, 3 (612422)",
+      "Cardiomyopathy, hypertrophic, 2 (115195)",
+      "Left ventricular noncompaction 6 (601494)",
+      "Cardiomyopathy, dilated, 1D (601494)",
+      "Cardiomyopathy, dilated, 1D"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12010",
+      "gene_name": "tropomyosin 1",
+      "omim_gene": [
+        "191010"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TPM1",
+      "hgnc_symbol": "TPM1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:63334831-63364114",
+            "ensembl_id": "ENSG00000140416"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:63042632-63071915",
+            "ensembl_id": "ENSG00000140416"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-07-18"
+    },
+    "entity_type": "gene",
+    "entity_name": "TPM1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27532257",
+      "20186049"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Expert Review Green",
+      "UKGTN",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Left ventricular noncompaction 9 ( 611878)",
+      "Cardiomyopathy, hypertrophic, 3 (115196)",
+      "Cardiomyopathy, dilated, 1Y",
+      "Cardiomyopathy, dilated, 1Y (611878)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CMPD4",
+        "FLJ32040",
+        "TMD",
+        "CMH9",
+        "LGMD2J",
+        "MYLK5"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12403",
+      "gene_name": "titin",
+      "omim_gene": [
+        "188840"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TTN",
+      "hgnc_symbol": "TTN",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:179390716-179695529",
+            "ensembl_id": "ENSG00000155657"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:178525989-178830802",
+            "ensembl_id": "ENSG00000155657"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-06-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "TTN",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27532257",
+      "20186049"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Expert Review Green",
+      "UKGTN",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Tibial muscular dystrophy, tardive (600334)",
+      "Muscular dystrophy, limb-girdle, autosomal recessive 10 (608807)",
+      "Cardiomyopathy, dilated, 1G",
+      "Cardiomyopathy, familial hypertrophic, 9 (613765)",
+      "Salih myopathy (611705)",
+      "Myopathy, proximal, with early respiratory muscle involvement (603689)",
+      "Cardiomyopathy, dilated, 1G (604145)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12665",
+      "gene_name": "vinculin",
+      "omim_gene": [
+        "193065"
+      ],
+      "alias_name": [
+        "metavinculin"
+      ],
+      "gene_symbol": "VCL",
+      "hgnc_symbol": "VCL",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:75757872-75879918",
+            "ensembl_id": "ENSG00000035403"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:73995193-74121363",
+            "ensembl_id": "ENSG00000035403"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1990-09-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "VCL",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27532257",
+      "20186049"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Expert Review Green",
+      "UKGTN",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Cardiomyopathy, dilated, 1W (611407)",
+      "Cardiomyopathy, hypertrophic, 15 (613255)",
+      "Cardiomyopathy, dilated, 1W"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 47,
+      "hash_id": "55a4d99022c1fc6710839b84",
+      "name": "Dilated Cardiomyopathy and conduction defects",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.94",
+      "version_created": "2024-06-04T16:45:06.453013Z",
+      "relevant_disorders": [
+        "Dilated Cardiomyopathy",
+        "Dilated Cardiomyopathy (DCM)",
+        "Dilated cardiomyopathy - teen and adult"
+      ],
+      "stats": {
+        "number_of_genes": 85,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

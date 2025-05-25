@@ -1,0 +1,945 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "Cav1.2",
+        "CACH2",
+        "CACN2",
+        "TS",
+        "LQT8"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1390",
+      "gene_name": "calcium voltage-gated channel subunit alpha1 C",
+      "omim_gene": [
+        "114205"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CACNA1C",
+      "hgnc_symbol": "CACNA1C",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:2079952-2802108",
+            "ensembl_id": "ENSG00000151067"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:1970786-2697950",
+            "ensembl_id": "ENSG00000151067"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-01-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "CACNA1C",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18250309",
+      "15454078",
+      "25633834",
+      "24728418"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Expert Review Green",
+      "UKGTN",
+      "Emory Genetics Laboratory",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Timothy syndrome, OMIM:601005",
+      "Timothy syndrome, MONDO:0010979",
+      "Long QT syndrome 8, OMIM:618447",
+      "long qt syndrome 8, MONDO:0032756",
+      "Brugada syndrome 3, OMIM:611875",
+      "Brugada syndrome 3, MONDO:0012742",
+      "CACNA1C-related disorder"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 76,
+      "hash_id": "55a3b19722c1fc6710839b80",
+      "name": "Long QT syndrome",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiac arrhythmia",
+      "status": "public",
+      "version": "3.11",
+      "version_created": "2025-04-30T16:55:03.036457Z",
+      "relevant_disorders": [
+        "Long QT",
+        "R127"
+      ],
+      "stats": {
+        "number_of_genes": 23,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CAMI",
+        "PHKD",
+        "DD132"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1442",
+      "gene_name": "calmodulin 1",
+      "omim_gene": [
+        "114180"
+      ],
+      "alias_name": [
+        "prepro-calmodulin 1",
+        "phosphorylase kinase subunit delta"
+      ],
+      "gene_symbol": "CALM1",
+      "hgnc_symbol": "CALM1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:90862846-90874605",
+            "ensembl_id": "ENSG00000198668"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:90396502-90408261",
+            "ensembl_id": "ENSG00000198668"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-06-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "CALM1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "Oxford Medical Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Long QT syndrome 14",
+      "Ventricular tachycardia, catecholaminergic polymorphic, 4"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 76,
+      "hash_id": "55a3b19722c1fc6710839b80",
+      "name": "Long QT syndrome",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiac arrhythmia",
+      "status": "public",
+      "version": "3.11",
+      "version_created": "2025-04-30T16:55:03.036457Z",
+      "relevant_disorders": [
+        "Long QT",
+        "R127"
+      ],
+      "stats": {
+        "number_of_genes": 23,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PHKD",
+        "CAMII"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1445",
+      "gene_name": "calmodulin 2",
+      "omim_gene": [
+        "114182"
+      ],
+      "alias_name": [
+        "prepro-calmodulin 2",
+        "phosphorylase kinase subunit delta"
+      ],
+      "gene_symbol": "CALM2",
+      "hgnc_symbol": "CALM2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:47387221-47403740",
+            "ensembl_id": "ENSG00000143933"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:47160082-47176601",
+            "ensembl_id": "ENSG00000143933"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-06-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "CALM2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24917665",
+      "27100291",
+      "27114410",
+      "33200177"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "South West GLH",
+      "Oxford Medical Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Long QT syndrome 15, OMIM:616249",
+      "long QT syndrome 15, MONDO:0014550"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 76,
+      "hash_id": "55a3b19722c1fc6710839b80",
+      "name": "Long QT syndrome",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiac arrhythmia",
+      "status": "public",
+      "version": "3.11",
+      "version_created": "2025-04-30T16:55:03.036457Z",
+      "relevant_disorders": [
+        "Long QT",
+        "R127"
+      ],
+      "stats": {
+        "number_of_genes": 23,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PHKD"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1449",
+      "gene_name": "calmodulin 3",
+      "omim_gene": [
+        "114183"
+      ],
+      "alias_name": [
+        "prepro-calmodulin 3",
+        "phosphorylase kinase subunit delta"
+      ],
+      "gene_symbol": "CALM3",
+      "hgnc_symbol": "CALM3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:47104331-47114050",
+            "ensembl_id": "ENSG00000160014"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:46601074-46610793",
+            "ensembl_id": "ENSG00000160014"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-06-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "CALM3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "South West GLH",
+      "Oxford Medical Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "?Ventricular tachycardia, catecholaminergic polymorphic 6, 618782",
+      "Long QT syndrome 16,618782"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 76,
+      "hash_id": "55a3b19722c1fc6710839b80",
+      "name": "Long QT syndrome",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiac arrhythmia",
+      "status": "public",
+      "version": "3.11",
+      "version_created": "2025-04-30T16:55:03.036457Z",
+      "relevant_disorders": [
+        "Long QT",
+        "R127"
+      ],
+      "stats": {
+        "number_of_genes": 23,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "minK",
+        "ISK",
+        "JLNS2",
+        "LQT5"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6240",
+      "gene_name": "potassium voltage-gated channel subfamily E regulatory subunit 1",
+      "omim_gene": [
+        "176261"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KCNE1",
+      "hgnc_symbol": "KCNE1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "21:35818988-35884573",
+            "ensembl_id": "ENSG00000180509"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "21:34446688-34512275",
+            "ensembl_id": "ENSG00000180509"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-08-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "KCNE1",
+    "confidence_level": "3",
+    "penetrance": "Incomplete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "19716085",
+      "31983240",
+      "11692163"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory",
+      "Expert list",
+      "UKGTN",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Jervell and Lange-Nielsen syndrome 2, OMIM:612347",
+      "Long QT syndrome 5, OMIM:613695"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 76,
+      "hash_id": "55a3b19722c1fc6710839b80",
+      "name": "Long QT syndrome",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiac arrhythmia",
+      "status": "public",
+      "version": "3.11",
+      "version_created": "2025-04-30T16:55:03.036457Z",
+      "relevant_disorders": [
+        "Long QT",
+        "R127"
+      ],
+      "stats": {
+        "number_of_genes": 23,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Kv11.1",
+        "HERG",
+        "erg1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6251",
+      "gene_name": "potassium voltage-gated channel subfamily H member 2",
+      "omim_gene": [
+        "152427"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KCNH2",
+      "hgnc_symbol": "KCNH2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:150642049-150675403",
+            "ensembl_id": "ENSG00000055118"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:150944961-150978315",
+            "ensembl_id": "ENSG00000055118"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-03-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "KCNH2",
+    "confidence_level": "3",
+    "penetrance": "Incomplete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "19716085",
+      "31358886",
+      "26888179",
+      "7889573",
+      "9927399",
+      "36269083"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing",
+      "Emory Genetics Laboratory",
+      "Expert list",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Short QT syndrome 1 (609620)",
+      "Long QT syndrome-2",
+      "Long QT syndrome-2 (613688)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 76,
+      "hash_id": "55a3b19722c1fc6710839b80",
+      "name": "Long QT syndrome",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiac arrhythmia",
+      "status": "public",
+      "version": "3.11",
+      "version_created": "2025-04-30T16:55:03.036457Z",
+      "relevant_disorders": [
+        "Long QT",
+        "R127"
+      ],
+      "stats": {
+        "number_of_genes": 23,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Kir2.1",
+        "IRK1",
+        "LQT7"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6263",
+      "gene_name": "potassium voltage-gated channel subfamily J member 2",
+      "omim_gene": [
+        "600681"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KCNJ2",
+      "hgnc_symbol": "KCNJ2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:68164814-68176189",
+            "ensembl_id": "ENSG00000123700"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:70168673-70180048",
+            "ensembl_id": "ENSG00000123700"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-02-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "KCNJ2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "19716085",
+      "26888179",
+      "11371347",
+      "12163457"
+    ],
+    "evidence": [
+      "South West GLH",
+      "London South GLH",
+      "North West GLH",
+      "Expert Review Green",
+      "UKGTN",
+      "Emory Genetics Laboratory",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Short QT syndrome 3, OMIM:609622",
+      "Short QT syndrome type 3, MONDO:0012314",
+      "Atrial fibrillation, familial, 9, OMIM:613980",
+      "Atrial fibrillation, familial, 9, MONDO:0013513",
+      "Andersen syndrome, OMIM:170390",
+      "Andersen-Tawil syndrome, MONDO:0008222"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 76,
+      "hash_id": "55a3b19722c1fc6710839b80",
+      "name": "Long QT syndrome",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiac arrhythmia",
+      "status": "public",
+      "version": "3.11",
+      "version_created": "2025-04-30T16:55:03.036457Z",
+      "relevant_disorders": [
+        "Long QT",
+        "R127"
+      ],
+      "stats": {
+        "number_of_genes": 23,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Kv7.1",
+        "KCNA8",
+        "KVLQT1",
+        "JLNS1",
+        "LQT1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6294",
+      "gene_name": "potassium voltage-gated channel subfamily Q member 1",
+      "omim_gene": [
+        "607542"
+      ],
+      "alias_name": [
+        "Jervell and Lange-Nielsen syndrome 1"
+      ],
+      "gene_symbol": "KCNQ1",
+      "hgnc_symbol": "KCNQ1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:2465914-2870339",
+            "ensembl_id": "ENSG00000053918"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:2444684-2849109",
+            "ensembl_id": "ENSG00000053918"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-02-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "KCNQ1",
+    "confidence_level": "3",
+    "penetrance": "Incomplete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "19716085",
+      "26888179",
+      "8528244",
+      "9927399"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Jervell and Lange-Nielsen syndrome (220400)",
+      "Atrial fibrillation, familial, 3 (607554)",
+      "Long QT syndrome-1 (192500)",
+      "Long QT syndrome-1",
+      "Short QT syndrome 2 (609621)"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 76,
+      "hash_id": "55a3b19722c1fc6710839b80",
+      "name": "Long QT syndrome",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiac arrhythmia",
+      "status": "public",
+      "version": "3.11",
+      "version_created": "2025-04-30T16:55:03.036457Z",
+      "relevant_disorders": [
+        "Long QT",
+        "R127"
+      ],
+      "stats": {
+        "number_of_genes": 23,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Nav1.5",
+        "LQT3",
+        "HB1",
+        "HBBD",
+        "PFHB1",
+        "IVF",
+        "HB2",
+        "HH1",
+        "SSS1",
+        "CDCD2",
+        "CMPD2",
+        "ICCD"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10593",
+      "gene_name": "sodium voltage-gated channel alpha subunit 5",
+      "omim_gene": [
+        "600163"
+      ],
+      "alias_name": [
+        "long QT syndrome 3"
+      ],
+      "gene_symbol": "SCN5A",
+      "hgnc_symbol": "SCN5A",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:38589548-38691164",
+            "ensembl_id": "ENSG00000183873"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:38548057-38649673",
+            "ensembl_id": "ENSG00000183873"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-04-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "SCN5A",
+    "confidence_level": "3",
+    "penetrance": "Incomplete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "19716085",
+      "29798782",
+      "26888179",
+      "7889574",
+      "29728395"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Ventricular fibrillation, familial, 1 (603829)",
+      "Brugada syndrome 1 (601144)",
+      "Heart block, nonprogressive (113900)",
+      "Heart block, progressive, type IA (113900)",
+      "{Sudden infant death syndrome, susceptibility to} (272120)",
+      "Sick sinus syndrome 1 (608567)",
+      "Long QT syndrome-3",
+      "Long QT syndrome-3 (603830)",
+      "Cardiomyopathy, dilated, 1E (601154)",
+      "Atrial fibrillation, familial, 10 (614022)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 76,
+      "hash_id": "55a3b19722c1fc6710839b80",
+      "name": "Long QT syndrome",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiac arrhythmia",
+      "status": "public",
+      "version": "3.11",
+      "version_created": "2025-04-30T16:55:03.036457Z",
+      "relevant_disorders": [
+        "Long QT",
+        "R127"
+      ],
+      "stats": {
+        "number_of_genes": 23,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

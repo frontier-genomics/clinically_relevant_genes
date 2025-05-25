@@ -1,0 +1,598 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "RAC",
+        "PKB",
+        "PRKBA",
+        "AKT"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:391",
+      "gene_name": "AKT serine/threonine kinase 1",
+      "omim_gene": [
+        "164730"
+      ],
+      "alias_name": null,
+      "gene_symbol": "AKT1",
+      "hgnc_symbol": "AKT1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:105235686-105262088",
+            "ensembl_id": "ENSG00000142208"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:104769349-104795751",
+            "ensembl_id": "ENSG00000142208"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "AKT1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "33030203"
+    ],
+    "evidence": [
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Proteus syndrome, somatic, OMIM:176920",
+      "Macrocephaly and Overgrowth Syndromes",
+      "Segmental Overgrowth Syndrome",
+      "Proteus syndrome"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 736,
+      "hash_id": null,
+      "name": "Neurological segmental overgrowth",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "3.1",
+      "version_created": "2024-10-30T12:32:00.295925Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PKBG",
+        "RAC-gamma",
+        "PRKBG"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:393",
+      "gene_name": "AKT serine/threonine kinase 3",
+      "omim_gene": [
+        "611223"
+      ],
+      "alias_name": [
+        "protein kinase B, gamma"
+      ],
+      "gene_symbol": "AKT3",
+      "hgnc_symbol": "AKT3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:243651535-244014381",
+            "ensembl_id": "ENSG00000117020"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:243488233-243851079",
+            "ensembl_id": "ENSG00000117020"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-11-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "AKT3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Megalencephaly-polymicrogyria-polydactyly-hydrocephalus syndrome 2, OMIM:615937",
+      "Macrocephaly and Overgrowth Syndromes"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [
+      "mosaicism"
+    ],
+    "panel": {
+      "id": 736,
+      "hash_id": null,
+      "name": "Neurological segmental overgrowth",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "3.1",
+      "version_created": "2024-10-30T12:32:00.295925Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1583",
+      "gene_name": "cyclin D2",
+      "omim_gene": [
+        "123833"
+      ],
+      "alias_name": [
+        "G1/S-specific cyclin D2"
+      ],
+      "gene_symbol": "CCND2",
+      "hgnc_symbol": "CCND2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:4382938-4414516",
+            "ensembl_id": "ENSG00000118971"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:4273772-4305350",
+            "ensembl_id": "ENSG00000118971"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-12-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "CCND2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Megalencephaly-polymicrogyria-polydactyly-hydrocephalus syndrome 3, OMIM:615938"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 736,
+      "hash_id": null,
+      "name": "Neurological segmental overgrowth",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "3.1",
+      "version_created": "2024-10-30T12:32:00.295925Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "bHLHd4",
+        "bHLHd5",
+        "bHLHd6",
+        "bHLHd7",
+        "bHLHd8"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6913",
+      "gene_name": "MYC associated factor X",
+      "omim_gene": [
+        "154950"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MAX",
+      "hgnc_symbol": "MAX",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:65472892-65569413",
+            "ensembl_id": "ENSG00000125952"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:65006174-65102695",
+            "ensembl_id": "ENSG00000125952"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-10-27"
+    },
+    "entity_type": "gene",
+    "entity_name": "MAX",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "38141607"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Polydactyly-macrocephaly syndrome, OMIM:620712"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 736,
+      "hash_id": null,
+      "name": "Neurological segmental overgrowth",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "3.1",
+      "version_created": "2024-10-30T12:32:00.295925Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PI3K"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8975",
+      "gene_name": "phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha",
+      "omim_gene": [
+        "171834"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PIK3CA",
+      "hgnc_symbol": "PIK3CA",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:178865902-178957881",
+            "ensembl_id": "ENSG00000121879"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:179148114-179240093",
+            "ensembl_id": "ENSG00000121879"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-07-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "PIK3CA",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Cowden syndrome 5, OMIM:615108",
+      "CLAPO syndrome, somatic, OMIM:613089",
+      "CLOVE syndrome, somatic, OMIM:612918",
+      "Macrodactyly, somatic, OMIM:155500",
+      "Megalencephaly-capillary malformation-polymicrogyria syndrome, somatic, OMIM:602501"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 736,
+      "hash_id": null,
+      "name": "Neurological segmental overgrowth",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "3.1",
+      "version_created": "2024-10-30T12:32:00.295925Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "P85B",
+        "p85"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8980",
+      "gene_name": "phosphoinositide-3-kinase regulatory subunit 2",
+      "omim_gene": [
+        "603157"
+      ],
+      "alias_name": [
+        "phosphoinositide-3-kinase regulatory subunit beta"
+      ],
+      "gene_symbol": "PIK3R2",
+      "hgnc_symbol": "PIK3R2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:18263928-18281350",
+            "ensembl_id": "ENSG00000105647"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:18153118-18170540",
+            "ensembl_id": "ENSG00000105647"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-12-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "PIK3R2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Megalencephaly-polymicrogyria-polydactyly-hydrocephalus syndrome 1, OMIM:603387"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 736,
+      "hash_id": null,
+      "name": "Neurological segmental overgrowth",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "3.1",
+      "version_created": "2024-10-30T12:32:00.295925Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MMAC1",
+        "TEP1",
+        "PTEN1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9588",
+      "gene_name": "phosphatase and tensin homolog",
+      "omim_gene": [
+        "601728"
+      ],
+      "alias_name": [
+        "mutated in multiple advanced cancers 1"
+      ],
+      "gene_symbol": "PTEN",
+      "hgnc_symbol": "PTEN",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:89622870-89731687",
+            "ensembl_id": "ENSG00000171862"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:87863113-87971930",
+            "ensembl_id": "ENSG00000171862"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-04-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "PTEN",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Cowden syndrome 1, OMIM:158350",
+      "Lhermitte-Duclos syndrome, OMIM:158350",
+      "Macrocephaly/autism syndrome, OMIM:605309"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 736,
+      "hash_id": null,
+      "name": "Neurological segmental overgrowth",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "3.1",
+      "version_created": "2024-10-30T12:32:00.295925Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

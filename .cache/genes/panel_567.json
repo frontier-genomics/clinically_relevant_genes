@@ -1,0 +1,4941 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "AMN",
+        "ALDP",
+        "adrenoleukodystrophy"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:61",
+      "gene_name": "ATP binding cassette subfamily D member 1",
+      "omim_gene": [
+        "300371"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ABCD1",
+      "hgnc_symbol": "ABCD1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:152990323-153010216",
+            "ensembl_id": "ENSG00000101986"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:153724868-153744762",
+            "ensembl_id": "ENSG00000101986"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "ABCD1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "61263",
+      "17372139"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "spastic paraparesis",
+      "Hereditary spastic paraplegia",
+      "adrenal failure",
+      "VLCFA accumulation",
+      "Adrenoleukodystrophy, 300100"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ADAR1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:225",
+      "gene_name": "adenosine deaminase, RNA specific",
+      "omim_gene": [
+        "146920"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ADAR",
+      "hgnc_symbol": "ADAR",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:154554538-154600475",
+            "ensembl_id": "ENSG00000160710"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:154582062-154627999",
+            "ensembl_id": "ENSG00000160710"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-12-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "ADAR",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25243380",
+      "25604658"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Aicardi-Goutieres syndrome 6, OMIM:615010"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "P5CS"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9722",
+      "gene_name": "aldehyde dehydrogenase 18 family member A1",
+      "omim_gene": [
+        "138250"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ALDH18A1",
+      "hgnc_symbol": "ALDH18A1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:97365696-97416463",
+            "ensembl_id": "ENSG00000059573"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:95605929-95656706",
+            "ensembl_id": "ENSG00000059573"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-08-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "ALDH18A1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26026163",
+      "26297558"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 9B, autosomal recessive 616586",
+      "SPG9",
+      "ADCL3 AUTOSOMAL RECESSIVE MENTAL RETARDATION-JOINT HYPERMOBILITY-SKIN LAXITY WITH OR WITHOUT METABOLIC ABNORMALITIES (MRJHSL) SPASTIC PARAPLEGIA 9, AUTOSOMAL DOMINANT",
+      "Cutis laxa, autosomal dominant 3 616603",
+      "Spastic paraplegia 9A, autosomal dominant 601162",
+      "Cutis laxa, autosomal recessive, type IIIA 219150"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SPG48",
+        "zeta"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:22197",
+      "gene_name": "adaptor related protein complex 5 zeta 1 subunit",
+      "omim_gene": [
+        "613653"
+      ],
+      "alias_name": null,
+      "gene_symbol": "AP5Z1",
+      "hgnc_symbol": "AP5Z1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:4815253-4833943",
+            "ensembl_id": "ENSG00000242802"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:4775622-4794312",
+            "ensembl_id": "ENSG00000242802"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2012-03-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "AP5Z1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27606357",
+      "20613862",
+      "24833714"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "South West GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic Paraplegia, Recessive",
+      "Spastic paraplegia 48, autosomal recessive, 613647",
+      "Spastic paraplegia 48, autosomal recessive"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FSP1",
+        "AD-FSP"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11231",
+      "gene_name": "atlastin GTPase 1",
+      "omim_gene": [
+        "606439"
+      ],
+      "alias_name": [
+        "atlastin"
+      ],
+      "gene_symbol": "ATL1",
+      "hgnc_symbol": "ATL1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:50999227-51099786",
+            "ensembl_id": "ENSG00000198513"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:50532509-50633068",
+            "ensembl_id": "ENSG00000198513"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2008-09-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "ATL1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11685207",
+      "15517445",
+      "35925862"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 3A, 182600 autosomal dominant",
+      "Spastic Paraplegia, Dominant",
+      "Neuropathy, hereditary sensory, type ID, 613708"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HSA9947",
+        "CLN12"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:30213",
+      "gene_name": "ATPase 13A2",
+      "omim_gene": [
+        "610513"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ATP13A2",
+      "hgnc_symbol": "ATP13A2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:17312453-17338423",
+            "ensembl_id": "ENSG00000159363"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:16985958-17011928",
+            "ensembl_id": "ENSG00000159363"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-01-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "ATP13A2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "28137957",
+      "27217339",
+      "27165006"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "South West GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Kufor-Rakeb syndrome, 606693 AR",
+      "Adult-onset lower-limb predominant spastic paraparesis",
+      "Spastic paraplegia 78, autosomal recessive, 617225",
+      "complicated hereditary spastic paraplegia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "beta1-4GalNAc-T"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4117",
+      "gene_name": "beta-1,4-N-acetyl-galactosaminyltransferase 1",
+      "omim_gene": [
+        "601873"
+      ],
+      "alias_name": [
+        "GD2 synthase, GM2 synthase"
+      ],
+      "gene_symbol": "B4GALNT1",
+      "hgnc_symbol": "B4GALNT1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:58017193-58027138",
+            "ensembl_id": "ENSG00000135454"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:57623410-57633355",
+            "ensembl_id": "ENSG00000135454"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-01-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "B4GALNT1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23746551",
+      "24283893"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 26, autosomal recessive, 609195"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0699"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17208",
+      "gene_name": "BICD cargo adaptor 2",
+      "omim_gene": [
+        "609797"
+      ],
+      "alias_name": null,
+      "gene_symbol": "BICD2",
+      "hgnc_symbol": "BICD2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:95473645-95527094",
+            "ensembl_id": "ENSG00000185963"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:92711363-92764812",
+            "ensembl_id": "ENSG00000185963"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-11-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "BICD2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "23664120",
+      "25497877",
+      "30536747",
+      "24482476"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "London North GLH",
+      "Expert list",
+      "South West GLH",
+      "NHS GMS"
+    ],
+    "phenotypes": [
+      "Spinal muscular atrophy, lower extremity-predominant, 2, AD, 615290"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15832",
+      "gene_name": "BSCL2, seipin lipid droplet biogenesis associated",
+      "omim_gene": [
+        "606158"
+      ],
+      "alias_name": null,
+      "gene_symbol": "BSCL2",
+      "hgnc_symbol": "BSCL2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:62457747-62477317",
+            "ensembl_id": "ENSG00000168000"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:62690275-62709845",
+            "ensembl_id": "ENSG00000168000"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-07-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "BSCL2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "14981520",
+      "17387721"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Silver spastic paraplegia syndrome, OMIM:270685",
+      "Neuropathy, distal hereditary motor, type VC, OMIM:619112"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MGC10922",
+        "DKFZP762D096",
+        "NBIA4",
+        "MPAN"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25443",
+      "gene_name": "chromosome 19 open reading frame 12",
+      "omim_gene": [
+        "614297"
+      ],
+      "alias_name": [
+        "neurodegeneration with brain iron accumulation 4",
+        "membrane protein-associated neurodegeneration"
+      ],
+      "gene_symbol": "C19orf12",
+      "hgnc_symbol": "C19orf12",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:30191721-30206364",
+            "ensembl_id": "ENSG00000131943"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:29698886-29715789",
+            "ensembl_id": "ENSG00000131943"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-02-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "C19orf12",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23857908",
+      "26539891",
+      "23269600",
+      "21981780",
+      "29295770",
+      "31087512"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "?Spastic paraplegia 43, autosomal recessive, OMIM:615043",
+      "Neurodegeneration with brain iron accumulation 4, OMIM: 614298"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "muCANP",
+        "muCL",
+        "CANP",
+        "CANPL1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1476",
+      "gene_name": "calpain 1",
+      "omim_gene": [
+        "114220"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CAPN1",
+      "hgnc_symbol": "CAPN1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:64948037-64979477",
+            "ensembl_id": "ENSG00000014216"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:65180566-65212006",
+            "ensembl_id": "ENSG00000014216"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-06-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "CAPN1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27153400",
+      "29678961",
+      "28566166"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 76 autosomal recessive, 616907"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CGI-92"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:19693",
+      "gene_name": "coenzyme Q4",
+      "omim_gene": [
+        "612898"
+      ],
+      "alias_name": null,
+      "gene_symbol": "COQ4",
+      "hgnc_symbol": "COQ4",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:131084815-131096351",
+            "ensembl_id": "ENSG00000167113"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:128322536-128334072",
+            "ensembl_id": "ENSG00000167113"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-01-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "COQ4",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "36047608"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Coenzyme Q10 deficiency, primary, 7, OMIM:616276"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ23809",
+        "CPTIC",
+        "CPT1P"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18540",
+      "gene_name": "carnitine palmitoyltransferase 1C",
+      "omim_gene": [
+        "608846"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CPT1C",
+      "hgnc_symbol": "CPT1C",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:50194155-50216988",
+            "ensembl_id": "ENSG00000169169"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:49690898-49713731",
+            "ensembl_id": "ENSG00000169169"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-11-27"
+    },
+    "entity_type": "gene",
+    "entity_name": "CPT1C",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25751282",
+      "30564185"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Yorkshire and North East GLH",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 73, autosomal dominant, OMIM:616282"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CTX",
+        "CP27"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2605",
+      "gene_name": "cytochrome P450 family 27 subfamily A member 1",
+      "omim_gene": [
+        "606530"
+      ],
+      "alias_name": [
+        "cerebrotendinous xanthomatosis"
+      ],
+      "gene_symbol": "CYP27A1",
+      "hgnc_symbol": "CYP27A1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:219646472-219680016",
+            "ensembl_id": "ENSG00000135929"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:218781749-218815293",
+            "ensembl_id": "ENSG00000135929"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-08-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "CYP27A1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Cerebrotendinous xanthomatosis, 213700",
+      "progressive lower extremity spasticity,often disproportionate to any degree of weakness"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2652",
+      "gene_name": "cytochrome P450 family 7 subfamily B member 1",
+      "omim_gene": [
+        "603711"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CYP7B1",
+      "hgnc_symbol": "CYP7B1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:65500320-65711318",
+            "ensembl_id": "ENSG00000172817"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:64587763-64798761",
+            "ensembl_id": "ENSG00000172817"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-06-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "CYP7B1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18252231",
+      "19187859",
+      "29126212"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 5A, autosomal recessive, 270800"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2678",
+      "gene_name": "aspartyl-tRNA synthetase",
+      "omim_gene": [
+        "603084"
+      ],
+      "alias_name": [
+        "aspartate tRNA ligase 1, cytoplasmic"
+      ],
+      "gene_symbol": "DARS",
+      "hgnc_symbol": "DARS",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:136664247-136743670",
+            "ensembl_id": "ENSG00000115866"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:135906677-135986100",
+            "ensembl_id": "ENSG00000115866"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-04-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "DARS",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23643384",
+      "25527264"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "South West GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "leg spasticity",
+      "Brain stem and spinal cord Hypomyelination",
+      "Hypomyelination with brainstem and spinal cord involvement and leg spasticity, 615281"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "new-gene-name"
+    ],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1705",
+        "PA-PLA1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:19714",
+      "gene_name": "DDHD domain containing 1",
+      "omim_gene": [
+        "614603"
+      ],
+      "alias_name": [
+        "phosphatidic acid-preferring phospholipase A1"
+      ],
+      "gene_symbol": "DDHD1",
+      "hgnc_symbol": "DDHD1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:53510686-53620000",
+            "ensembl_id": "ENSG00000100523"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:53036745-53153282",
+            "ensembl_id": "ENSG00000100523"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-11-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "DDHD1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23176821",
+      "24989667",
+      "26944165"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 28, autosomal recessive, 609340"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0725",
+        "SPG54"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:29106",
+      "gene_name": "DDHD domain containing 2",
+      "omim_gene": [
+        "615003"
+      ],
+      "alias_name": null,
+      "gene_symbol": "DDHD2",
+      "hgnc_symbol": "DDHD2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:38082736-38133076",
+            "ensembl_id": "ENSG00000085788"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:38225218-38275558",
+            "ensembl_id": "ENSG00000085788"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-04-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "DDHD2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23176823",
+      "23486545",
+      "25417924"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 54, autosomal recessive, 615033"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NET32",
+        "Erlin-2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1356",
+      "gene_name": "ER lipid raft associated 2",
+      "omim_gene": [
+        "611605"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ERLIN2",
+      "hgnc_symbol": "ERLIN2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:37594117-37616619",
+            "ensembl_id": "ENSG00000147475"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:37736599-37759101",
+            "ensembl_id": "ENSG00000147475"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-01-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "ERLIN2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21330303",
+      "21796390",
+      "29691679",
+      "29528531"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia, autosomal dominant",
+      "neurodegeneration.",
+      "Spastic paraplegia 18, autosomal recessive, 611225",
+      "hereditary spastic paraplegia"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FAAH",
+        "FLJ25287"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:21197",
+      "gene_name": "fatty acid 2-hydroxylase",
+      "omim_gene": [
+        "611026"
+      ],
+      "alias_name": [
+        "fatty acid hydroxylase"
+      ],
+      "gene_symbol": "FA2H",
+      "hgnc_symbol": "FA2H",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:74746853-74808729",
+            "ensembl_id": "ENSG00000103089"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:74712955-74774831",
+            "ensembl_id": "ENSG00000103089"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-10-31"
+    },
+    "entity_type": "gene",
+    "entity_name": "FA2H",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "19068277",
+      "20853438"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 35, autosomal recessive, OMIM:612319",
+      "hereditary spastic paraplegia 35, MONDO:0012866"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FBX7",
+        "Fbx",
+        "PARK15"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:13586",
+      "gene_name": "F-box protein 7",
+      "omim_gene": [
+        "605648"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FBXO7",
+      "hgnc_symbol": "FBXO7",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:32870663-32894818",
+            "ensembl_id": "ENSG00000100225"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:32474676-32498829",
+            "ensembl_id": "ENSG00000100225"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-09-27"
+    },
+    "entity_type": "gene",
+    "entity_name": "FBXO7",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "19038853",
+      "18513678",
+      "26882974",
+      "34144229"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Parkinson disease 15, autosomal recessive, OMIM:260300"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FA",
+        "FARR",
+        "X25",
+        "CyaY"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3951",
+      "gene_name": "frataxin",
+      "omim_gene": [
+        "606829"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FXN",
+      "hgnc_symbol": "FXN",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:71650175-71715094",
+            "ensembl_id": "ENSG00000165060"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:69035259-69100178",
+            "ensembl_id": "ENSG00000165060"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-08-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "FXN",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "8596916",
+      "9150176",
+      "9737785",
+      "21830088"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Friedreich ataxia OMIM:229300",
+      "Friedreich ataxia with retained reflexes OMIM:229300",
+      "Friedreich ataxia 1 MONDO:0100340"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "nucleotide-repeat-expansion"
+    ],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4115",
+      "gene_name": "galactosylceramidase",
+      "omim_gene": [
+        "606890"
+      ],
+      "alias_name": [
+        "Krabbe disease"
+      ],
+      "gene_symbol": "GALC",
+      "hgnc_symbol": "GALC",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:88304164-88460009",
+            "ensembl_id": "ENSG00000054983"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:87837820-87993665",
+            "ensembl_id": "ENSG00000054983"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-06-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "GALC",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "9272171",
+      "11971051",
+      "22959700",
+      "26396125",
+      "26915362",
+      "28547031",
+      "31185936",
+      "32064984"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Krabbe disease, OMIM:245200"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1605",
+        "AD035",
+        "DKFZp762K054"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18986",
+      "gene_name": "glucosylceramidase beta 2",
+      "omim_gene": [
+        "609471"
+      ],
+      "alias_name": [
+        "bile acid beta-glucosidase",
+        "non-lysosomal glucosylceramidase"
+      ],
+      "gene_symbol": "GBA2",
+      "hgnc_symbol": "GBA2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:35736863-35749983",
+            "ensembl_id": "ENSG00000070610"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:35736866-35749228",
+            "ensembl_id": "ENSG00000070610"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-07-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "GBA2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23332916",
+      "24337409",
+      "24252062"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 46, autosomal recessive, 614409"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4180",
+      "gene_name": "1,4-alpha-glucan branching enzyme 1",
+      "omim_gene": [
+        "607839"
+      ],
+      "alias_name": [
+        "glycogen branching enzyme",
+        "Andersen disease",
+        "glycogen storage disease type IV"
+      ],
+      "gene_symbol": "GBE1",
+      "hgnc_symbol": "GBE1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:81538850-81811312",
+            "ensembl_id": "ENSG00000114480"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:81489699-81762161",
+            "ensembl_id": "ENSG00000114480"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-06-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "GBE1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "10762170",
+      "23034915",
+      "26194201",
+      "33412965",
+      "33517539"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Polyglucosan body disease, adult form, OMIM:263570"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GTPCH1",
+        "DYT5a"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4193",
+      "gene_name": "GTP cyclohydrolase 1",
+      "omim_gene": [
+        "600225"
+      ],
+      "alias_name": [
+        "dopa-responsive dystonia"
+      ],
+      "gene_symbol": "GCH1",
+      "hgnc_symbol": "GCH1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:55308726-55369570",
+            "ensembl_id": "ENSG00000131979"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:54842008-54902852",
+            "ensembl_id": "ENSG00000131979"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1988-05-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "GCH1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24509643",
+      "21935284"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "South West GLH",
+      "North West GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Dystonia",
+      "progressive spastic paraplegia",
+      "Dystonia, DOPA-responsive, with or without hyperphenylalaninemia, 128230",
+      "Spastic paraplegia"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CX43",
+        "ODD",
+        "ODOD",
+        "SDTY3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4274",
+      "gene_name": "gap junction protein alpha 1",
+      "omim_gene": [
+        "121014"
+      ],
+      "alias_name": [
+        "oculodentodigital dysplasia (syndactyly type III)",
+        "connexin 43"
+      ],
+      "gene_symbol": "GJA1",
+      "hgnc_symbol": "GJA1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:121756838-121770873",
+            "ensembl_id": "ENSG00000152661"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:121435692-121449727",
+            "ensembl_id": "ENSG00000152661"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1990-08-03"
+    },
+    "entity_type": "gene",
+    "entity_name": "GJA1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "18660473",
+      "22214631",
+      "29927410",
+      "31023660",
+      "33190326",
+      "33612672"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Oculodentodigital dysplasia, OMIM:164200",
+      "Spastic paraplegia"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Kv1.2",
+        "HK4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6220",
+      "gene_name": "potassium voltage-gated channel subfamily A member 2",
+      "omim_gene": [
+        "176262"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KCNA2",
+      "hgnc_symbol": "KCNA2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:111136202-111174096",
+            "ensembl_id": "ENSG00000177301"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:110519837-110631474",
+            "ensembl_id": "ENSG00000177301"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-08-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "KCNA2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "5129488",
+      "27543892",
+      "28032718"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Hereditary spastic paraplegia and ataxia"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "UNC104"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:888",
+      "gene_name": "kinesin family member 1A",
+      "omim_gene": [
+        "601255"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KIF1A",
+      "hgnc_symbol": "KIF1A",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:241653181-241759725",
+            "ensembl_id": "ENSG00000130294"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:240713764-240820308",
+            "ensembl_id": "ENSG00000130294"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-01-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "KIF1A",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21487076",
+      "22258533",
+      "28332297",
+      "25265257",
+      "25585697",
+      "26125038",
+      "26410750",
+      "28970574",
+      "31805580",
+      "31813911",
+      "32737135",
+      "32746806",
+      "34121983"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 30, autosomal dominant, OMIM:610357",
+      "Spastic paraplegia 30, autosomal recessive, OMIM:610357",
+      "NESCAV syndrome, OMIM:614255"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SPAX2",
+        "SPG58"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6317",
+      "gene_name": "kinesin family member 1C",
+      "omim_gene": [
+        "603060"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KIF1C",
+      "hgnc_symbol": "KIF1C",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:4901243-4931696",
+            "ensembl_id": "ENSG00000129250"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:4997948-5028401",
+            "ensembl_id": "ENSG00000129250"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-09-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "KIF1C",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24319291",
+      "24482476",
+      "24808017",
+      "29544888",
+      "31413903"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "South West GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic ataxia 2, autosomal recessive, 611302",
+      "Spastic ataxia 2, autosomal recessive"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "D12S1889",
+        "NKHC",
+        "MY050"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6323",
+      "gene_name": "kinesin family member 5A",
+      "omim_gene": [
+        "602821"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KIF5A",
+      "hgnc_symbol": "KIF5A",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:57943781-57980415",
+            "ensembl_id": "ENSG00000155980"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:57549998-57586632",
+            "ensembl_id": "ENSG00000155980"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-08-24"
+    },
+    "entity_type": "gene",
+    "entity_name": "KIF5A",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "12355402",
+      "16476820"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 10, autosomal dominant or pseudoautosomal, NOT imprinted, 604187"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MGC35570"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17043",
+      "gene_name": "non imprinted in Prader-Willi/Angelman syndrome 1",
+      "omim_gene": [
+        "608145"
+      ],
+      "alias_name": null,
+      "gene_symbol": "NIPA1",
+      "hgnc_symbol": "NIPA1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:23043277-23100005",
+            "ensembl_id": "ENSG00000170113"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:22773063-22829791",
+            "ensembl_id": "ENSG00000170113"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-01-23"
+    },
+    "entity_type": "gene",
+    "entity_name": "NIPA1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "15711826",
+      "14508710",
+      "15643603"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spasticparaplegia 6,autosomal dominant, pseudoautosomal, NOT imprinted, 600363"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ22187",
+        "MGA3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8142",
+      "gene_name": "OPA3, outer mitochondrial membrane lipid metabolism regulator",
+      "omim_gene": [
+        "606580"
+      ],
+      "alias_name": null,
+      "gene_symbol": "OPA3",
+      "hgnc_symbol": "OPA3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:46030685-46105470",
+            "ensembl_id": "ENSG00000125741"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:45527427-45602212",
+            "ensembl_id": "ENSG00000125741"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-03-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "OPA3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "3-methylglutaconic aciduria, type III, 258501",
+      "Costeff syndrome, Optic atrophy 3 with cataract, 165300, AD"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ET"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8756",
+      "gene_name": "phosphate cytidylyltransferase 2, ethanolamine",
+      "omim_gene": [
+        "602679"
+      ],
+      "alias_name": [
+        "CTP:phosphoethanolamine cytidylyltransferase"
+      ],
+      "gene_symbol": "PCYT2",
+      "hgnc_symbol": "PCYT2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:79858841-79869340",
+            "ensembl_id": "ENSG00000185813"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:81900965-81911464",
+            "ensembl_id": "ENSG00000185813"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-06-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "PCYT2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "31637422"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 82, autosomal recessive, 618770"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GPM6C"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9086",
+      "gene_name": "proteolipid protein 1",
+      "omim_gene": [
+        "300401"
+      ],
+      "alias_name": [
+        "Pelizaeus-Merzbacher disease"
+      ],
+      "gene_symbol": "PLP1",
+      "hgnc_symbol": "PLP1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:103028647-103047548",
+            "ensembl_id": "ENSG00000123560"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:103773718-103792619",
+            "ensembl_id": "ENSG00000123560"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "PLP1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "8012387",
+      "11093273",
+      "7488049"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 2, X-linked recessive, 312920"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NTE",
+        "sws",
+        "iPLA2delta",
+        "SPG39"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16268",
+      "gene_name": "patatin like phospholipase domain containing 6",
+      "omim_gene": [
+        "603197"
+      ],
+      "alias_name": [
+        "neuropathy target esterase"
+      ],
+      "gene_symbol": "PNPLA6",
+      "hgnc_symbol": "PNPLA6",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:7598890-7626650",
+            "ensembl_id": "ENSG00000032444"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:7534004-7561764",
+            "ensembl_id": "ENSG00000032444"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-07-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "PNPLA6",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18313024",
+      "24355708",
+      "23733235"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 39, autosomal recessive, 612020"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "RPC1",
+        "RPC155",
+        "hRPC155"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:30074",
+      "gene_name": "RNA polymerase III subunit A",
+      "omim_gene": [
+        "614258"
+      ],
+      "alias_name": null,
+      "gene_symbol": "POLR3A",
+      "hgnc_symbol": "POLR3A",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:79734907-79789303",
+            "ensembl_id": "ENSG00000148606"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:77969251-78029545",
+            "ensembl_id": "ENSG00000148606"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-09-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "POLR3A",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25655951",
+      "21855841",
+      "28459997"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Yorkshire and North East GLH",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Leukodystrophy, hypomyelinating, 7, with or without oligodontia and/or hypogonadotropic hypogonadism, 607694",
+      "Autosomal Recessive Ataxia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CD230",
+        "PRP",
+        "AltPrP"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9449",
+      "gene_name": "prion protein",
+      "omim_gene": [
+        "176640"
+      ],
+      "alias_name": [
+        "Creutzfeldt-Jakob disease",
+        "Gerstmann-Strausler-Scheinker syndrome",
+        "fatal familial insomnia",
+        "p27-30"
+      ],
+      "gene_symbol": "PRNP",
+      "hgnc_symbol": "PRNP",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:4666882-4682236",
+            "ensembl_id": "ENSG00000171867"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:4686236-4701590",
+            "ensembl_id": "ENSG00000171867"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "PRNP",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "30240140",
+      "8250529",
+      "34746379",
+      "28195350",
+      "16227536",
+      "19228673",
+      "1699173",
+      "7902971",
+      "11709001",
+      "10581485",
+      "10953183",
+      "1363810",
+      "7902972"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS"
+    ],
+    "phenotypes": [
+      "Gerstmann-Straussler disease, OMIM: 137440",
+      "Gerstmann-Straussler-Scheinker syndrome, MONDO:0007656"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FAD",
+        "S182",
+        "PS1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9508",
+      "gene_name": "presenilin 1",
+      "omim_gene": [
+        "104311"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PSEN1",
+      "hgnc_symbol": "PSEN1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:73603126-73690399",
+            "ensembl_id": "ENSG00000080815"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:73136418-73223691",
+            "ensembl_id": "ENSG00000080815"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-11-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "PSEN1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22517194"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "South West GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Alzheimer disease, type 3, with spastic paraparesis, apraxia and unusual plaques",
+      "Alzheimer disease, type 3, with spastic paraparesis and apraxia",
+      "Alzheimer disease, type 3, with spastic paraparesis and unusual plaques"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ13110",
+        "SPG31",
+        "Yip2a"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25786",
+      "gene_name": "receptor accessory protein 1",
+      "omim_gene": [
+        "609139"
+      ],
+      "alias_name": [
+        "receptor expression enhancing protein 1"
+      ],
+      "gene_symbol": "REEP1",
+      "hgnc_symbol": "REEP1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:86441116-86565206",
+            "ensembl_id": "ENSG00000068615"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:86213993-86338083",
+            "ensembl_id": "ENSG00000068615"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-02-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "REEP1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "16826527",
+      "18321925"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 31, autosomal dominant, 610250"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NSP2",
+        "NSPL1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10468",
+      "gene_name": "reticulon 2",
+      "omim_gene": [
+        "603183"
+      ],
+      "alias_name": [
+        "NSP-like protein 1",
+        "Neuroendocrine-specific protein-like 1"
+      ],
+      "gene_symbol": "RTN2",
+      "hgnc_symbol": "RTN2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:45988547-46000319",
+            "ensembl_id": "ENSG00000125744"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:45485289-45497061",
+            "ensembl_id": "ENSG00000125744"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-07-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "RTN2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22232211",
+      "24123792",
+      "28362824"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 12, autosomal dominant, 604805"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ARSACS",
+        "KIAA0730",
+        "DKFZp686B15167",
+        "DNAJC29",
+        "SPAX6",
+        "PPP1R138"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10519",
+      "gene_name": "sacsin molecular chaperone",
+      "omim_gene": [
+        "604490"
+      ],
+      "alias_name": [
+        "protein phosphatase 1, regulatory subunit 138"
+      ],
+      "gene_symbol": "SACS",
+      "hgnc_symbol": "SACS",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "13:23902965-24007841",
+            "ensembl_id": "ENSG00000151835"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "13:23328826-23411513",
+            "ensembl_id": "ENSG00000151835"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-11-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "SACS",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "10655055",
+      "20876471"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic ataxia, Charlevoix-Saguenay type, 270550"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ORC1",
+        "D13S327"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10985",
+      "gene_name": "solute carrier family 25 member 15",
+      "omim_gene": [
+        "603861"
+      ],
+      "alias_name": [
+        "ornithine transporter 1"
+      ],
+      "gene_symbol": "SLC25A15",
+      "hgnc_symbol": "SLC25A15",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "13:41363548-41384247",
+            "ensembl_id": "ENSG00000102743"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "13:40789412-40810111",
+            "ensembl_id": "ENSG00000102743"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-06-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLC25A15",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "11355015",
+      "16376511",
+      "18978333",
+      "22465082",
+      "28592010",
+      "33314525"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Hyperornithinemia-hyperammonemia-homocitrullinemia syndrome, OMIM:238970"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FSP2",
+        "ADPSP",
+        "KIAA1083"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11233",
+      "gene_name": "spastin",
+      "omim_gene": [
+        "604277"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SPAST",
+      "hgnc_symbol": "SPAST",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:32288680-32382706",
+            "ensembl_id": "ENSG00000021574"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:32063611-32157637",
+            "ensembl_id": "ENSG00000021574"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-03-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "SPAST",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "16240363",
+      "15248095",
+      "34935948"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 4, autosomal dominant, OMIM:182601",
+      "hereditary spastic paraplegia 4, MONDO:0008438"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ21439"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11226",
+      "gene_name": "SPG11, spatacsin vesicle trafficking associated",
+      "omim_gene": [
+        "610844"
+      ],
+      "alias_name": [
+        "spatacsin"
+      ],
+      "gene_symbol": "SPG11",
+      "hgnc_symbol": "SPG11",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:44854894-44955876",
+            "ensembl_id": "ENSG00000104133"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:44562696-44663678",
+            "ensembl_id": "ENSG00000104133"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-10-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "SPG11",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "17322883",
+      "17717710",
+      "18067136",
+      "19194956"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 11, autosomal recessive, 604360",
+      "Charcot-Marie-Tooth disease, axonal, type 2X, 616668, AR",
+      "Amyotrophic lateral sclerosis 5, juvenile, 602099, AR"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ACP33",
+        "GL010",
+        "BM-019",
+        "MAST"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20373",
+      "gene_name": "SPG21, maspardin",
+      "omim_gene": [
+        "608181"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SPG21",
+      "hgnc_symbol": "SPG21",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:65255362-65282648",
+            "ensembl_id": "ENSG00000090487"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:64963021-64990310",
+            "ensembl_id": "ENSG00000090487"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-04-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "SPG21",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "14564668",
+      "28752238",
+      "24451228"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Mast syndrome, 248900",
+      "Spastic Paraplegia, autosomal recessive"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CAR",
+        "SPG5C"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11237",
+      "gene_name": "SPG7, paraplegin matrix AAA peptidase subunit",
+      "omim_gene": [
+        "602783"
+      ],
+      "alias_name": [
+        "paraplegin"
+      ],
+      "gene_symbol": "SPG7",
+      "hgnc_symbol": "SPG7",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:89557325-89624176",
+            "ensembl_id": "ENSG00000197912"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:89490917-89557768",
+            "ensembl_id": "ENSG00000197912"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-06-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "SPG7",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "9635427",
+      "16534102",
+      "17646629",
+      "18200586",
+      "20186691",
+      "22571692"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 7, autosomal recessive, OMIM:607259",
+      "hereditary spastic paraplegia 7, MONDO:0011803"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11273",
+      "gene_name": "spectrin alpha, non-erythrocytic 1",
+      "omim_gene": [
+        "182810"
+      ],
+      "alias_name": [
+        "alpha-fodrin"
+      ],
+      "gene_symbol": "SPTAN1",
+      "hgnc_symbol": "SPTAN1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:131314866-131395941",
+            "ensembl_id": "ENSG00000197694"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:128552558-128633662",
+            "ensembl_id": "ENSG00000197694"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "SPTAN1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "18065176",
+      "20493457",
+      "22656320",
+      "31515523",
+      "34526651",
+      "35150594",
+      "36331550"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Developmental and epileptic encephalopathy 5, OMIM:613477",
+      "developmental and epileptic encephalopathy, 5, MONDO:0013277"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "beta-5"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20774",
+      "gene_name": "tubulin beta 4A class IVa",
+      "omim_gene": [
+        "602662"
+      ],
+      "alias_name": [
+        "class IVa beta-tubulin"
+      ],
+      "gene_symbol": "TUBB4A",
+      "hgnc_symbol": "TUBB4A",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:6494330-6502859",
+            "ensembl_id": "ENSG00000104833"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:6494319-6502848",
+            "ensembl_id": "ENSG00000104833"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2011-10-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "TUBB4A",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Dystonia 4, torsion, autosomal dominant, 128101",
+      "ataxia",
+      "Leukodystrophy, hypomyelinating, 612438 AD"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12461",
+      "gene_name": "ubiquitin associated protein 1",
+      "omim_gene": [
+        "609787"
+      ],
+      "alias_name": null,
+      "gene_symbol": "UBAP1",
+      "hgnc_symbol": "UBAP1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:34179003-34252521",
+            "ensembl_id": "ENSG00000165006"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:34179005-34252523",
+            "ensembl_id": "ENSG00000165006"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-08-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "UBAP1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "30929741"
+    ],
+    "evidence": [
+      "London North GLH",
+      "NHS GMS",
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Hereditary spastic paraplegia"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PGP9.5",
+        "Uch-L1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12513",
+      "gene_name": "ubiquitin C-terminal hydrolase L1",
+      "omim_gene": [
+        "191342"
+      ],
+      "alias_name": [
+        "ubiquitin thiolesterase"
+      ],
+      "gene_symbol": "UCHL1",
+      "hgnc_symbol": "UCHL1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:41258430-41270472",
+            "ensembl_id": "ENSG00000154277"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:41256413-41268455",
+            "ensembl_id": "ENSG00000154277"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-07-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "UCHL1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23359680",
+      "28007905",
+      "29735986",
+      "32656641",
+      "35986737"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Yorkshire and North East GLH",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 79B, autosomal recessive, OMIM:615491",
+      "early-onset progressive neurodegeneration-blindness-ataxia-spasticity syndrome, MONDO:0014209",
+      "Spastic paraplegia 79A, autosomal dominant, OMIM:620221"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:28984",
+      "gene_name": "WASH complex subunit 5",
+      "omim_gene": [
+        "610657"
+      ],
+      "alias_name": [
+        "strumpellin"
+      ],
+      "gene_symbol": "WASHC5",
+      "hgnc_symbol": "WASHC5",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:126036502-126104082",
+            "ensembl_id": "ENSG00000164961"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:125024260-125091840",
+            "ensembl_id": "ENSG00000164961"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2016-10-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "WASHC5",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "17160902",
+      "23455931"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 8, autosomal dominant, OMIM:603563"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0321"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20761",
+      "gene_name": "zinc finger FYVE-type containing 26",
+      "omim_gene": [
+        "612012"
+      ],
+      "alias_name": [
+        "spastizin",
+        "FYVE-CENT"
+      ],
+      "gene_symbol": "ZFYVE26",
+      "hgnc_symbol": "ZFYVE26",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:68194091-68283307",
+            "ensembl_id": "ENSG00000072121"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:67727374-67816590",
+            "ensembl_id": "ENSG00000072121"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-04-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "ZFYVE26",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18394578",
+      "19805727"
+    ],
+    "evidence": [
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 15, autosomal recessive, OMIM:270700"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 567,
+      "hash_id": null,
+      "name": "Adult onset hereditary spastic paraplegia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "6.1",
+      "version_created": "2025-04-30T16:15:17.502643Z",
+      "relevant_disorders": [
+        "Hereditary spastic paraplegia - adult onset",
+        "R60"
+      ],
+      "stats": {
+        "number_of_genes": 108,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

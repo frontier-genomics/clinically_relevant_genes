@@ -1,0 +1,2718 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ11506",
+        "p34"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25662",
+      "gene_name": "alpha and gamma adaptin binding protein",
+      "omim_gene": [
+        "614888"
+      ],
+      "alias_name": null,
+      "gene_symbol": "AAGAB",
+      "hgnc_symbol": "AAGAB",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:67493371-67547533",
+            "ensembl_id": "ENSG00000103591"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:67201033-67255195",
+            "ensembl_id": "ENSG00000103591"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2009-07-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "AAGAB",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23000146",
+      "23064416",
+      "23563198",
+      "24289292"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Keratoderma, palmoplantar, punctate type IA, 148600",
+      "Punctate keratoderma",
+      "Punctate keratoderma and congenital dysplasia of the hip",
+      "PPKP Buschke-Fischer-Brauer type"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "12R-LOX"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:430",
+      "gene_name": "arachidonate 12-lipoxygenase, 12R type",
+      "omim_gene": [
+        "603741"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ALOX12B",
+      "hgnc_symbol": "ALOX12B",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:7975954-7991021",
+            "ensembl_id": "ENSG00000179477"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:8072636-8087703",
+            "ensembl_id": "ENSG00000179477"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-07-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "ALOX12B",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11773004",
+      "17139268",
+      "19890349",
+      "16116617"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Ichthyosis, congenital, autosomal recessive 2, 242100 (includes palmoplantar keratoderma)",
+      "Nonbullous congenital ichthyosiform erythroderma (NBCIE)"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "eLOX3",
+        "E-LOX"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:13743",
+      "gene_name": "arachidonate lipoxygenase 3",
+      "omim_gene": [
+        "607206"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ALOXE3",
+      "hgnc_symbol": "ALOXE3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:7999218-8022365",
+            "ensembl_id": "ENSG00000179148"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:8095900-8119047",
+            "ensembl_id": "ENSG00000179148"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-11-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "ALOXE3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Ichthyosis, congenital, autosomal recessive 3, 606545",
+      "Nonbullous congenital ichthyosiform erythroderma (NBCIE)",
+      "Most patients present with collodion membrane at birth and have palmoplantar keratoderma"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:638",
+      "gene_name": "aquaporin 5",
+      "omim_gene": [
+        "600442"
+      ],
+      "alias_name": null,
+      "gene_symbol": "AQP5",
+      "hgnc_symbol": "AQP5",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:50355653-50359464",
+            "ensembl_id": "ENSG00000161798"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:49961870-49965681",
+            "ensembl_id": "ENSG00000161798"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-07-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "AQP5",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27255181",
+      "23867895",
+      "23830519"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Palmoplantar keratoderma, Bothnian type, 600231"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CARMA2",
+        "BIMP2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16446",
+      "gene_name": "caspase recruitment domain family member 14",
+      "omim_gene": [
+        "607211"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CARD14",
+      "hgnc_symbol": "CARD14",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:78143791-78183130",
+            "ensembl_id": "ENSG00000141527"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:80169992-80209331",
+            "ensembl_id": "ENSG00000141527"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-09-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "CARD14",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Pityriasis rubra pilaris, OMIM:173200",
+      "Psoriasis 2, OMIM:602723",
+      "Keratotic follicular papules, well-demarcated salmon-colored erythematous plaques covered with fine powdery scales interspersed with distinct islands of uninvolved skin, and palmoplantar keratoderma"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1515",
+      "gene_name": "calpastatin",
+      "omim_gene": [
+        "114090"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CAST",
+      "hgnc_symbol": "CAST",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:95860971-96115299",
+            "ensembl_id": "ENSG00000153113"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:96525267-96779595",
+            "ensembl_id": "ENSG00000153113"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1990-07-03"
+    },
+    "entity_type": "gene",
+    "entity_name": "CAST",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25683118"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Peeling skin with leukonychia, acral punctate keratoses, cheilitis, and knuckle pads\t616295"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DPP1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2528",
+      "gene_name": "cathepsin C",
+      "omim_gene": [
+        "602365"
+      ],
+      "alias_name": [
+        "dipeptidyl peptidase 1"
+      ],
+      "gene_symbol": "CTSC",
+      "hgnc_symbol": "CTSC",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:88026760-88070955",
+            "ensembl_id": "ENSG00000109861"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:88293592-88337787",
+            "ensembl_id": "ENSG00000109861"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-11-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "CTSC",
+    "confidence_level": "3",
+    "penetrance": "unknown",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "10581027",
+      "15585850",
+      "11180012",
+      "10662807"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Papillon-Lefevre syndrome",
+      "Haim-Munk syndrome",
+      "Periodontitis 1, juvenile"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CDHF2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3036",
+      "gene_name": "desmocollin 2",
+      "omim_gene": [
+        "125645"
+      ],
+      "alias_name": null,
+      "gene_symbol": "DSC2",
+      "hgnc_symbol": "DSC2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "18:28645940-28682378",
+            "ensembl_id": "ENSG00000134755"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "18:31058840-31102415",
+            "ensembl_id": "ENSG00000134755"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-05-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "DSC2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18957847"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN",
+      " UKGTN",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Striate keratoderma with woolly hair",
+      "Arrhythmogenic right ventricular dysplasia 11, 610476",
+      "Arrhythmogenic right ventricular dysplasia 11 with mild palmoplantar keratoderma and woolly hair, 610476"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CDHF4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3048",
+      "gene_name": "desmoglein 1",
+      "omim_gene": [
+        "125670"
+      ],
+      "alias_name": null,
+      "gene_symbol": "DSG1",
+      "hgnc_symbol": "DSG1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "18:28898052-28936992",
+            "ensembl_id": "ENSG00000134760"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "18:31318089-31357029",
+            "ensembl_id": "ENSG00000134760"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-03-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "DSG1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27534273"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Other"
+    ],
+    "phenotypes": [
+      "Erythroderma, congenital, with palmoplantar keratoderma, hypotrichosis, and hyper IgE, 615508",
+      "Keratosis palmoplantaris striata I, AD, 148700"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KPPS2",
+        "PPKS2",
+        "DPI",
+        "DPII"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3052",
+      "gene_name": "desmoplakin",
+      "omim_gene": [
+        "125647"
+      ],
+      "alias_name": null,
+      "gene_symbol": "DSP",
+      "hgnc_symbol": "DSP",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:7541808-7586950",
+            "ensembl_id": "ENSG00000096696"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:7541575-7586717",
+            "ensembl_id": "ENSG00000096696"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-03-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "DSP",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26303123",
+      "11841538",
+      "11063735",
+      "10594734",
+      "20738328",
+      "19924139",
+      "16628197",
+      "16175511",
+      "25516398",
+      "22795705",
+      "20940358"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN",
+      " UKGTN",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Cardiomyopathy, dilated, with woolly hair and keratoderma, OMIM:605676 (AR)",
+      "Dilated cardiomyopathy with woolly hair, keratoderma, and tooth agenesis, OMIM:615821 (AD)",
+      "Keratosis palmoplantaris striata II, OMIM:612908 (AD)"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PC-1",
+        "PCA1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3356",
+      "gene_name": "ectonucleotide pyrophosphatase/phosphodiesterase 1",
+      "omim_gene": [
+        "173335"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ENPP1",
+      "hgnc_symbol": "ENPP1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:132129156-132216295",
+            "ensembl_id": "ENSG00000197594"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:131808016-131895155",
+            "ensembl_id": "ENSG00000197594"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-12-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "ENPP1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "19380683",
+      "24075184",
+      "26617416"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Cole disease, 615522 (includes punctate palmoplantar keratoderma)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CX43",
+        "ODD",
+        "ODOD",
+        "SDTY3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4274",
+      "gene_name": "gap junction protein alpha 1",
+      "omim_gene": [
+        "121014"
+      ],
+      "alias_name": [
+        "oculodentodigital dysplasia (syndactyly type III)",
+        "connexin 43"
+      ],
+      "gene_symbol": "GJA1",
+      "hgnc_symbol": "GJA1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:121756838-121770873",
+            "ensembl_id": "ENSG00000152661"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:121435692-121449727",
+            "ensembl_id": "ENSG00000152661"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1990-08-03"
+    },
+    "entity_type": "gene",
+    "entity_name": "GJA1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Other - please provide details in the comments",
+    "publications": [
+      "25398053",
+      "25964267",
+      "25388818",
+      "25168385",
+      "17256797",
+      "16891658"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Other"
+    ],
+    "phenotypes": [
+      "Erythrokeratodermia variabilis et progressiva 3, OMIM:617525",
+      "Palmoplantar keratoderma with congenital alopecia, OMIM:104100",
+      "Oculodentodigital dysplasia, OMIM:164200"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CX26",
+        "NSRD1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4284",
+      "gene_name": "gap junction protein beta 2",
+      "omim_gene": [
+        "121011"
+      ],
+      "alias_name": [
+        "connexin 26"
+      ],
+      "gene_symbol": "GJB2",
+      "hgnc_symbol": "GJB2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "13:20761609-20767037",
+            "ensembl_id": "ENSG00000165474"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "13:20187470-20192898",
+            "ensembl_id": "ENSG00000165474"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1990-02-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "GJB2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Keratoderma with deafness",
+      "Deafness, autosomal recessive 1A, 220290",
+      "Deafness, autosomal dominant 3A, 601544",
+      "Vohwinkel syndrome, 124500",
+      "Keratoderma, palmoplantar, with deafness, 148350",
+      "Keratitis-ichthyosis-deafness syndrome, 148210",
+      "Hystrix-like ichthyosis with deafness, 602540",
+      "Bart-Pumphrey syndrome, 149200"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CX31"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4285",
+      "gene_name": "gap junction protein beta 3",
+      "omim_gene": [
+        "603324"
+      ],
+      "alias_name": [
+        "connexin 31"
+      ],
+      "gene_symbol": "GJB3",
+      "hgnc_symbol": "GJB3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:35246790-35251970",
+            "ensembl_id": "ENSG00000188910"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:34781189-34786369",
+            "ensembl_id": "ENSG00000188910"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-07-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "GJB3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21564177",
+      "12019212",
+      "9843209",
+      "10594760"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Other"
+    ],
+    "phenotypes": [
+      "Erythrokeratodermia variabilis et progressiva, 133200",
+      "Erythrokeratodermia Variabilis",
+      "Erythrokeratoderma",
+      "deafness",
+      "peripheral neuropathy"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CX30.3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4286",
+      "gene_name": "gap junction protein beta 4",
+      "omim_gene": [
+        "605425"
+      ],
+      "alias_name": [
+        "connexin 30.3"
+      ],
+      "gene_symbol": "GJB4",
+      "hgnc_symbol": "GJB4",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:35225342-35229325",
+            "ensembl_id": "ENSG00000189433"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:34759741-34763724",
+            "ensembl_id": "ENSG00000189433"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-08-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "GJB4",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26826093",
+      "23037955",
+      "22266302",
+      "21950330"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Erythrokeratodermia variabilis et progressiva 2, OMIM:617524"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "EDH",
+        "HED",
+        "CX30"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4288",
+      "gene_name": "gap junction protein beta 6",
+      "omim_gene": [
+        "604418"
+      ],
+      "alias_name": [
+        "connexin 30"
+      ],
+      "gene_symbol": "GJB6",
+      "hgnc_symbol": "GJB6",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "13:20796110-20806534",
+            "ensembl_id": "ENSG00000121742"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "13:20221971-20232395",
+            "ensembl_id": "ENSG00000121742"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-07-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "GJB6",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "8845850",
+      "11874494"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Ectodermal dysplasia 2, Clouston type, 129500",
+      "Clouston syndrome",
+      "palmoplantar hyperkeratosis",
+      "ECTODERMAL DYSPLASIA, HIDROTIC, AUTOSOMAL DOMINANT"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DP3",
+        "PDGB",
+        "PKGB",
+        "DPIII"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6207",
+      "gene_name": "junction plakoglobin",
+      "omim_gene": [
+        "173325"
+      ],
+      "alias_name": null,
+      "gene_symbol": "JUP",
+      "hgnc_symbol": "JUP",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:39775692-39943183",
+            "ensembl_id": "ENSG00000173801"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:41754604-41786931",
+            "ensembl_id": "ENSG00000173801"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-03-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "JUP",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21668431",
+      "10902626",
+      "20130592"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Naxos disease, OMIM:601214",
+      "Palmoplantar keratoderma, keratoderma with woolly hair, generalised skin fragility, epidermolysis bullosa"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DHSR",
+        "SDR35C1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4021",
+      "gene_name": "3-ketodihydrosphingosine reductase",
+      "omim_gene": [
+        "136440"
+      ],
+      "alias_name": [
+        "3-dehydrosphinganine reductase",
+        "short chain dehydrogenase/reductase family 35C, member 1"
+      ],
+      "gene_symbol": "KDSR",
+      "hgnc_symbol": "KDSR",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "18:60994959-61034743",
+            "ensembl_id": "ENSG00000119537"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "18:63327726-63367510",
+            "ensembl_id": "ENSG00000119537"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2008-02-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "KDSR",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "28575652",
+      "34686882"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Erythrokeratodermia variabilis et progressiva 4, 617526"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KRT1A"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6412",
+      "gene_name": "keratin 1",
+      "omim_gene": [
+        "139350"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KRT1",
+      "hgnc_symbol": "KRT1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:53068520-53074191",
+            "ensembl_id": "ENSG00000167768"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:52674736-52680407",
+            "ensembl_id": "ENSG00000167768"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-09-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "KRT1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "12406346",
+      "7528239",
+      "11286630"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Diffuse palmoplantar keratoderma",
+      "triate keratoderma",
+      "Epidermolytic hyperkeratosis, 113800",
+      "Ichthyosis, cyclic, with epidermolytic hyperkeratosis, 607602",
+      "Ichthyosis histrix, Curth-Macklin type, 146590",
+      "Palmoplantar keratoderma, nonepidermolytic, 600962",
+      "Palmoplantar keratoderma, epidermolytic, 1",
+      "Ichthyosis, cyclic, with epidermolytic hyperkeratosis, 607602",
+      "Palmoplantar keratoderma, epidermolytic, 1"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "K10",
+        "CK10"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6413",
+      "gene_name": "keratin 10",
+      "omim_gene": [
+        "148080"
+      ],
+      "alias_name": [
+        "cytokeratin 10",
+        "epidermolytic hyperkeratosis"
+      ],
+      "gene_symbol": "KRT10",
+      "hgnc_symbol": "KRT10",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:38974369-38978847",
+            "ensembl_id": "ENSG00000186395"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:40818117-40822595",
+            "ensembl_id": "ENSG00000186395"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1988-08-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "KRT10",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "ichthyosis with confetti, 609165",
+      "erythroderma, prominent scale, and palmoplantar keratoderma",
+      "Epidermolytic hyperkeratosis (EHK), 113800",
+      "Ichthyosis, cyclic, with epidermolytic hyperkeratosis, 607602"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6416",
+      "gene_name": "keratin 14",
+      "omim_gene": [
+        "148066"
+      ],
+      "alias_name": [
+        "epidermolysis bullosa simplex, Dowling-Meara, Koebner"
+      ],
+      "gene_symbol": "KRT14",
+      "hgnc_symbol": "KRT14",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:39738531-39743173",
+            "ensembl_id": "ENSG00000186847"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:41582279-41586921",
+            "ensembl_id": "ENSG00000186847"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-04-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "KRT14",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "9804355"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Naegeli-Franceschetti-Jadassohn syndrome, 161000",
+      "Naegeli-Franceschetti-Jadassohn syndrome/dermatopathia pigmentosa reticularis (NFJS/DPR)",
+      "palmoplantar keratoderma",
+      "Dermatopathia pigmentosa reticularis, 125595",
+      "Epidermolysis bullosa simplex, Dowling-Meara type, 131760"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NEPPK"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6423",
+      "gene_name": "keratin 16",
+      "omim_gene": [
+        "148067"
+      ],
+      "alias_name": [
+        "focal non-epidermolytic palmoplantar keratoderma"
+      ],
+      "gene_symbol": "KRT16",
+      "hgnc_symbol": "KRT16",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:39766030-39772151",
+            "ensembl_id": "ENSG00000186832"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:41609778-41615899",
+            "ensembl_id": "ENSG00000186832"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-12-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "KRT16",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "7539673",
+      "8595410",
+      "21790523",
+      "21160496"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Focal keratoderma",
+      "Pachyonychia congenita, Jadassohn-Lewandowsky type, 167200",
+      "Palmoplantar keratoderma, nonepidermolytic, focal, 613000",
+      "Pachyonychia Congenita, Type 1",
+      "focal non-epidermolytic palmoplantar keratoderma (NEPPK)",
+      "FNEPPK1",
+      "striate keratoderma (palmar)",
+      "focal keratoderma (palmar)",
+      "Pachyonychia congenita (PC)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6427",
+      "gene_name": "keratin 17",
+      "omim_gene": [
+        "148069"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KRT17",
+      "hgnc_symbol": "KRT17",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:39775689-39781094",
+            "ensembl_id": "ENSG00000128422"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:41619437-41624842",
+            "ensembl_id": "ENSG00000128422"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-10-18"
+    },
+    "entity_type": "gene",
+    "entity_name": "KRT17",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "7539673",
+      "9008238",
+      "15102078",
+      "19659471",
+      "22336949"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Pachyonychia congenita 2, OMIM:167210",
+      "Steatocystoma multiplex, OMIM:184500"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CK6C",
+        "K6C",
+        "CK6D",
+        "K6D"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6443",
+      "gene_name": "keratin 6A",
+      "omim_gene": [
+        "148041"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KRT6A",
+      "hgnc_symbol": "KRT6A",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:52880958-52887041",
+            "ensembl_id": "ENSG00000205420"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:52487174-52493257",
+            "ensembl_id": "ENSG00000205420"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-09-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "KRT6A",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "7545493",
+      "16250204",
+      "22098151"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Pachyonychia congenital",
+      "Pachyonychia Congenita, Type 1",
+      "Pachyonychia congenita, Jadassohn-Lewandowsky type, 167200"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6444",
+      "gene_name": "keratin 6B",
+      "omim_gene": [
+        "148042"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KRT6B",
+      "hgnc_symbol": "KRT6B",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:52840435-52845910",
+            "ensembl_id": "ENSG00000185479"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:52446651-52452126",
+            "ensembl_id": "ENSG00000185479"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-09-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "KRT6B",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "9618173",
+      "16250204"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Pachyonychia congenita 4, 615728",
+      "PC4",
+      "pachyonychia congenita type 2 (PC-2)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20406",
+      "gene_name": "keratin 6C",
+      "omim_gene": [
+        "612315"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KRT6C",
+      "hgnc_symbol": "KRT6C",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:52862300-52867569",
+            "ensembl_id": "ENSG00000170465"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:52468516-52473785",
+            "ensembl_id": "ENSG00000170465"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-07-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "KRT6C",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Other - please provide details in the comments",
+    "publications": [
+      "19609311"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Palmoplantar keratoderma, nonepidermolytic, focal or diffuse, 615735",
+      "Focal keratoderma",
+      "dystrophic nails"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "EPPK",
+        "K9",
+        "CK-9"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6447",
+      "gene_name": "keratin 9",
+      "omim_gene": [
+        "607606"
+      ],
+      "alias_name": [
+        "cytokeratin 9",
+        "type I cytoskeletal 9",
+        "epidermolytic palmoplantar keratoderma"
+      ],
+      "gene_symbol": "KRT9",
+      "hgnc_symbol": "KRT9",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:39722096-39728310",
+            "ensembl_id": "ENSG00000171403"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:41565841-41572058",
+            "ensembl_id": "ENSG00000171403"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-05-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "KRT9",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "7511021",
+      "7512862",
+      "7532199",
+      "12838553",
+      "21410681"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Palmoplantar keratoderma, epidermolytic, 144200",
+      "Epidermolytic Palmoplantar Keratoderma (EPPK)",
+      "Palmoplantar Keratoderma, Epidermolytic",
+      "Diffuse keratoderma",
+      "Diffuse keratoderma with knuckle pads",
+      "Diffuse keratoderma with digital mutilation",
+      "V\u00f6rner type palmoplantar keratoderma"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ22341",
+        "RHBDL5",
+        "TOCG",
+        "iRhom2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20788",
+      "gene_name": "rhomboid 5 homolog 2",
+      "omim_gene": [
+        "614404"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RHBDF2",
+      "hgnc_symbol": "RHBDF2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:74466973-74497872",
+            "ensembl_id": "ENSG00000129667"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:76470891-76501790",
+            "ensembl_id": "ENSG00000129667"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-02-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "RHBDF2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Other - please provide details in the comments",
+    "publications": [
+      "22638770",
+      "22265016"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "tylosis with esophageal cancer, 148500",
+      "KERATOSIS PALMARIS ET PLANTARIS WITH ESOPHAGEAL CANCER",
+      "PALMOPLANTAR KERATODERMA WITH ESOPHAGEAL CANCER",
+      "Hyperkeratosis, diffuse palmoplantar (tylosis)",
+      "Howel-Evans syndrome",
+      "Focal keratoderma",
+      "tylosis with oesophageal cancer",
+      "oral leukokeratosis"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ40906",
+        "RSPONDIN"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:21679",
+      "gene_name": "R-spondin 1",
+      "omim_gene": [
+        "609595"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RSPO1",
+      "hgnc_symbol": "RSPO1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:38076951-38100595",
+            "ensembl_id": "ENSG00000169218"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:37611350-37634923",
+            "ensembl_id": "ENSG00000169218"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-08-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "RSPO1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Palmoplantar hyperkeratosis and true hermaphroditism, 610644",
+      "Palmoplantar hyperkeratosis with squamous cell carcinoma of skin and sex reversal, 610644",
+      "palmoplantar keratoderma"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MEGSIN"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:13902",
+      "gene_name": "serpin family B member 7",
+      "omim_gene": [
+        "603357"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SERPINB7",
+      "hgnc_symbol": "SERPINB7",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "18:61420169-61472604",
+            "ensembl_id": "ENSG00000166396"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "18:63752935-63805376",
+            "ensembl_id": "ENSG00000166396"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-11-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "SERPINB7",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "28211129",
+      "27666198",
+      "26926003",
+      "26763456",
+      "25940237",
+      "25788444",
+      "25029323",
+      "24773080",
+      "24514002",
+      "24207119"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Palmoplantar keratoderma, Nagashima type, 615598",
+      "palmoplantar keratoderma, recurrent tinea"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ARS",
+        "ANUP",
+        "MDM",
+        "ArsB",
+        "LY6LS"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18746",
+      "gene_name": "secreted LY6/PLAUR domain containing 1",
+      "omim_gene": [
+        "606119"
+      ],
+      "alias_name": [
+        "lymphocyte antigen 6-like secreted",
+        "ARS component B"
+      ],
+      "gene_symbol": "SLURP1",
+      "hgnc_symbol": "SLURP1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:143822362-143823829",
+            "ensembl_id": "ENSG00000126233"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:142740944-142742411",
+            "ensembl_id": "ENSG00000126233"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-11-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLURP1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "9887370",
+      "11285253",
+      "12483299",
+      "14756676",
+      "25557416",
+      "24985918",
+      "24738704",
+      "24604124",
+      "23290002",
+      "21690549",
+      "19692209",
+      "19120323",
+      "17184264",
+      "16882192",
+      "16865292",
+      "15026760"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Meleda disease, 248300",
+      "Mal de Meleda (MDM)",
+      "keratosis palmoplantaris transgrediens",
+      "palmoplantar keratoderma",
+      "Diffuse palmoplantar keratoderma"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SNAP-29",
+        "CEDNIK"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11133",
+      "gene_name": "synaptosome associated protein 29",
+      "omim_gene": [
+        "604202"
+      ],
+      "alias_name": [
+        "soluble 29 kDa NSF attachment protein"
+      ],
+      "gene_symbol": "SNAP29",
+      "hgnc_symbol": "SNAP29",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:21213271-21245506",
+            "ensembl_id": "ENSG00000099940"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:20858983-20891218",
+            "ensembl_id": "ENSG00000099940"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-12-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "SNAP29",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21073448",
+      "15968592",
+      "25958742"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Cerebral dysgenesis, neuropathy, ichthyosis, and palmoplantar keratoderma, 609528",
+      "CEDNIK syndrome",
+      "Cerebral Dysgenesis, Neuropathy, Ichthyosis, and Palmoplantar Keratoderma Syndrome"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11573",
+      "gene_name": "tyrosine aminotransferase",
+      "omim_gene": [
+        "613018"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TAT",
+      "hgnc_symbol": "TAT",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:71599563-71611033",
+            "ensembl_id": "ENSG00000198650"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:71565660-71577130",
+            "ensembl_id": "ENSG00000198650"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "TAT",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Tyrosinemia, type II, 276600",
+      "KERATOSIS PALMOPLANTARIS WITH CORNEAL DYSTROPHY",
+      "palmoplantar hyperkeratosis"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "VRL3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18084",
+      "gene_name": "transient receptor potential cation channel subfamily V member 3",
+      "omim_gene": [
+        "607066"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TRPV3",
+      "hgnc_symbol": "TRPV3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:3413796-3461289",
+            "ensembl_id": "ENSG00000167723"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:3510502-3557995",
+            "ensembl_id": "ENSG00000167723"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-07-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "TRPV3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Other - please provide details in the comments",
+    "publications": [
+      "25285920"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Olmsted syndrome, 614594",
+      "Palmoplantar Keratoderma, Mutilating, with Periorificial Keratotic Plaques",
+      "?Palmoplantar keratoderma, nonepidermolytic, focal 2, 616400"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 215,
+      "hash_id": "562f5e7822c1fc582756e3bb",
+      "name": "Palmoplantar keratoderma and erythrokeratodermas",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-01-24T16:59:44.858626Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

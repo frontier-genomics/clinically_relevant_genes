@@ -1,0 +1,83 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "P450c21B",
+        "CA21H",
+        "CPS1",
+        "CAH1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2600",
+      "gene_name": "cytochrome P450 family 21 subfamily A member 2",
+      "omim_gene": [
+        "613815"
+      ],
+      "alias_name": [
+        "Steroid 21-monooxygenase"
+      ],
+      "gene_symbol": "CYP21A2",
+      "hgnc_symbol": "CYP21A2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:32006042-32009447",
+            "ensembl_id": "ENSG00000231852"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:32038265-32041670",
+            "ensembl_id": "ENSG00000231852"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "CYP21A2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS"
+    ],
+    "phenotypes": [],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 1317,
+      "hash_id": null,
+      "name": "Congenital adrenal hyperplasia diagnostic test",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.1",
+      "version_created": "2023-09-14T13:18:02.198408Z",
+      "relevant_disorders": [
+        "R180"
+      ],
+      "stats": {
+        "number_of_genes": 1,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

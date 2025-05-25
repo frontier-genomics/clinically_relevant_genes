@@ -1,0 +1,2273 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "JTK7",
+        "c-ABL",
+        "p150"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:76",
+      "gene_name": "ABL proto-oncogene 1, non-receptor tyrosine kinase",
+      "omim_gene": [
+        "189980"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ABL1",
+      "hgnc_symbol": "ABL1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:133589333-133763062",
+            "ensembl_id": "ENSG00000097007"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:130713946-130887675",
+            "ensembl_id": "ENSG00000097007"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "ABL1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "28288113"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Congenital heart defects and skeletal malformations syndrome, 617602"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [
+      "missense"
+    ],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ActR-IIB"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:174",
+      "gene_name": "activin A receptor type 2B",
+      "omim_gene": [
+        "602730"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ACVR2B",
+      "hgnc_symbol": "ACVR2B",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:38495342-38534633",
+            "ensembl_id": "ENSG00000114739"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:38453851-38493142",
+            "ensembl_id": "ENSG00000114739"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-03-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "ACVR2B",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "9916847"
+    ],
+    "evidence": [
+      "Radboud University Medical Center, Nijmegen",
+      "Literature",
+      "UKGTN",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Heterotaxy syndrome",
+      "Heterotaxy, visceral, 4, autosomal, 613751",
+      "Visceral Heterotaxy",
+      "Heterotaxy, Visceral, 4, Autosomal"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17111",
+      "gene_name": "ADAM metallopeptidase with thrombospondin type 1 motif 19",
+      "omim_gene": [
+        "607513"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ADAMTS19",
+      "hgnc_symbol": "ADAMTS19",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:128795958-129074376",
+            "ensembl_id": "ENSG00000145808"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:129460265-129738683",
+            "ensembl_id": "ENSG00000145808"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-03-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "ADAMTS19",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "31844321",
+      "32323311"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Non-syndromic heart valve disease",
+      "heart valve disease, MONDO:0002869"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ32743"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:26530",
+      "gene_name": "cilia and flagella associated protein 53",
+      "omim_gene": [
+        "614759"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CFAP53",
+      "hgnc_symbol": "CFAP53",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "18:47753563-47792892",
+            "ensembl_id": "ENSG00000172361"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "18:50227193-50266522",
+            "ensembl_id": "ENSG00000172361"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2014-09-03"
+    },
+    "entity_type": "gene",
+    "entity_name": "CFAP53",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26531781",
+      "22577226",
+      "25504577"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Visceral Heterotaxy",
+      "Heterotaxy, Visceral, 6, Autosomal"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CRYPTIC"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18292",
+      "gene_name": "cripto, FRL-1, cryptic family 1",
+      "omim_gene": [
+        "605194"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CFC1",
+      "hgnc_symbol": "CFC1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:131350339-131357123",
+            "ensembl_id": "ENSG00000136698"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:130592168-130599575",
+            "ensembl_id": "ENSG00000136698"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-02-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "CFC1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11062482"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Heterotaxy, visceral, 2, autosomal, 605376"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0384",
+        "p120",
+        "p120cas",
+        "p120ctn"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2515",
+      "gene_name": "catenin delta 1",
+      "omim_gene": [
+        "601045"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CTNND1",
+      "hgnc_symbol": "CTNND1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:57520715-57587018",
+            "ensembl_id": "ENSG00000198561"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:57753243-57819546",
+            "ensembl_id": "ENSG00000198561"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-09-18"
+    },
+    "entity_type": "gene",
+    "entity_name": "CTNND1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "32196547"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "cardiovascular anomalies"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "WBS",
+        "WS",
+        "SVAS"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3327",
+      "gene_name": "elastin",
+      "omim_gene": [
+        "130160"
+      ],
+      "alias_name": [
+        "tropoelastin",
+        "supravalvular aortic stenosis",
+        "Williams-Beuren syndrome"
+      ],
+      "gene_symbol": "ELN",
+      "hgnc_symbol": "ELN",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:73442119-73484237",
+            "ensembl_id": "ENSG00000049540"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:74027789-74069907",
+            "ensembl_id": "ENSG00000049540"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "ELN",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11175284"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Supravalvar aortic stenosis,  185500"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ABP-280"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3754",
+      "gene_name": "filamin A",
+      "omim_gene": [
+        "300017"
+      ],
+      "alias_name": [
+        "actin binding protein 280",
+        "alpha filamin"
+      ],
+      "gene_symbol": "FLNA",
+      "hgnc_symbol": "FLNA",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:153576892-153603006",
+            "ensembl_id": "ENSG00000196924"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:154348524-154374638",
+            "ensembl_id": "ENSG00000196924"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-03-18"
+    },
+    "entity_type": "gene",
+    "entity_name": "FLNA",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "17190868",
+      "27739212",
+      "29237676"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Literature",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Cardiac valvular dysplasia, X-linked, OMIM:314400"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4173",
+      "gene_name": "GATA binding protein 4",
+      "omim_gene": [
+        "600576"
+      ],
+      "alias_name": null,
+      "gene_symbol": "GATA4",
+      "hgnc_symbol": "GATA4",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:11534468-11617511",
+            "ensembl_id": "ENSG00000136574"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:11676959-11760002",
+            "ensembl_id": "ENSG00000136574"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-11-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "GATA4",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "?Testicular anomalies with or without congenital heart disease, 615542",
+      "Atrial septal defect 2, 607941",
+      "Atrioventricular septal defect 4, 614430",
+      "Tetralogy of Fallot, 187500",
+      "Ventricular septal defect 1, 614429"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4174",
+      "gene_name": "GATA binding protein 6",
+      "omim_gene": [
+        "601656"
+      ],
+      "alias_name": null,
+      "gene_symbol": "GATA6",
+      "hgnc_symbol": "GATA6",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "18:19749404-19782491",
+            "ensembl_id": "ENSG00000141448"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "18:22169443-22202528",
+            "ensembl_id": "ENSG00000141448"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1996-10-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "GATA6",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Tetralogy of Fallot"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4214",
+      "gene_name": "growth differentiation factor 1",
+      "omim_gene": [
+        "602880"
+      ],
+      "alias_name": null,
+      "gene_symbol": "GDF1",
+      "hgnc_symbol": "GDF1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:18979361-19006905",
+            "ensembl_id": "ENSG00000130283"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:18868545-18896096",
+            "ensembl_id": "ENSG00000130283"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-09-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "GDF1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20413652",
+      "28991257"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Congenital heart defects, multiple types, 6, OMIM:613854",
+      "Right atrial isomerism (Ivemark), OMIM:208530",
+      "Tetralogy of Fallot",
+      "Double-outlet right ventricle",
+      "Right atrial isomerism",
+      "Visceral Heterotaxy, Transposition Of The Great Arteries"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "LuCa-2",
+        "LUCA2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:5321",
+      "gene_name": "hyaluronoglucosaminidase 2",
+      "omim_gene": [
+        "603551"
+      ],
+      "alias_name": [
+        "lysosomal hyaluronidase",
+        "PH-20 homolog",
+        "hyaluronidase 2"
+      ],
+      "gene_symbol": "HYAL2",
+      "hgnc_symbol": "HYAL2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:50355221-50360337",
+            "ensembl_id": "ENSG00000068001"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:50317790-50322906",
+            "ensembl_id": "ENSG00000068001"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-11-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "HYAL2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "28081210",
+      "23172227",
+      "26515055"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Muggenthaler-Chowdhury-Chioza syndrome, OMIM:621063"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "AHD",
+        "AWS",
+        "HJ1",
+        "CD339"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6188",
+      "gene_name": "jagged 1",
+      "omim_gene": [
+        "601920"
+      ],
+      "alias_name": null,
+      "gene_symbol": "JAG1",
+      "hgnc_symbol": "JAG1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:10618332-10654694",
+            "ensembl_id": "ENSG00000101384"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:10637684-10674107",
+            "ensembl_id": "ENSG00000101384"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-05-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "JAG1",
+    "confidence_level": "3",
+    "penetrance": "Incomplete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Alagille syndrome 1, OMIM:118450",
+      "Tetralogy of Fallot, OMIM:187500",
+      "Deafness, congenital heart defects, and posterior embryotoxon, OMIM:617992"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:14357",
+      "gene_name": "matrix metallopeptidase 21",
+      "omim_gene": [
+        "608416"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MMP21",
+      "hgnc_symbol": "MMP21",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:127455022-127464390",
+            "ensembl_id": "ENSG00000154485"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:125766453-125775821",
+            "ensembl_id": "ENSG00000154485"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-01-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "MMP21",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26437028"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Heterotaxy,visceral,7,autosomal, 616749"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7576",
+      "gene_name": "myosin heavy chain 6",
+      "omim_gene": [
+        "160710"
+      ],
+      "alias_name": [
+        "cardiomyopathy, hypertrophic 1"
+      ],
+      "gene_symbol": "MYH6",
+      "hgnc_symbol": "MYH6",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:23851199-23877486",
+            "ensembl_id": "ENSG00000197616"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:23381990-23408277",
+            "ensembl_id": "ENSG00000197616"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "MYH6",
+    "confidence_level": "3",
+    "penetrance": "Incomplete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "15735645",
+      "20656787",
+      "28991257"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Literature",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Atrial septal defect 3  614089",
+      "Shone complex"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CSX1",
+        "NKX2.5",
+        "NKX4-1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2488",
+      "gene_name": "NK2 homeobox 5",
+      "omim_gene": [
+        "600584"
+      ],
+      "alias_name": [
+        "tinman paralog (Drosophila)"
+      ],
+      "gene_symbol": "NKX2-5",
+      "hgnc_symbol": "NKX2-5",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:172659112-172662360",
+            "ensembl_id": "ENSG00000183072"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:173232109-173235357",
+            "ensembl_id": "ENSG00000183072"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-10-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "NKX2-5",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Mutations in the NKX2-5 gene have been associated with atrioventricular (AV) conduction block, septal defects, conotruncal abnormalities (particularly Tetrology of Fallot), and AV valve formation defects.",
+      "Hypoplastic left heart syndrome 2",
+      "Atrioventricular (AV) conduction block",
+      "septal defects",
+      "conotruncal abnormalities, particularly Tetrology of Fallot",
+      "AV valve formation defects"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7865",
+      "gene_name": "nodal growth differentiation factor",
+      "omim_gene": [
+        "601265"
+      ],
+      "alias_name": null,
+      "gene_symbol": "NODAL",
+      "hgnc_symbol": "NODAL",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:72192071-72207707",
+            "ensembl_id": "ENSG00000156574"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:70432315-70447951",
+            "ensembl_id": "ENSG00000156574"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-06-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "NODAL",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "19064609"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Heterotaxy syndrome",
+      "Heterotaxy, visceral, 5, 270100",
+      "Visceral Heterotaxy",
+      "Heterotaxy, Visceral, 5, Autosomal"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7882",
+      "gene_name": "notch 2",
+      "omim_gene": [
+        "600275"
+      ],
+      "alias_name": null,
+      "gene_symbol": "NOTCH2",
+      "hgnc_symbol": "NOTCH2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:120454176-120612240",
+            "ensembl_id": "ENSG00000134250"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:119911553-120069626",
+            "ensembl_id": "ENSG00000134250"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-11-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "NOTCH2",
+    "confidence_level": "3",
+    "penetrance": "Incomplete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "PMID: 16773578",
+      "PMID: 22209762"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Alagille syndrome 2\t610205"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "COUP-TFII",
+        "COUPTFB",
+        "SVP40",
+        "NF-E3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7976",
+      "gene_name": "nuclear receptor subfamily 2 group F member 2",
+      "omim_gene": [
+        "107773"
+      ],
+      "alias_name": null,
+      "gene_symbol": "NR2F2",
+      "hgnc_symbol": "NR2F2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:96869167-96883492",
+            "ensembl_id": "ENSG00000185551"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:96325938-96340263",
+            "ensembl_id": "ENSG00000185551"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-03-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "NR2F2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24702954"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Congenital heart defects, multiple types, 4  615779"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Spred-2",
+        "FLJ21897",
+        "FLJ31917"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17722",
+      "gene_name": "sprouty related EVH1 domain containing 2",
+      "omim_gene": [
+        "609292"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SPRED2",
+      "hgnc_symbol": "SPRED2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:65537985-65659771",
+            "ensembl_id": "ENSG00000198369"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:65310851-65432637",
+            "ensembl_id": "ENSG00000198369"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-06-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "SPRED2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "34626534"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "developmental delay",
+      "intellectual disability",
+      "cardiac defects",
+      "short stature",
+      "skeletal anomalies",
+      "a typical facial gestalt"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0733"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17075",
+      "gene_name": "TGF-beta activated kinase 1/MAP3K7 binding protein 2",
+      "omim_gene": [
+        "605101"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TAB2",
+      "hgnc_symbol": "TAB2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:149539777-149732749",
+            "ensembl_id": "ENSG00000055208"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:149218641-149411613",
+            "ensembl_id": "ENSG00000055208"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2010-02-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "TAB2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20493459",
+      "26139517",
+      "28386937",
+      "28135719"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Congenital heart defects, nonsyndromic, 2  614980"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11598",
+      "gene_name": "T-box 20",
+      "omim_gene": [
+        "606061"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TBX20",
+      "hgnc_symbol": "TBX20",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:35242042-35293758",
+            "ensembl_id": "ENSG00000164532"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:35202430-35254147",
+            "ensembl_id": "ENSG00000164532"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-08-31"
+    },
+    "entity_type": "gene",
+    "entity_name": "TBX20",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Other - please provide details in the comments",
+    "publications": [
+      "17668378",
+      "19762328",
+      "37657916",
+      "33585493",
+      "29089047",
+      "35282022"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Atrial septal defect 4, OMIM:611363",
+      "atrial septal defect 4, MONDO:0012654",
+      "Dilated cardiomyopathy, MONDO:0005021"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11604",
+      "gene_name": "T-box 5",
+      "omim_gene": [
+        "601620"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TBX5",
+      "hgnc_symbol": "TBX5",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:114791736-114846247",
+            "ensembl_id": "ENSG00000089225"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:114353931-114408442",
+            "ensembl_id": "ENSG00000089225"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-05-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "TBX5",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "8988164, 20301290"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Holt-Oram syndrome,  142900"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11843",
+      "gene_name": "tolloid like 1",
+      "omim_gene": [
+        "606742"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TLL1",
+      "hgnc_symbol": "TLL1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:166794410-167025047",
+            "ensembl_id": "ENSG00000038295"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:165873258-166103895",
+            "ensembl_id": "ENSG00000038295"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-10-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "TLL1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18830233",
+      "30538173",
+      "27418595",
+      "10331975",
+      "31570783"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Atrial septal defect 6, OMIM:613087"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "RNF119",
+        "DKFZp586I021",
+        "MGC7807"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20456",
+      "gene_name": "TNF receptor associated factor 7",
+      "omim_gene": [
+        "606692"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TRAF7",
+      "hgnc_symbol": "TRAF7",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:2205699-2228130",
+            "ensembl_id": "ENSG00000131653"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:2155698-2178129",
+            "ensembl_id": "ENSG00000131653"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-06-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "TRAF7",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "29961569"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Cardiac, facial, and digital anomalies with developmental delay 618164"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [
+      "missense"
+    ],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HTX",
+        "ZNF203"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12874",
+      "gene_name": "Zic family member 3",
+      "omim_gene": [
+        "300265"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ZIC3",
+      "hgnc_symbol": "ZIC3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:136648301-136659850",
+            "ensembl_id": "ENSG00000156925"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:137566142-137577691",
+            "ensembl_id": "ENSG00000156925"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-11-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "ZIC3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "9354794"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "UKGTN",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "x-linked Heterotaxy syndrome, Visceral, 1",
+      "Heterotaxy, visceral, 1, X-linked 306955",
+      "Visceral Heterotaxy",
+      "Heterotaxy, Visceral, 1, X-Linked"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 212,
+      "hash_id": "583c128f8f62036f70db8d29",
+      "name": "Familial non syndromic congenital heart disease",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Congenital heart disease",
+      "status": "public",
+      "version": "1.87",
+      "version_created": "2025-03-12T11:57:54.918804Z",
+      "relevant_disorders": [
+        "Fallots tetralogy",
+        "Hypoplastic Left Heart Syndrome",
+        "Left Ventricular Outflow Tract obstruction disorders",
+        "Pulmonary atresia",
+        "Transposition of the great vessels",
+        "Familial non-syndromic congenital heart disease",
+        "Familial congenital heart disease",
+        "Congenital heart disease",
+        "Syndromic congenital heart disease",
+        "Isomerism and laterality disorders"
+      ],
+      "stats": {
+        "number_of_genes": 52,
+        "number_of_strs": 0,
+        "number_of_regions": 8
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

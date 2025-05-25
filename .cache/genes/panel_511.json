@@ -1,0 +1,2647 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "ADTB3A",
+        "HPS2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:566",
+      "gene_name": "adaptor related protein complex 3 beta 1 subunit",
+      "omim_gene": [
+        "603401"
+      ],
+      "alias_name": null,
+      "gene_symbol": "AP3B1",
+      "hgnc_symbol": "AP3B1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:77296349-77590579",
+            "ensembl_id": "ENSG00000132842"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:78000525-78294755",
+            "ensembl_id": "ENSG00000132842"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-09-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "AP3B1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Hermansky-Pudlak syndrome 2 608233 AR"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BLOS3",
+        "HPS8"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20914",
+      "gene_name": "biogenesis of lysosomal organelles complex 1 subunit 3",
+      "omim_gene": [
+        "609762"
+      ],
+      "alias_name": [
+        "BLOC-1 subunit 3",
+        "Biogenesis of Lysosome-related Organelles complex-1 Subunit 3",
+        "Hermansky-Pudlak syndrome 8"
+      ],
+      "gene_symbol": "BLOC1S3",
+      "hgnc_symbol": "BLOC1S3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:45682003-45685059",
+            "ensembl_id": "ENSG00000189114"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:45178745-45181801",
+            "ensembl_id": "ENSG00000189114"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-05-24"
+    },
+    "entity_type": "gene",
+    "entity_name": "BLOC1S3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22709368",
+      "16385460",
+      "32687635"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS"
+    ],
+    "phenotypes": [
+      "Hermansky-Pudlak syndrome 8, OMIM:614077, MONDO:0013560"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MU",
+        "dJ303A1.3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18561",
+      "gene_name": "biogenesis of lysosomal organelles complex 1 subunit 5",
+      "omim_gene": [
+        "607289"
+      ],
+      "alias_name": null,
+      "gene_symbol": "BLOC1S5",
+      "hgnc_symbol": "BLOC1S5",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:8013800-8064647",
+            "ensembl_id": "ENSG00000188428"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:8013567-8064414",
+            "ensembl_id": "ENSG00000188428"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2012-08-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "BLOC1S5",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "32565547"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS"
+    ],
+    "phenotypes": [
+      "Hermansky-Pudlak syndrome, MONDO:0019312"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HPS9"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8549",
+      "gene_name": "biogenesis of lysosomal organelles complex 1 subunit 6",
+      "omim_gene": [
+        "604310"
+      ],
+      "alias_name": null,
+      "gene_symbol": "BLOC1S6",
+      "hgnc_symbol": "BLOC1S6",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:45879321-45908197",
+            "ensembl_id": "ENSG00000104164"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:45587123-45615999",
+            "ensembl_id": "ENSG00000104164"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2012-08-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "BLOC1S6",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS"
+    ],
+    "phenotypes": [
+      "?Hermansky-pudlak syndrome 9 614171 AR"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Cav2.1",
+        "EA2",
+        "APCA",
+        "HPCA",
+        "FHM"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1388",
+      "gene_name": "calcium voltage-gated channel subunit alpha1 A",
+      "omim_gene": [
+        "601011"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CACNA1A",
+      "hgnc_symbol": "CACNA1A",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:13317256-13734804",
+            "ensembl_id": "ENSG00000141837"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:13206442-13633025",
+            "ensembl_id": "ENSG00000141837"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1996-06-18"
+    },
+    "entity_type": "gene",
+    "entity_name": "CACNA1A",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "19182766"
+    ],
+    "evidence": [
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Episodic ataxia, type 2, OMIM:108500"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Cav1.4",
+        "JM8",
+        "JMC8",
+        "CSNBX2",
+        "CORDX3",
+        "CSNB2A",
+        "OA2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1393",
+      "gene_name": "calcium voltage-gated channel subunit alpha1 F",
+      "omim_gene": [
+        "300110"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CACNA1F",
+      "hgnc_symbol": "CACNA1F",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:49061523-49089833",
+            "ensembl_id": "ENSG00000102001"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:49205063-49233371",
+            "ensembl_id": "ENSG00000102001"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-04-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "CACNA1F",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Night blindness, congenital stationary (incomplete), 2A, X-linked 300071 XL",
+      "Cone-rod dystrophy, X-linked, 3 300476 XLR",
+      "Aland Island eye disease 300600 XL"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "LIN2",
+        "CAGH39",
+        "FGS4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1497",
+      "gene_name": "calcium/calmodulin dependent serine protein kinase",
+      "omim_gene": [
+        "300172"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CASK",
+      "hgnc_symbol": "CASK",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:41374187-41782716",
+            "ensembl_id": "ENSG00000147044"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:41514934-41923463",
+            "ensembl_id": "ENSG00000147044"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-09-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "CASK",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Mental retardation, with or without nystagmus 300422",
+      "Mental retardation and microcephaly with pontine and cerebellar hypoplasia 300749 XLD",
+      "FG syndrome 4 300422"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "OSP"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8514",
+      "gene_name": "claudin 11",
+      "omim_gene": [
+        "601326"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CLDN11",
+      "hgnc_symbol": "CLDN11",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:170136653-170578169",
+            "ensembl_id": "ENSG00000013297"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:170418865-170860380",
+            "ensembl_id": "ENSG00000013297"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1996-09-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "CLDN11",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "33313762"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Leukodystrophy, hypomyelinating, 22, OMIM:619328"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2153",
+      "gene_name": "cyclic nucleotide gated channel beta 3",
+      "omim_gene": [
+        "605080"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CNGB3",
+      "hgnc_symbol": "CNGB3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:87566205-87755903",
+            "ensembl_id": "ENSG00000170289"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:86553977-86743675",
+            "ensembl_id": "ENSG00000170289"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-07-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "CNGB3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "10888875",
+      "10958649",
+      "35332618"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Achromatopsia 3, OMIM:262300"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2709",
+      "gene_name": "dopachrome tautomerase",
+      "omim_gene": [
+        "191275"
+      ],
+      "alias_name": [
+        "dopachrome delta-isomerase",
+        "L-dopachrome isomerase"
+      ],
+      "gene_symbol": "DCT",
+      "hgnc_symbol": "DCT",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "13:95089558-95131936",
+            "ensembl_id": "ENSG00000080166"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "13:94436808-94479682",
+            "ensembl_id": "ENSG00000080166"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-11-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "DCT",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "33100333",
+      "33959807"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS"
+    ],
+    "phenotypes": [
+      "Oculocutaneous albinism, type VIII, OMIM:619165",
+      "oculocutaneous albinism type 8, MONDO:0030899"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ43346"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8079",
+      "gene_name": "FERM domain containing 7",
+      "omim_gene": [
+        "300628"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FRMD7",
+      "hgnc_symbol": "FRMD7",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:131211021-131262048",
+            "ensembl_id": "ENSG00000165694"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:132076993-132128020",
+            "ensembl_id": "ENSG00000165694"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-09-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "FRMD7",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24688117",
+      "17013395",
+      "21303855",
+      "17397053",
+      "18431453",
+      "17846367"
+    ],
+    "evidence": [
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Nystagmus 1, Congenital, X-Linked",
+      "Infantile Nystagmus",
+      "Nystagmus, infantile periodic alternating, X-linked, 310700",
+      "Nystagmus 1, congenital, X-linked, 310700",
+      "(not relevant if inheritance through paternal line)"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20145",
+      "gene_name": "G protein-coupled receptor 143",
+      "omim_gene": [
+        "300808"
+      ],
+      "alias_name": [
+        "ocular albinism 1"
+      ],
+      "gene_symbol": "GPR143",
+      "hgnc_symbol": "GPR143",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:9693386-9754337",
+            "ensembl_id": "ENSG00000101850"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:9725346-9786297",
+            "ensembl_id": "ENSG00000101850"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-12-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "GPR143",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26160353",
+      "21423867",
+      "26061757",
+      "21541274"
+    ],
+    "evidence": [
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Nystagmus 6, congenital, X-linked, 300814",
+      "Ocular albinism, type I",
+      "Ocular albinism, type I, Nettleship-Falls type, 300500"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BLOC3S1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:5163",
+      "gene_name": "HPS1, biogenesis of lysosomal organelles complex 3 subunit 1",
+      "omim_gene": [
+        "604982"
+      ],
+      "alias_name": null,
+      "gene_symbol": "HPS1",
+      "hgnc_symbol": "HPS1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:100175955-100206684",
+            "ensembl_id": "ENSG00000107521"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:98416198-98446947",
+            "ensembl_id": "ENSG00000107521"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-05-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "HPS1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "9705234",
+      "10971344",
+      "9497254",
+      "7573033"
+    ],
+    "evidence": [
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Hermansky-Pudlak syndrome 1"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SUTAL",
+        "BLOC2S1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15597",
+      "gene_name": "HPS3, biogenesis of lysosomal organelles complex 2 subunit 1",
+      "omim_gene": [
+        "606118"
+      ],
+      "alias_name": null,
+      "gene_symbol": "HPS3",
+      "hgnc_symbol": "HPS3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:148847371-148891519",
+            "ensembl_id": "ENSG00000163755"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:149129584-149173732",
+            "ensembl_id": "ENSG00000163755"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "HPS3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11455388",
+      "11590544"
+    ],
+    "evidence": [
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Hermansky-Pudlak syndrome 3"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1667",
+        "LE",
+        "BLOC3S2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15844",
+      "gene_name": "HPS4, biogenesis of lysosomal organelles complex 3 subunit 2",
+      "omim_gene": [
+        "606682"
+      ],
+      "alias_name": null,
+      "gene_symbol": "HPS4",
+      "hgnc_symbol": "HPS4",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:26839389-26879803",
+            "ensembl_id": "ENSG00000100099"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:26443423-26483837",
+            "ensembl_id": "ENSG00000100099"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "HPS4",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11836498",
+      "15108212"
+    ],
+    "evidence": [
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Hermansky-Pudlak syndrome 4"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BLOC2S2",
+        "AIBP63",
+        "RU2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17022",
+      "gene_name": "HPS5, biogenesis of lysosomal organelles complex 2 subunit 2",
+      "omim_gene": [
+        "607521"
+      ],
+      "alias_name": [
+        "alpha-integrin-binding protein 63",
+        "Ruby-eye protein 2 homolog"
+      ],
+      "gene_symbol": "HPS5",
+      "hgnc_symbol": "HPS5",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:18300223-18343745",
+            "ensembl_id": "ENSG00000110756"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:18278668-18322198",
+            "ensembl_id": "ENSG00000110756"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-06-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "HPS5",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18182080",
+      "28296950",
+      "12548288",
+      "27593200",
+      "26785811"
+    ],
+    "evidence": [
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Hermansky-Pudlak syndrome 5"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ22501",
+        "BLOC2S3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18817",
+      "gene_name": "HPS6, biogenesis of lysosomal organelles complex 2 subunit 3",
+      "omim_gene": [
+        "607522"
+      ],
+      "alias_name": null,
+      "gene_symbol": "HPS6",
+      "hgnc_symbol": "HPS6",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:103825147-103827792",
+            "ensembl_id": "ENSG00000166189"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:102065390-102068038",
+            "ensembl_id": "ENSG00000166189"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-02-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "HPS6",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Hermansky-Pudlak syndrome 6 614075 AR"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6481",
+      "gene_name": "laminin subunit alpha 1",
+      "omim_gene": [
+        "150320"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LAMA1",
+      "hgnc_symbol": "LAMA1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "18:6941743-7117813",
+            "ensembl_id": "ENSG00000101680"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "18:6941744-7117814",
+            "ensembl_id": "ENSG00000101680"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-05-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "LAMA1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "25105227",
+      "28283601",
+      "33251915",
+      "29167897",
+      "328840387",
+      "32195884"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Poretti-Boltshauser syndrome, OMIM:615960"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CDA017",
+        "OCA7"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:23405",
+      "gene_name": "leucine rich melanocyte differentiation associated",
+      "omim_gene": [
+        "614537"
+      ],
+      "alias_name": [
+        "oculocutaneous albinism 7, autosomal recessive"
+      ],
+      "gene_symbol": "LRMDA",
+      "hgnc_symbol": "LRMDA",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:77360998-78319925",
+            "ensembl_id": "ENSG00000148655"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:75431453-76560167",
+            "ensembl_id": "ENSG00000148655"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2017-04-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "LRMDA",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "PMID: 26818737 - a novel homozygous variant in this gene is reported a patient within a screen of Iranian patients with nonsyndromic OCA or autosomal recessive ocular albinism",
+      "PMID: 27031267 - identification of a 1.77-Mb de novo interstitial deletion in 10q22.2q22.3 in a female patient with 2.5-year-old female patient with developmental delay, speech delay, congenital cleft palate, and bilateral hearing impairment. The deletion included 9 genes, including KAT6B, DUPD1, DUSP13, SAMD8, VDAC2, COMTD1, ZNF503, NCRNA00245, and C10orf11",
+      "23395477"
+    ],
+    "evidence": [
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Albinism, oculocutaneous, type VII"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CHS"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1968",
+      "gene_name": "lysosomal trafficking regulator",
+      "omim_gene": [
+        "606897"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LYST",
+      "hgnc_symbol": "LYST",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:235824341-236046940",
+            "ensembl_id": "ENSG00000143669"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:235661041-235883640",
+            "ensembl_id": "ENSG00000143669"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-12-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "LYST",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "8896560",
+      "9215679",
+      "20301751 - Chediak-Higashi syndrome (CHS) is characterized by partial oculocutaneous albinism (OCA), immunodeficiency, and a mild bleeding tendency.",
+      "10482950"
+    ],
+    "evidence": [
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Chediak-Higashi syndrome",
+      "oculo-cutaneous albinism",
+      "optic neuropathy with progressive vision loss"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BEY2",
+        "EYCL",
+        "BEY",
+        "BEY1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8101",
+      "gene_name": "OCA2 melanosomal transmembrane protein",
+      "omim_gene": [
+        "611409"
+      ],
+      "alias_name": [
+        "melanocyte-specific transporter protein",
+        "P-protein"
+      ],
+      "gene_symbol": "OCA2",
+      "hgnc_symbol": "OCA2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:28000021-28344504",
+            "ensembl_id": "ENSG00000104044"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:27754875-28099358",
+            "ensembl_id": "ENSG00000104044"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-02-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "OCA2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Skin/hair/eye pigmentation 1, blue/nonblue eyes",
+      "Albinism, brown oculocutaneous",
+      "Albinism, oculocutaneous, type II",
+      "Skin/hair/eye pigmentation 1, blond/brown hair",
+      "Oculocutaneous Albinism"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "D11S812E",
+        "AN",
+        "WAGR"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8620",
+      "gene_name": "paired box 6",
+      "omim_gene": [
+        "607108"
+      ],
+      "alias_name": [
+        "aniridia, keratitis"
+      ],
+      "gene_symbol": "PAX6",
+      "hgnc_symbol": "PAX6",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:31806340-31839509",
+            "ensembl_id": "ENSG00000007372"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:31784779-31818062",
+            "ensembl_id": "ENSG00000007372"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "PAX6",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "?Coloboma of optic nerve 120430 AD",
+      "Optic nerve hypoplasia 165550 AD",
+      "Aniridia 106210 AD",
+      "Cataract with late-onset corneal dystrophy 106210 AD",
+      "?Morning glory disc anomaly 120430 AD",
+      "Anterior segment dysgenesis 5, multiple subtypes 604229",
+      "Keratitis 148190 AD",
+      "Foveal hypoplasia 1 136520 AD",
+      "?Coloboma, ocular 120200 AD"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "RAB27",
+        "RAM",
+        "GS2",
+        "HsT18676"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9766",
+      "gene_name": "RAB27A, member RAS oncogene family",
+      "omim_gene": [
+        "603868"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RAB27A",
+      "hgnc_symbol": "RAB27A",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:55495164-55611311",
+            "ensembl_id": "ENSG00000069974"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:55202966-55319113",
+            "ensembl_id": "ENSG00000069974"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1996-11-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "RAB27A",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Griscelli syndrome, type 2 607624 AR"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ARSACS",
+        "KIAA0730",
+        "DKFZp686B15167",
+        "DNAJC29",
+        "SPAX6",
+        "PPP1R138"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10519",
+      "gene_name": "sacsin molecular chaperone",
+      "omim_gene": [
+        "604490"
+      ],
+      "alias_name": [
+        "protein phosphatase 1, regulatory subunit 138"
+      ],
+      "gene_symbol": "SACS",
+      "hgnc_symbol": "SACS",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "13:23902965-24007841",
+            "ensembl_id": "ENSG00000151835"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "13:23328826-23411513",
+            "ensembl_id": "ENSG00000151835"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-11-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "SACS",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Spastic ataxia, Charlevoix-Saguenay type 270550 AR"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0625",
+        "AOA2",
+        "Sen1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:445",
+      "gene_name": "senataxin",
+      "omim_gene": [
+        "608465"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SETX",
+      "hgnc_symbol": "SETX",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:135136743-135230372",
+            "ensembl_id": "ENSG00000107290"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:132261356-132354985",
+            "ensembl_id": "ENSG00000107290"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-11-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "SETX",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Spinocerebellar ataxia, autosomal recessive 1, OMIM:606002"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "JSX",
+        "OCA6"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20611",
+      "gene_name": "solute carrier family 24 member 5",
+      "omim_gene": [
+        "609802"
+      ],
+      "alias_name": [
+        "oculocutaneous albinism 6 (autosomal recessive)"
+      ],
+      "gene_symbol": "SLC24A5",
+      "hgnc_symbol": "SLC24A5",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:48413169-48434869",
+            "ensembl_id": "ENSG00000188467"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:48120972-48142672",
+            "ensembl_id": "ENSG00000188467"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-03-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLC24A5",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23985994 - homozygous variants identified in an additional 5 patients with Non-Syndromic Oculocutaneous Albinism",
+      "27129268 - functional data to support the phenotypic effects of variants reported",
+      "23364476 - case report of patient of Chinese origin",
+      "26686029 case identified in a cohort South-Italian origin"
+    ],
+    "evidence": [
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Albinism, oculocutaneous, type VI",
+      "Non-Syndromic Oculocutaneous Albinism"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:32434",
+      "gene_name": "solute carrier family 38 member 8",
+      "omim_gene": [
+        "615585"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SLC38A8",
+      "hgnc_symbol": "SLC38A8",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:84043272-84076241",
+            "ensembl_id": "ENSG00000166558"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:84009667-84042636",
+            "ensembl_id": "ENSG00000166558"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2008-02-18"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLC38A8",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24290379",
+      "29345414",
+      "24045842",
+      "32744312"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS"
+    ],
+    "phenotypes": [
+      "Foveal hypoplasia 2, with or without optic nerve misrouting and/or anterior segment dysgenesis OMIM:609218",
+      "foveal hypoplasia - optic nerve decussation defect - anterior segment dysgenesis syndrome MONDO:0012216"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "AIM-1",
+        "OCA4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16472",
+      "gene_name": "solute carrier family 45 member 2",
+      "omim_gene": [
+        "606202"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SLC45A2",
+      "hgnc_symbol": "SLC45A2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:33944721-33984835",
+            "ensembl_id": "ENSG00000164175"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:33944616-33984730",
+            "ensembl_id": "ENSG00000164175"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-10-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLC45A2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Oculocutaneous albinism type IV,606574",
+      "skin/hair/eye pigmentation 5,227240",
+      "Albinism, oculocutaneous, type IV",
+      "Oculocutaneous Albinism"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "OCAIA",
+        "OCA1A",
+        "OCA1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12442",
+      "gene_name": "tyrosinase",
+      "omim_gene": [
+        "606933"
+      ],
+      "alias_name": [
+        "oculocutaneous albinism IA"
+      ],
+      "gene_symbol": "TYR",
+      "hgnc_symbol": "TYR",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:88910620-89028927",
+            "ensembl_id": "ENSG00000077498"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:89177452-89295759",
+            "ensembl_id": "ENSG00000077498"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1988-08-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "TYR",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Albinism, oculocutaneous, type IA, OMIM:203100",
+      "Albinism, oculocutaneous, type IB, OMIM:606952",
+      "Waardenburg syndrome/albinism, digenic, OMIM:103470"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GP75",
+        "CATB",
+        "TRP",
+        "b-PROTEIN",
+        "OCA3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12450",
+      "gene_name": "tyrosinase related protein 1",
+      "omim_gene": [
+        "115501"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TYRP1",
+      "hgnc_symbol": "TYRP1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:12685439-12710290",
+            "ensembl_id": "ENSG00000107165"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:12685439-12710290",
+            "ensembl_id": "ENSG00000107165"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-09-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "TYRP1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Albinism, oculocutaneous, type III",
+      "Oculocutaneous Albinism"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 511,
+      "hash_id": null,
+      "name": "Albinism or congenital nystagmus",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:17:31.570719Z",
+      "relevant_disorders": [
+        "R39"
+      ],
+      "stats": {
+        "number_of_genes": 48,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

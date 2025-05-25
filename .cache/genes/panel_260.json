@@ -1,0 +1,321 @@
+[
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:801",
+      "gene_name": "ATPase Na+/K+ transporting subunit alpha 3",
+      "omim_gene": [
+        "182350"
+      ],
+      "alias_name": [
+        "sodium/potassium-transporting ATPase subunit alpha-3",
+        "sodium pump subunit alpha-3",
+        "sodium-potassium ATPase catalytic subunit alpha-3"
+      ],
+      "gene_symbol": "ATP1A3",
+      "hgnc_symbol": "ATP1A3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:42470734-42501649",
+            "ensembl_id": "ENSG00000105409"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:41966582-41997497",
+            "ensembl_id": "ENSG00000105409"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "ATP1A3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Other - please provide details in the comments",
+    "publications": [
+      "PMID: 25447930"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "601338",
+      "614820"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 260,
+      "hash_id": "55b20bdf22c1fc7dd6b9bbb7",
+      "name": "Auditory Neuropathy Spectrum Disorde",
+      "disease_group": "Hearing and ear disorders",
+      "disease_sub_group": "Non-syndromic hearing loss",
+      "status": "public",
+      "version": "1.9",
+      "version_created": "2022-04-12T14:45:11.338706Z",
+      "relevant_disorders": [
+        "Auditory Neuropathy Spectrum Disorder",
+        "Auditory Neuropathy Spectrum Disorde"
+      ],
+      "stats": {
+        "number_of_genes": 8,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:29502",
+      "gene_name": "pejvakin",
+      "omim_gene": [
+        "610219"
+      ],
+      "alias_name": null,
+      "gene_symbol": "DFNB59",
+      "hgnc_symbol": "PJVK",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:179316163-179326117",
+            "ensembl_id": "ENSG00000204311"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:178451436-178461390",
+            "ensembl_id": "ENSG00000204311"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2017-06-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "DFNB59",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "16804542"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "610219"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "new-gene-name"
+    ],
+    "panel": {
+      "id": 260,
+      "hash_id": "55b20bdf22c1fc7dd6b9bbb7",
+      "name": "Auditory Neuropathy Spectrum Disorde",
+      "disease_group": "Hearing and ear disorders",
+      "disease_sub_group": "Non-syndromic hearing loss",
+      "status": "public",
+      "version": "1.9",
+      "version_created": "2022-04-12T14:45:11.338706Z",
+      "relevant_disorders": [
+        "Auditory Neuropathy Spectrum Disorder",
+        "Auditory Neuropathy Spectrum Disorde"
+      ],
+      "stats": {
+        "number_of_genes": 8,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NTG",
+        "KIAA0567",
+        "FLJ12460",
+        "NPG",
+        "MGM1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8140",
+      "gene_name": "OPA1, mitochondrial dynamin like GTPase",
+      "omim_gene": [
+        "605290"
+      ],
+      "alias_name": [
+        "mitochondrial dynamin-like GTPase",
+        "dynamin-like guanosine triphosphatase",
+        "Dynamin-like 120 kDa protein, mitochondrial"
+      ],
+      "gene_symbol": "OPA1",
+      "hgnc_symbol": "OPA1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:193310933-193415612",
+            "ensembl_id": "ENSG00000198836"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:193593144-193697823",
+            "ensembl_id": "ENSG00000198836"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1987-09-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "OPA1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11017079"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Optic atrophy 1, OMIM:165500",
+      "Optic atrophy plus syndrome, OMIM:125250"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 260,
+      "hash_id": "55b20bdf22c1fc7dd6b9bbb7",
+      "name": "Auditory Neuropathy Spectrum Disorde",
+      "disease_group": "Hearing and ear disorders",
+      "disease_sub_group": "Non-syndromic hearing loss",
+      "status": "public",
+      "version": "1.9",
+      "version_created": "2022-04-12T14:45:11.338706Z",
+      "relevant_disorders": [
+        "Auditory Neuropathy Spectrum Disorder",
+        "Auditory Neuropathy Spectrum Disorde"
+      ],
+      "stats": {
+        "number_of_genes": 8,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FER1L2",
+        "DFNB6"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8515",
+      "gene_name": "otoferlin",
+      "omim_gene": [
+        "603681"
+      ],
+      "alias_name": [
+        "fer-1-like family member 2"
+      ],
+      "gene_symbol": "OTOF",
+      "hgnc_symbol": "OTOF",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:26680071-26781566",
+            "ensembl_id": "ENSG00000115155"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:26457203-26558698",
+            "ensembl_id": "ENSG00000115155"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-03-31"
+    },
+    "entity_type": "gene",
+    "entity_name": "OTOF",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "10192385"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "601071"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 260,
+      "hash_id": "55b20bdf22c1fc7dd6b9bbb7",
+      "name": "Auditory Neuropathy Spectrum Disorde",
+      "disease_group": "Hearing and ear disorders",
+      "disease_sub_group": "Non-syndromic hearing loss",
+      "status": "public",
+      "version": "1.9",
+      "version_created": "2022-04-12T14:45:11.338706Z",
+      "relevant_disorders": [
+        "Auditory Neuropathy Spectrum Disorder",
+        "Auditory Neuropathy Spectrum Disorde"
+      ],
+      "stats": {
+        "number_of_genes": 8,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

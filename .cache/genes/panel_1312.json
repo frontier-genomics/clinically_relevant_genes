@@ -1,0 +1,82 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "FHH",
+        "NSHPT",
+        "GPRC2A"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1514",
+      "gene_name": "calcium sensing receptor",
+      "omim_gene": [
+        "601199"
+      ],
+      "alias_name": [
+        "severe neonatal hyperparathyroidism"
+      ],
+      "gene_symbol": "CASR",
+      "hgnc_symbol": "CASR",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:121902530-122005342",
+            "ensembl_id": "ENSG00000036828"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:122183683-122291629",
+            "ensembl_id": "ENSG00000036828"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-12-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "CASR",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS"
+    ],
+    "phenotypes": [],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 1312,
+      "hash_id": null,
+      "name": "Calcium-sensing receptor phenotypes",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.1",
+      "version_created": "2023-09-14T13:11:43.072886Z",
+      "relevant_disorders": [
+        "R319"
+      ],
+      "stats": {
+        "number_of_genes": 1,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

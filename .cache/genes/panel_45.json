@@ -1,0 +1,320 @@
+[
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4326",
+      "gene_name": "glycine receptor alpha 1",
+      "omim_gene": [
+        "138491"
+      ],
+      "alias_name": [
+        "stiff person syndrome"
+      ],
+      "gene_symbol": "GLRA1",
+      "hgnc_symbol": "GLRA1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:151202074-151304403",
+            "ensembl_id": "ENSG00000145888"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:151822513-151924842",
+            "ensembl_id": "ENSG00000145888"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1990-06-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "GLRA1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Illumina TruGenome Clinical Sequencing Services",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Hyperekplexia, hereditary 1, 149400"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 45,
+      "hash_id": "5763f6508f620350a1996055",
+      "name": "Sudden death in young people",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiac arrhythmia",
+      "status": "public",
+      "version": "1.15",
+      "version_created": "2021-01-09T11:07:48.550734Z",
+      "relevant_disorders": [
+        "Unexplained sudden death in the young"
+      ],
+      "stats": {
+        "number_of_genes": 35,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Phox2b",
+        "NBPhox"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9143",
+      "gene_name": "paired like homeobox 2b",
+      "omim_gene": [
+        "603851"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PHOX2B",
+      "hgnc_symbol": "PHOX2B",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:41746099-41750987",
+            "ensembl_id": "ENSG00000109132"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:41744082-41748970",
+            "ensembl_id": "ENSG00000109132"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-02-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "PHOX2B",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Other - please provide details in the comments",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory",
+      "Literature",
+      "Other"
+    ],
+    "phenotypes": [
+      "sudden infant death syndrome",
+      "unclassified sudden infant death",
+      "USID",
+      "Congenital Central Hypoventilation Syndrome",
+      "CCHS",
+      "Central hypoventilation syndrome, congenital, with or without Hirschsprung disease, 209880"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [
+      "nucleotide-repeat-expansion"
+    ],
+    "panel": {
+      "id": 45,
+      "hash_id": "5763f6508f620350a1996055",
+      "name": "Sudden death in young people",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiac arrhythmia",
+      "status": "public",
+      "version": "1.15",
+      "version_created": "2021-01-09T11:07:48.550734Z",
+      "relevant_disorders": [
+        "Unexplained sudden death in the young"
+      ],
+      "stats": {
+        "number_of_genes": 35,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ20459"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:28883",
+      "gene_name": "pyrophosphatase (inorganic) 2",
+      "omim_gene": [
+        "609988"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PPA2",
+      "hgnc_symbol": "PPA2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:106290234-106395238",
+            "ensembl_id": "ENSG00000138777"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:105369077-105474081",
+            "ensembl_id": "ENSG00000138777"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-10-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "PPA2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27523598"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Unexpected cardiac arrest in infancy"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 45,
+      "hash_id": "5763f6508f620350a1996055",
+      "name": "Sudden death in young people",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiac arrhythmia",
+      "status": "public",
+      "version": "1.15",
+      "version_created": "2021-01-09T11:07:48.550734Z",
+      "relevant_disorders": [
+        "Unexplained sudden death in the young"
+      ],
+      "stats": {
+        "number_of_genes": 35,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12382",
+      "gene_name": "TSPY like 1",
+      "omim_gene": [
+        "604714"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TSPYL1",
+      "hgnc_symbol": "TSPYL1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:116597741-116601066",
+            "ensembl_id": "ENSG00000189241"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:116276578-116279903",
+            "ensembl_id": "ENSG00000189241"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-04-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "TSPYL1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "32885560",
+      "33075815",
+      "15273283",
+      "25449952",
+      "16418600",
+      "19463995",
+      "22137496"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Sudden infant death with dysgenesis of the testes syndrome OMIM:608800",
+      "sudden infant death-dysgenesis of the testes syndrome MONDO:0012124"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "founder-effect"
+    ],
+    "panel": {
+      "id": 45,
+      "hash_id": "5763f6508f620350a1996055",
+      "name": "Sudden death in young people",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiac arrhythmia",
+      "status": "public",
+      "version": "1.15",
+      "version_created": "2021-01-09T11:07:48.550734Z",
+      "relevant_disorders": [
+        "Unexplained sudden death in the young"
+      ],
+      "stats": {
+        "number_of_genes": 35,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

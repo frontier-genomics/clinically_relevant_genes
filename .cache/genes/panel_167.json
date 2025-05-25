@@ -1,0 +1,1208 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "DP2",
+        "DP3",
+        "DP2.5",
+        "PPP1R46"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:583",
+      "gene_name": "APC, WNT signaling pathway regulator",
+      "omim_gene": [
+        "611731"
+      ],
+      "alias_name": [
+        "protein phosphatase 1, regulatory subunit 46"
+      ],
+      "gene_symbol": "APC",
+      "hgnc_symbol": "APC",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:112043195-112181936",
+            "ensembl_id": "ENSG00000134982"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:112707498-112846239",
+            "ensembl_id": "ENSG00000134982"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "APC",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Brain, CNS, and PNS Cancer"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 167,
+      "hash_id": "55af764522c1fc78a829f89a",
+      "name": "Familial Tumours Syndromes of the central & peripheral Nervous system",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Muscle and nerve",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2022-11-08T15:10:15.808800Z",
+      "relevant_disorders": [
+        "Familial tumour syndromes of the central & peripheral nervous system",
+        "Familial tumour syndromes of the central and peripheral nervous system"
+      ],
+      "stats": {
+        "number_of_genes": 21,
+        "number_of_strs": 0,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "LZTR-1",
+        "BTBD29"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6742",
+      "gene_name": "leucine zipper like transcription regulator 1",
+      "omim_gene": [
+        "600574"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LZTR1",
+      "hgnc_symbol": "LZTR1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:21333751-21353327",
+            "ensembl_id": "ENSG00000099949"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:20979462-20999038",
+            "ensembl_id": "ENSG00000099949"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-10-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "LZTR1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "PubMed: 24362817"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "{Schwannomatosis-2, susceptibility to}, 615670",
+      "(originally on Familial schwannomatosis gene panel)",
+      "familial schwannomatosis"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 167,
+      "hash_id": "55af764522c1fc78a829f89a",
+      "name": "Familial Tumours Syndromes of the central & peripheral Nervous system",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Muscle and nerve",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2022-11-08T15:10:15.808800Z",
+      "relevant_disorders": [
+        "Familial tumour syndromes of the central & peripheral nervous system",
+        "Familial tumour syndromes of the central and peripheral nervous system"
+      ],
+      "stats": {
+        "number_of_genes": 21,
+        "number_of_strs": 0,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HNPCC",
+        "FCC2",
+        "HNPCC2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7127",
+      "gene_name": "mutL homolog 1",
+      "omim_gene": [
+        "120436"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MLH1",
+      "hgnc_symbol": "MLH1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:37034823-37107380",
+            "ensembl_id": "ENSG00000076242"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:36993332-37050918",
+            "ensembl_id": "ENSG00000076242"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-11-24"
+    },
+    "entity_type": "gene",
+    "entity_name": "MLH1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Brain, CNS, and PNS Cancer"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 167,
+      "hash_id": "55af764522c1fc78a829f89a",
+      "name": "Familial Tumours Syndromes of the central & peripheral Nervous system",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Muscle and nerve",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2022-11-08T15:10:15.808800Z",
+      "relevant_disorders": [
+        "Familial tumour syndromes of the central & peripheral nervous system",
+        "Familial tumour syndromes of the central and peripheral nervous system"
+      ],
+      "stats": {
+        "number_of_genes": 21,
+        "number_of_strs": 0,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HNPCC",
+        "HNPCC1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7325",
+      "gene_name": "mutS homolog 2",
+      "omim_gene": [
+        "609309"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MSH2",
+      "hgnc_symbol": "MSH2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:47630108-47789450",
+            "ensembl_id": "ENSG00000095002"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:47402969-47562311",
+            "ensembl_id": "ENSG00000095002"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-07-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "MSH2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Brain, CNS, and PNS Cancer"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 167,
+      "hash_id": "55af764522c1fc78a829f89a",
+      "name": "Familial Tumours Syndromes of the central & peripheral Nervous system",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Muscle and nerve",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2022-11-08T15:10:15.808800Z",
+      "relevant_disorders": [
+        "Familial tumour syndromes of the central & peripheral nervous system",
+        "Familial tumour syndromes of the central and peripheral nervous system"
+      ],
+      "stats": {
+        "number_of_genes": 21,
+        "number_of_strs": 0,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7329",
+      "gene_name": "mutS homolog 6",
+      "omim_gene": [
+        "600678"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MSH6",
+      "hgnc_symbol": "MSH6",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:47922669-48037240",
+            "ensembl_id": "ENSG00000116062"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:47695530-47810101",
+            "ensembl_id": "ENSG00000116062"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-08-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "MSH6",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Brain, CNS, and PNS Cancer"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 167,
+      "hash_id": "55af764522c1fc78a829f89a",
+      "name": "Familial Tumours Syndromes of the central & peripheral Nervous system",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Muscle and nerve",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2022-11-08T15:10:15.808800Z",
+      "relevant_disorders": [
+        "Familial tumour syndromes of the central & peripheral nervous system",
+        "Familial tumour syndromes of the central and peripheral nervous system"
+      ],
+      "stats": {
+        "number_of_genes": 21,
+        "number_of_strs": 0,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7765",
+      "gene_name": "neurofibromin 1",
+      "omim_gene": [
+        "613113"
+      ],
+      "alias_name": [
+        "neurofibromatosis",
+        "von Recklinghausen disease",
+        "Watson disease"
+      ],
+      "gene_symbol": "NF1",
+      "hgnc_symbol": "NF1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:29421945-29709134",
+            "ensembl_id": "ENSG00000196712"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:31094927-31382116",
+            "ensembl_id": "ENSG00000196712"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "NF1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "Eligibility statement prior genetic testing",
+      "UKGTN",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Neurofibromatosis, type 1, 162200",
+      "Leukemia, juvenile myelomonocytic, 607785",
+      "Melanoma, desmoplastic neurotrophic (2)",
+      "Neurofibromatosis, familial spinal, 162210",
+      "Neurofibromatosis-Noonan syndrome, 601321",
+      "Neurofibromatosis, Type 1",
+      "Neurofibromatosis, Type I",
+      "(originally on Familial schwannomatosis gene panel)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 167,
+      "hash_id": "55af764522c1fc78a829f89a",
+      "name": "Familial Tumours Syndromes of the central & peripheral Nervous system",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Muscle and nerve",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2022-11-08T15:10:15.808800Z",
+      "relevant_disorders": [
+        "Familial tumour syndromes of the central & peripheral nervous system",
+        "Familial tumour syndromes of the central and peripheral nervous system"
+      ],
+      "stats": {
+        "number_of_genes": 21,
+        "number_of_strs": 0,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "merlin",
+        "ACN",
+        "SCH",
+        "BANF"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7773",
+      "gene_name": "neurofibromin 2",
+      "omim_gene": [
+        "607379"
+      ],
+      "alias_name": [
+        "moesin-ezrin-radixin like",
+        "schwannomin"
+      ],
+      "gene_symbol": "NF2",
+      "hgnc_symbol": "NF2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:29999545-30094587",
+            "ensembl_id": "ENSG00000186575"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:29603556-29698598",
+            "ensembl_id": "ENSG00000186575"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "NF2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "PMID: 25725045",
+      "PMID: 19880713"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing",
+      "Expert list",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Neurofibromatosis, Type 2",
+      "Brain, CNS, and PNS Cancer",
+      "Neurofibromatosis, Type II",
+      "Neurofibromatosis, type 2, 101000",
+      "Meningioma, NF2-related, somatic, 607174",
+      "Schwannomatosis, 162091",
+      "(originally on Familial schwannomatosis gene panel)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 167,
+      "hash_id": "55af764522c1fc78a829f89a",
+      "name": "Familial Tumours Syndromes of the central & peripheral Nervous system",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Muscle and nerve",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2022-11-08T15:10:15.808800Z",
+      "relevant_disorders": [
+        "Familial tumour syndromes of the central & peripheral nervous system",
+        "Familial tumour syndromes of the central and peripheral nervous system"
+      ],
+      "stats": {
+        "number_of_genes": 21,
+        "number_of_strs": 0,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "H_DJ0042M02.9",
+        "HNPCC4",
+        "MLH4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9122",
+      "gene_name": "PMS1 homolog 2, mismatch repair system component",
+      "omim_gene": [
+        "600259"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PMS2",
+      "hgnc_symbol": "PMS2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:6012870-6048756",
+            "ensembl_id": "ENSG00000122512"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:5973239-6009125",
+            "ensembl_id": "ENSG00000122512"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-12-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "PMS2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Brain, CNS, and PNS Cancer"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 167,
+      "hash_id": "55af764522c1fc78a829f89a",
+      "name": "Familial Tumours Syndromes of the central & peripheral Nervous system",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Muscle and nerve",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2022-11-08T15:10:15.808800Z",
+      "relevant_disorders": [
+        "Familial tumour syndromes of the central & peripheral nervous system",
+        "Familial tumour syndromes of the central and peripheral nervous system"
+      ],
+      "stats": {
+        "number_of_genes": 21,
+        "number_of_strs": 0,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BCNS"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9585",
+      "gene_name": "patched 1",
+      "omim_gene": [
+        "601309"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PTCH1",
+      "hgnc_symbol": "PTCH1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:98205262-98279339",
+            "ensembl_id": "ENSG00000185920"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:95442980-95517057",
+            "ensembl_id": "ENSG00000185920"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-09-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "PTCH1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Brain, CNS, and PNS Cancer"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 167,
+      "hash_id": "55af764522c1fc78a829f89a",
+      "name": "Familial Tumours Syndromes of the central & peripheral Nervous system",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Muscle and nerve",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2022-11-08T15:10:15.808800Z",
+      "relevant_disorders": [
+        "Familial tumour syndromes of the central & peripheral nervous system",
+        "Familial tumour syndromes of the central and peripheral nervous system"
+      ],
+      "stats": {
+        "number_of_genes": 21,
+        "number_of_strs": 0,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MMAC1",
+        "TEP1",
+        "PTEN1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9588",
+      "gene_name": "phosphatase and tensin homolog",
+      "omim_gene": [
+        "601728"
+      ],
+      "alias_name": [
+        "mutated in multiple advanced cancers 1"
+      ],
+      "gene_symbol": "PTEN",
+      "hgnc_symbol": "PTEN",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:89622870-89731687",
+            "ensembl_id": "ENSG00000171862"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:87863113-87971930",
+            "ensembl_id": "ENSG00000171862"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-04-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "PTEN",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Cowden syndrome 1, 158350",
+      "Lhermitte-Duclos syndrome, 158350",
+      "Bannayan-Riley-Ruvalcaba syndrome, 153480",
+      "{Meningioma}, 607174",
+      "{Glioma susceptibility 2}, 613028",
+      "Macrocephaly/autism syndrome, 605309",
+      "PTEN hamartoma tumor syndrome",
+      "VATER association with macrocephaly and ventriculomegaly, 76950",
+      "Prostate cancer, somatic}, 176807",
+      "Thyroid carcinoma, follicular, somatic, 188470",
+      "Malignant melanoma, somatic, 155600",
+      "Endometrial carcinoma, somatic, 608089",
+      "Squamous cell carcinoma, head and neck, somatic, 275355",
+      "VATER association with macrocephaly and ventriculomegaly, 276950",
+      "{Prostate cancer, somatic}, 176807",
+      "Cowden Syndrome",
+      "Cowden Disease"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 167,
+      "hash_id": "55af764522c1fc78a829f89a",
+      "name": "Familial Tumours Syndromes of the central & peripheral Nervous system",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Muscle and nerve",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2022-11-08T15:10:15.808800Z",
+      "relevant_disorders": [
+        "Familial tumour syndromes of the central & peripheral nervous system",
+        "Familial tumour syndromes of the central and peripheral nervous system"
+      ],
+      "stats": {
+        "number_of_genes": 21,
+        "number_of_strs": 0,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BAF47",
+        "Ini1",
+        "Snr1",
+        "hSNFS",
+        "Sfh1p",
+        "RDT",
+        "PPP1R144"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11103",
+      "gene_name": "SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily b, member 1",
+      "omim_gene": [
+        "601607"
+      ],
+      "alias_name": [
+        "sucrose nonfermenting, yeast, homolog-like 1",
+        "integrase interactor 1",
+        "malignant rhabdoid tumor suppressor",
+        "protein phosphatase 1, regulatory subunit 144"
+      ],
+      "gene_symbol": "SMARCB1",
+      "hgnc_symbol": "SMARCB1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:24129150-24176703",
+            "ensembl_id": "ENSG00000099956"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:23786963-23834516",
+            "ensembl_id": "ENSG00000099956"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-08-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "SMARCB1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "PubMed: 18285426"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Schwannomatosis",
+      "(originally on Familial schwannomatosis gene panel)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 167,
+      "hash_id": "55af764522c1fc78a829f89a",
+      "name": "Familial Tumours Syndromes of the central & peripheral Nervous system",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Muscle and nerve",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2022-11-08T15:10:15.808800Z",
+      "relevant_disorders": [
+        "Familial tumour syndromes of the central & peripheral nervous system",
+        "Familial tumour syndromes of the central and peripheral nervous system"
+      ],
+      "stats": {
+        "number_of_genes": 21,
+        "number_of_strs": 0,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BAF57"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11109",
+      "gene_name": "SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily e, member 1",
+      "omim_gene": [
+        "603111"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SMARCE1",
+      "hgnc_symbol": "SMARCE1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:38781214-38804760",
+            "ensembl_id": "ENSG00000073584"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:40624962-40648508",
+            "ensembl_id": "ENSG00000073584"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-05-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "SMARCE1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "PMID: 23377182"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "{Meningioma, familial, susceptibility to}, OMIM:607174"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 167,
+      "hash_id": "55af764522c1fc78a829f89a",
+      "name": "Familial Tumours Syndromes of the central & peripheral Nervous system",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Muscle and nerve",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2022-11-08T15:10:15.808800Z",
+      "relevant_disorders": [
+        "Familial tumour syndromes of the central & peripheral nervous system",
+        "Familial tumour syndromes of the central and peripheral nervous system"
+      ],
+      "stats": {
+        "number_of_genes": 21,
+        "number_of_strs": 0,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SUFUH",
+        "SUFUXL",
+        "PRO1280"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16466",
+      "gene_name": "SUFU negative regulator of hedgehog signaling",
+      "omim_gene": [
+        "607035"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SUFU",
+      "hgnc_symbol": "SUFU",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:104263744-104393292",
+            "ensembl_id": "ENSG00000107882"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:102503987-102633535",
+            "ensembl_id": "ENSG00000107882"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-08-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "SUFU",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Basal cell nevus syndrome, OMIM:109400",
+      "{Medulloblastoma}, OMIM:155255",
+      "{Meningioma, familial, susceptibility to}, OMIM:607174"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 167,
+      "hash_id": "55af764522c1fc78a829f89a",
+      "name": "Familial Tumours Syndromes of the central & peripheral Nervous system",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Muscle and nerve",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2022-11-08T15:10:15.808800Z",
+      "relevant_disorders": [
+        "Familial tumour syndromes of the central & peripheral nervous system",
+        "Familial tumour syndromes of the central and peripheral nervous system"
+      ],
+      "stats": {
+        "number_of_genes": 21,
+        "number_of_strs": 0,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "p53",
+        "LFS1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11998",
+      "gene_name": "tumor protein p53",
+      "omim_gene": [
+        "191170"
+      ],
+      "alias_name": [
+        "Li-Fraumeni syndrome"
+      ],
+      "gene_symbol": "TP53",
+      "hgnc_symbol": "TP53",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:7565097-7590856",
+            "ensembl_id": "ENSG00000141510"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:7661779-7687550",
+            "ensembl_id": "ENSG00000141510"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "TP53",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Other - please provide details in the comments",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Brain, CNS, and PNS Cancer"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 167,
+      "hash_id": "55af764522c1fc78a829f89a",
+      "name": "Familial Tumours Syndromes of the central & peripheral Nervous system",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Muscle and nerve",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2022-11-08T15:10:15.808800Z",
+      "relevant_disorders": [
+        "Familial tumour syndromes of the central & peripheral nervous system",
+        "Familial tumour syndromes of the central and peripheral nervous system"
+      ],
+      "stats": {
+        "number_of_genes": 21,
+        "number_of_strs": 0,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "VHL1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12687",
+      "gene_name": "von Hippel-Lindau tumor suppressor",
+      "omim_gene": [
+        "608537"
+      ],
+      "alias_name": null,
+      "gene_symbol": "VHL",
+      "hgnc_symbol": "VHL",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:10182692-10193904",
+            "ensembl_id": "ENSG00000134086"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:10141008-10152220",
+            "ensembl_id": "ENSG00000134086"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "VHL",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "von Hippel-Lindau syndrome, OMIM:193300",
+      "Pheochromocytoma, OMIM:171300",
+      "Hemangioblastoma, cerebellar, somatic"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 167,
+      "hash_id": "55af764522c1fc78a829f89a",
+      "name": "Familial Tumours Syndromes of the central & peripheral Nervous system",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Muscle and nerve",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2022-11-08T15:10:15.808800Z",
+      "relevant_disorders": [
+        "Familial tumour syndromes of the central & peripheral nervous system",
+        "Familial tumour syndromes of the central and peripheral nervous system"
+      ],
+      "stats": {
+        "number_of_genes": 21,
+        "number_of_strs": 0,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

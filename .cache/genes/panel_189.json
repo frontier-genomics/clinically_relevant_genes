@@ -1,0 +1,644 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "B7323"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15718",
+      "gene_name": "APC down-regulated 1",
+      "omim_gene": [
+        "607479"
+      ],
+      "alias_name": null,
+      "gene_symbol": "APCDD1",
+      "hgnc_symbol": "APCDD1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "18:10454625-10489945",
+            "ensembl_id": "ENSG00000154856"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "18:10454628-10489948",
+            "ensembl_id": "ENSG00000154856"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "APCDD1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22512811",
+      "20393562"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Other"
+    ],
+    "phenotypes": [
+      "Hereditary hypotrichosis simplex (HHS)",
+      "Hypotrichosis simplex (HS)",
+      "Hypotrichosis 1",
+      "non-syndromic hereditary hypotrichosis",
+      "Hypotrichosis 1, 605389"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 189,
+      "hash_id": "56937d0d22c1fc25158f3c9e",
+      "name": "Non-syndromic hypotrichosis",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Skin adnexa disorders",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2024-08-09T14:35:25.688198Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "D6S586E"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1802",
+      "gene_name": "corneodesmosin",
+      "omim_gene": [
+        "602593"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CDSN",
+      "hgnc_symbol": "CDSN",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:31082867-31088223",
+            "ensembl_id": "ENSG00000204539"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:31115090-31120446",
+            "ensembl_id": "ENSG00000204539"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-05-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "CDSN",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "12754508",
+      "23746069",
+      "22875505"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Other"
+    ],
+    "phenotypes": [
+      "Hypotrichosis 2, OMIM:146520"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 189,
+      "hash_id": "56937d0d22c1fc25158f3c9e",
+      "name": "Non-syndromic hypotrichosis",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Skin adnexa disorders",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2024-08-09T14:35:25.688198Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CDHF13",
+        "LAH"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:21307",
+      "gene_name": "desmoglein 4",
+      "omim_gene": [
+        "607892"
+      ],
+      "alias_name": null,
+      "gene_symbol": "DSG4",
+      "hgnc_symbol": "DSG4",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "18:28956740-28994875",
+            "ensembl_id": "ENSG00000175065"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "18:31376777-31414912",
+            "ensembl_id": "ENSG00000175065"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-06-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "DSG4",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "15304105"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Other"
+    ],
+    "phenotypes": [
+      "Hereditary hypotrichosis simplex (HHS)",
+      "Hypotrichosis simplex (HS)",
+      "localized autosomal recessive hypotrichosis-1 (LAH1)",
+      "Autosomal recessive hypotrichosis",
+      "Hypotrichosis 6, 607903",
+      "HYPT6",
+      "Localized AR Hypotrichosis",
+      "localized autosomal recessive hypotrichosis",
+      "Hypotrichosis with broken hairs and follicular hyperkeratosis (variable severity and extent)"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "deletions"
+    ],
+    "panel": {
+      "id": 189,
+      "hash_id": "56937d0d22c1fc25158f3c9e",
+      "name": "Non-syndromic hypotrichosis",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Skin adnexa disorders",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2024-08-09T14:35:25.688198Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "AU"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:5172",
+      "gene_name": "HR, lysine demethylase and nuclear receptor corepressor",
+      "omim_gene": [
+        "602302"
+      ],
+      "alias_name": null,
+      "gene_symbol": "HR",
+      "hgnc_symbol": "HR",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:21971928-21990897",
+            "ensembl_id": "ENSG00000168453"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:22114415-22133384",
+            "ensembl_id": "ENSG00000168453"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-07-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "HR",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Other - please provide details in the comments",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Other"
+    ],
+    "phenotypes": [
+      "Alopecia universalis, OMIM:203655",
+      "Atrichia with papular lesions, OMIM:209500"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [
+      "promoter",
+      "curated-variant-list",
+      "non-coding-known-pathogenic"
+    ],
+    "panel": {
+      "id": 189,
+      "hash_id": "56937d0d22c1fc25158f3c9e",
+      "name": "Non-syndromic hypotrichosis",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Skin adnexa disorders",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2024-08-09T14:35:25.688198Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "K6IRS4",
+        "KRT5C",
+        "KRT6IRS4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:28929",
+      "gene_name": "keratin 74",
+      "omim_gene": [
+        "608248"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KRT74",
+      "hgnc_symbol": "KRT74",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:52959566-52967609",
+            "ensembl_id": "ENSG00000170484"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:52565782-52573825",
+            "ensembl_id": "ENSG00000170484"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-07-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "KRT74",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21188418"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Other"
+    ],
+    "phenotypes": [
+      "Hypotrichosis 3, OMIM:613981",
+      "HYPT3"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 189,
+      "hash_id": "56937d0d22c1fc25158f3c9e",
+      "name": "Non-syndromic hypotrichosis",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Skin adnexa disorders",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2024-08-09T14:35:25.688198Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "mPA-PLA1",
+        "PLA1B",
+        "mPA-PLA1alpha",
+        "LPDLR"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18483",
+      "gene_name": "lipase H",
+      "omim_gene": [
+        "607365"
+      ],
+      "alias_name": [
+        "phospholipase A(1)"
+      ],
+      "gene_symbol": "LIPH",
+      "hgnc_symbol": "LIPH",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:185224050-185270401",
+            "ensembl_id": "ENSG00000163898"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:185506262-185552613",
+            "ensembl_id": "ENSG00000163898"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-11-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "LIPH",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Other"
+    ],
+    "phenotypes": [
+      "Hereditary hypotrichosis simplex (HHS)",
+      "Hypotrichosis simplex (HS)",
+      "localized autosomal recessive hypotrichosis-2 (LAH2)",
+      "Autosomal recessive hypotrichosis",
+      "Hypotrichosis 7, 604379",
+      "HYPT7",
+      "Woolly hair, autosomal recessive 2 with or without hypotrichosis, 604379"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "deletions"
+    ],
+    "panel": {
+      "id": 189,
+      "hash_id": "56937d0d22c1fc25158f3c9e",
+      "name": "Non-syndromic hypotrichosis",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Skin adnexa disorders",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2024-08-09T14:35:25.688198Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "P2Y5"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15520",
+      "gene_name": "lysophosphatidic acid receptor 6",
+      "omim_gene": [
+        "609239"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LPAR6",
+      "hgnc_symbol": "LPAR6",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "13:48963707-49018840",
+            "ensembl_id": "ENSG00000139679"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "13:48389567-48444704",
+            "ensembl_id": "ENSG00000139679"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2009-06-23"
+    },
+    "entity_type": "gene",
+    "entity_name": "LPAR6",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21070332",
+      "21426374",
+      "18461368"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Hypotrichosis 8, 278150",
+      "Hereditary hypotrichosis simplex (HHS)",
+      "Hypotrichosis simplex (HS)",
+      "localized autosomal recessive hypotrichosis-3 (LAH3)",
+      "Autosomal recessive hypotrichosis",
+      "Hypotrichosis 8",
+      "HYPT8",
+      "Woolly hair, autosomal recessive 1, with or without hypotrichosis, 278150"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 189,
+      "hash_id": "56937d0d22c1fc25158f3c9e",
+      "name": "Non-syndromic hypotrichosis",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Skin adnexa disorders",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2024-08-09T14:35:25.688198Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "OSC"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6708",
+      "gene_name": "lanosterol synthase",
+      "omim_gene": [
+        "600909"
+      ],
+      "alias_name": [
+        "Oxidosqualene-lanosterol cyclase"
+      ],
+      "gene_symbol": "LSS",
+      "hgnc_symbol": "LSS",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "21:47608055-47648738",
+            "ensembl_id": "ENSG00000160285"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "21:46188141-46228824",
+            "ensembl_id": "ENSG00000160285"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-05-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "LSS",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "32101538",
+      "30401459",
+      "30723320",
+      "29016354"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Hypotrichosis 14 OMIM:618275",
+      "hypotrichosis 14 MONDO:0032649"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 189,
+      "hash_id": "56937d0d22c1fc25158f3c9e",
+      "name": "Non-syndromic hypotrichosis",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Skin adnexa disorders",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2024-08-09T14:35:25.688198Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": []
+  }
+]

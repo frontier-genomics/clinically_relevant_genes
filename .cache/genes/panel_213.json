@@ -1,0 +1,87 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "MCMT",
+        "CXXC9"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2976",
+      "gene_name": "DNA methyltransferase 1",
+      "omim_gene": [
+        "126375"
+      ],
+      "alias_name": null,
+      "gene_symbol": "DNMT1",
+      "hgnc_symbol": "DNMT1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:10244021-10341962",
+            "ensembl_id": "ENSG00000130816"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:10133345-10231286",
+            "ensembl_id": "ENSG00000130816"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-06-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "DNMT1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22328086",
+      "24709307",
+      "23904686",
+      "31984424"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Emory Genetics Laboratory",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Neuropathy, hereditary sensory, type IE, 614116",
+      "Cerebellar ataxia, deafness, and narcolepsy, autosomal dominant, 604121",
+      "CEREBELLAR ATAXIA, DEAFNESS, AND NARCOLEPSY, AUTOSOMAL DOMINANT",
+      "ADCADN"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 213,
+      "hash_id": "55ace3c022c1fc7042059034",
+      "name": "Kleine-Levin syndrome",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Sleep disorders",
+      "status": "public",
+      "version": "1.7",
+      "version_created": "2020-10-07T15:03:37.629173Z",
+      "relevant_disorders": [
+        "Kleine-Levin syndrome and other inherited sleep disorders"
+      ],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

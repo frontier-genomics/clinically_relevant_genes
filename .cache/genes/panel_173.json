@@ -1,0 +1,165 @@
+[
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12637",
+      "gene_name": "lysine demethylase 6A",
+      "omim_gene": [
+        "300128"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KDM6A",
+      "hgnc_symbol": "KDM6A",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:44732757-44971847",
+            "ensembl_id": "ENSG00000147050"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:44873177-45112602",
+            "ensembl_id": "ENSG00000147050"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2009-04-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "KDM6A",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "PMID: 24527667",
+      "24664873",
+      "22197486",
+      "22197486",
+      "23076834",
+      "24633898",
+      "24664873"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Kabuki syndrome 2",
+      "Kabuki Syndrome Type 2"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 173,
+      "hash_id": "5549d5c4bb5a1630f22d5886",
+      "name": "Kabuki syndrome",
+      "disease_group": "Dysmorphic and congenital abnormality syndromes",
+      "disease_sub_group": "Kabuki",
+      "status": "public",
+      "version": "1.5",
+      "version_created": "2021-09-14T12:30:28.313520Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 5,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ALR",
+        "MLL4",
+        "CAGL114"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7133",
+      "gene_name": "lysine methyltransferase 2D",
+      "omim_gene": [
+        "602113"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KMT2D",
+      "hgnc_symbol": "KMT2D",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:49412758-49453557",
+            "ensembl_id": "ENSG00000167548"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:49018975-49059774",
+            "ensembl_id": "ENSG00000167548"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2013-05-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "KMT2D",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "PMID: 22126750",
+      "22901312",
+      "20711175",
+      "21671394",
+      "21607748",
+      "24633898"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing",
+      "UKGTN",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Kabuki syndrome 1, OMIM:147920"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 173,
+      "hash_id": "5549d5c4bb5a1630f22d5886",
+      "name": "Kabuki syndrome",
+      "disease_group": "Dysmorphic and congenital abnormality syndromes",
+      "disease_sub_group": "Kabuki",
+      "status": "public",
+      "version": "1.5",
+      "version_created": "2021-09-14T12:30:28.313520Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 5,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

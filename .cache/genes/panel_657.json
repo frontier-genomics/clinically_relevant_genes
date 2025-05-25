@@ -1,0 +1,2267 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0784",
+        "ADNP1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15766",
+      "gene_name": "activity dependent neuroprotector homeobox",
+      "omim_gene": [
+        "611386"
+      ],
+      "alias_name": [
+        "ADNP homeobox 1"
+      ],
+      "gene_symbol": "ADNP",
+      "hgnc_symbol": "ADNP",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:49505585-49547958",
+            "ensembl_id": "ENSG00000101126"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:50888919-50931240",
+            "ensembl_id": "ENSG00000101126"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-05-31"
+    },
+    "entity_type": "gene",
+    "entity_name": "ADNP",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "Helsmoortel-Van der Aa syndrome",
+      "ID, EPS, DD/NDD, ASD"
+    ],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:493",
+      "gene_name": "ankyrin 2",
+      "omim_gene": [
+        "106410"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ANK2",
+      "hgnc_symbol": "ANK2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:113739265-114304896",
+            "ensembl_id": "ENSG00000145362"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:112818109-113383740",
+            "ensembl_id": "ENSG00000145362"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-06-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "ANK2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1235",
+        "ELD/OSA1",
+        "p250R",
+        "BAF250b",
+        "DAN15",
+        "6A3-5"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18040",
+      "gene_name": "AT-rich interaction domain 1B",
+      "omim_gene": [
+        "614556"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ARID1B",
+      "hgnc_symbol": "ARID1B",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:157099063-157531913",
+            "ensembl_id": "ENSG00000049618"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:156777374-157210779",
+            "ensembl_id": "ENSG00000049618"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-01-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "ARID1B",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "Coffin-Siris syndrome",
+      "ASD, DD/NDD, EPS, ADHD, ID, EP"
+    ],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "huASH1",
+        "ASH1",
+        "ASH1L1",
+        "KMT2H"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:19088",
+      "gene_name": "ASH1 like histone lysine methyltransferase",
+      "omim_gene": [
+        "607999"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ASH1L",
+      "hgnc_symbol": "ASH1L",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:155305059-155532598",
+            "ensembl_id": "ENSG00000116539"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:155335268-155562807",
+            "ensembl_id": "ENSG00000116539"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-08-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "ASH1L",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "ID, EPS, DD/NDD, ASD"
+    ],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:29357",
+      "gene_name": "additional sex combs like 3, transcriptional regulator",
+      "omim_gene": [
+        "615115"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ASXL3",
+      "hgnc_symbol": "ASXL3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "18:31158579-31331156",
+            "ensembl_id": "ENSG00000141431"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "18:33578577-33751192",
+            "ensembl_id": "ENSG00000141431"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-02-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "ASXL3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "ASD, EPS, ID, DD/NDD",
+      "Bainbridge-Ropers syndrome"
+    ],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ38614",
+        "DKFZp547I1315",
+        "DKFZp781D1727",
+        "DKFZp686E01200"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1917",
+      "gene_name": "chromodomain helicase DNA binding protein 2",
+      "omim_gene": [
+        "602119"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CHD2",
+      "hgnc_symbol": "CHD2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:93426526-93571237",
+            "ensembl_id": "ENSG00000173575"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:92900189-93028005",
+            "ensembl_id": "ENSG00000173575"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-03-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "CHD2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "Tourette syndrome",
+      "EP, ASD, EPS, DD/NDD, ADHD, ID"
+    ],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1564",
+        "DUPLIN"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20153",
+      "gene_name": "chromodomain helicase DNA binding protein 8",
+      "omim_gene": [
+        "610528"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CHD8",
+      "hgnc_symbol": "CHD8",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:21853353-21924285",
+            "ensembl_id": "ENSG00000100888"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:21385194-21456126",
+            "ensembl_id": "ENSG00000100888"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-06-23"
+    },
+    "entity_type": "gene",
+    "entity_name": "CHD8",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "SCZ, DD/NDD, ID"
+    ],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2553",
+      "gene_name": "cullin 3",
+      "omim_gene": [
+        "603136"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CUL3",
+      "hgnc_symbol": "CUL3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:225334867-225450110",
+            "ensembl_id": "ENSG00000036257"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:224470150-224585397",
+            "ensembl_id": "ENSG00000036257"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-10-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "CUL3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CHD2-42",
+        "CHD2-52"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3039",
+      "gene_name": "DS cell adhesion molecule",
+      "omim_gene": [
+        "602523"
+      ],
+      "alias_name": null,
+      "gene_symbol": "DSCAM",
+      "hgnc_symbol": "DSCAM",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "21:41382926-42219065",
+            "ensembl_id": "ENSG00000171587"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "21:40010999-40847139",
+            "ensembl_id": "ENSG00000171587"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-06-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "DSCAM",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3091",
+      "gene_name": "dual specificity tyrosine phosphorylation regulated kinase 1A",
+      "omim_gene": [
+        "600855"
+      ],
+      "alias_name": null,
+      "gene_symbol": "DYRK1A",
+      "hgnc_symbol": "DYRK1A",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "21:38738092-38889753",
+            "ensembl_id": "ENSG00000157540"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "21:37365790-37517450",
+            "ensembl_id": "ENSG00000157540"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-01-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "DYRK1A",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "DD/NDD, EP, EPS, ID, ASD"
+    ],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GluN2B"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4586",
+      "gene_name": "glutamate ionotropic receptor NMDA type subunit 2B",
+      "omim_gene": [
+        "138252"
+      ],
+      "alias_name": null,
+      "gene_symbol": "GRIN2B",
+      "hgnc_symbol": "GRIN2B",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:13693165-14133053",
+            "ensembl_id": "ENSG00000273079"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:13437942-13981957",
+            "ensembl_id": "ENSG00000273079"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-09-18"
+    },
+    "entity_type": "gene",
+    "entity_name": "GRIN2B",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "ASD, DD/NDD, EPS, ADHD, ID, EP"
+    ],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MGC33211",
+        "DKFZP667C165"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25387",
+      "gene_name": "katanin catalytic subunit A1 like 2",
+      "omim_gene": [
+        "614697"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KATNAL2",
+      "hgnc_symbol": "KATNAL2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "18:44497455-44627658",
+            "ensembl_id": "ENSG00000167216"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "18:46917492-47102243",
+            "ensembl_id": "ENSG00000167216"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-01-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "KATNAL2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "TRX1",
+        "HRX",
+        "ALL-1",
+        "HTRX1",
+        "CXXC7",
+        "MLL1A"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7132",
+      "gene_name": "lysine methyltransferase 2A",
+      "omim_gene": [
+        "159555"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KMT2A",
+      "hgnc_symbol": "KMT2A",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:118307205-118397539",
+            "ensembl_id": "ENSG00000118058"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:118436490-118526832",
+            "ensembl_id": "ENSG00000118058"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2013-05-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "KMT2A",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "EP, ASD, EPS, DD/NDD, ID",
+      "Wiedemann-Steiner syndrome"
+    ],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CGI-85"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:24283",
+      "gene_name": "lysine methyltransferase 5B",
+      "omim_gene": [
+        "610881"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KMT5B",
+      "hgnc_symbol": "KMT5B",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:67922330-67981295",
+            "ensembl_id": "ENSG00000110066"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:68154863-68213828",
+            "ensembl_id": "ENSG00000110066"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2015-11-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "KMT5B",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "EPS, ASD"
+    ],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1106",
+        "NZF1",
+        "ZC2HC4B",
+        "ZC2H2C2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7623",
+      "gene_name": "myelin transcription factor 1 like",
+      "omim_gene": [
+        "613084"
+      ],
+      "alias_name": [
+        "neural zinc finger transcription factor 1"
+      ],
+      "gene_symbol": "MYT1L",
+      "hgnc_symbol": "MYT1L",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:1792885-2335032",
+            "ensembl_id": "ENSG00000186487"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:1789113-2331260",
+            "ensembl_id": "ENSG00000186487"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1996-07-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "MYT1L",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "ASD"
+    ],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "TBDN100",
+        "NATH",
+        "FLJ13340"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:30782",
+      "gene_name": "N(alpha)-acetyltransferase 15, NatA auxiliary subunit",
+      "omim_gene": [
+        "608000"
+      ],
+      "alias_name": null,
+      "gene_symbol": "NAA15",
+      "hgnc_symbol": "NAA15",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:140222609-140341187",
+            "ensembl_id": "ENSG00000164134"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:139301455-139420033",
+            "ensembl_id": "ENSG00000164134"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2010-01-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "NAA15",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "ADHD, ASD"
+    ],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0461",
+        "ZNF635m",
+        "ZNF280E"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18801",
+      "gene_name": "pogo transposable element derived with ZNF domain",
+      "omim_gene": [
+        "614787"
+      ],
+      "alias_name": [
+        "zinc finger protein 280E",
+        "putative protein product of Nbla00003"
+      ],
+      "gene_symbol": "POGZ",
+      "hgnc_symbol": "POGZ",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:151375200-151431941",
+            "ensembl_id": "ENSG00000143442"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:151402724-151459465",
+            "ensembl_id": "ENSG00000143442"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-08-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "POGZ",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "DD/NDD, EPS, ASD"
+    ],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MMAC1",
+        "TEP1",
+        "PTEN1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9588",
+      "gene_name": "phosphatase and tensin homolog",
+      "omim_gene": [
+        "601728"
+      ],
+      "alias_name": [
+        "mutated in multiple advanced cancers 1"
+      ],
+      "gene_symbol": "PTEN",
+      "hgnc_symbol": "PTEN",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:89622870-89731687",
+            "ensembl_id": "ENSG00000171862"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:87863113-87971930",
+            "ensembl_id": "ENSG00000171862"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-04-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "PTEN",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "ID, ADHD, EPS, DD/NDD, ASD",
+      "Cowden syndrome, Macrocephaly/autism syndrome, PTEN hamartoma tumor syndrome"
+    ],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16499",
+      "gene_name": "RAB39B, member RAS oncogene family",
+      "omim_gene": [
+        "300774"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RAB39B",
+      "hgnc_symbol": "RAB39B",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:154487526-154493874",
+            "ensembl_id": "ENSG00000155961"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:155258241-155264589",
+            "ensembl_id": "ENSG00000155961"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-09-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "RAB39B",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20159109",
+      "29152164",
+      "32873259",
+      "34761259"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "Intellectual developmental disorder, X-linked 72, OMIM:300271"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "RL",
+        "PRO1598"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9957",
+      "gene_name": "reelin",
+      "omim_gene": [
+        "600514"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RELN",
+      "hgnc_symbol": "RELN",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:103112231-103629963",
+            "ensembl_id": "ENSG00000189056"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:103471784-103989516",
+            "ensembl_id": "ENSG00000189056"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-07-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "RELN",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "DD/NDD, ID, EPS"
+    ],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Nav1.2",
+        "HBSCII",
+        "HBSCI"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10588",
+      "gene_name": "sodium voltage-gated channel alpha subunit 2",
+      "omim_gene": [
+        "182390"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SCN2A",
+      "hgnc_symbol": "SCN2A",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:166095912-166248818",
+            "ensembl_id": "ENSG00000136531"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:165194993-165392310",
+            "ensembl_id": "ENSG00000136531"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-01-23"
+    },
+    "entity_type": "gene",
+    "entity_name": "SCN2A",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "EP, ASD, DD/NDD, EPS, ADHD, ID"
+    ],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ10707"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25566",
+      "gene_name": "SET domain containing 5",
+      "omim_gene": [
+        "615743"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SETD5",
+      "hgnc_symbol": "SETD5",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:9439299-9520924",
+            "ensembl_id": "ENSG00000168137"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:9397615-9479240",
+            "ensembl_id": "ENSG00000168137"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-02-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "SETD5",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "ADHD, DD/NDD, ASD"
+    ],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SPANK-2",
+        "prosap2",
+        "KIAA1650",
+        "PSAP2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:14294",
+      "gene_name": "SH3 and multiple ankyrin repeat domains 3",
+      "omim_gene": [
+        "606230"
+      ],
+      "alias_name": [
+        "proline rich synapse associated protein 2",
+        "shank postsynaptic density protein"
+      ],
+      "gene_symbol": "SHANK3",
+      "hgnc_symbol": "SHANK3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:51112843-51171726",
+            "ensembl_id": "ENSG00000251322"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:50674415-50733298",
+            "ensembl_id": "ENSG00000251322"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-02-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "SHANK3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "Phelan-McDermid syndrome, Rett syndrome-like phenotype",
+      "DD/NDD, ASD, ID, EPS"
+    ],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SYNGAP",
+        "RASA5",
+        "KIAA1938"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11497",
+      "gene_name": "synaptic Ras GTPase activating protein 1",
+      "omim_gene": [
+        "603384"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SYNGAP1",
+      "hgnc_symbol": "SYNGAP1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:33387847-33421466",
+            "ensembl_id": "ENSG00000197283"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:33419661-33457541",
+            "ensembl_id": "ENSG00000197283"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-12-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "SYNGAP1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "DD/NDD, ID, ASD, EP, EPS"
+    ],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11590",
+      "gene_name": "T-box, brain 1",
+      "omim_gene": [
+        "604616"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TBR1",
+      "hgnc_symbol": "TBR1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:162272605-162282381",
+            "ensembl_id": "ENSG00000136535"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:161416094-161425870",
+            "ensembl_id": "ENSG00000136535"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-12-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "TBR1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "ASD, ADHD, EPS, DD/NDD"
+    ],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0045"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12306",
+      "gene_name": "thyroid hormone receptor interactor 12",
+      "omim_gene": [
+        "604506"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TRIP12",
+      "hgnc_symbol": "TRIP12",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:230628554-230787955",
+            "ensembl_id": "ENSG00000153827"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:229763838-229923239",
+            "ensembl_id": "ENSG00000153827"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-03-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "TRIP12",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20212079",
+      "26185613",
+      "23042784",
+      "24267887",
+      "26166478",
+      "25989142",
+      "24090431",
+      "24581740",
+      "26167905",
+      "23999528",
+      "25294932"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "ASD"
+    ],
+    "mode_of_inheritance": "",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0530",
+        "ZFP292",
+        "bA393I2.3",
+        "Zn-15",
+        "Zn-16"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18410",
+      "gene_name": "zinc finger protein 292",
+      "omim_gene": [
+        "616213"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ZNF292",
+      "hgnc_symbol": "ZNF292",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:87862551-87973914",
+            "ensembl_id": "ENSG00000188994"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:87152833-87264196",
+            "ensembl_id": "ENSG00000188994"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-10-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "ZNF292",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "31723249"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "SFARI"
+    ],
+    "phenotypes": [
+      "Intellectual developmental disorder, autosomal dominant 64, OMIM:619188",
+      "intellectual developmental disorder, autosomal dominant 64, MONDO:0030934"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 657,
+      "hash_id": null,
+      "name": "Autism",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.37",
+      "version_created": "2025-04-23T14:41:50.337056Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 736,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

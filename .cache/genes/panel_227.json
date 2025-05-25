@@ -1,0 +1,1925 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "P57",
+        "KIP2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1786",
+      "gene_name": "cyclin dependent kinase inhibitor 1C",
+      "omim_gene": [
+        "600856"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CDKN1C",
+      "hgnc_symbol": "CDKN1C",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:2904443-2907111",
+            "ensembl_id": "ENSG00000129757"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:2883213-2885881",
+            "ensembl_id": "ENSG00000129757"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-09-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "CDKN1C",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23511928",
+      "20503313",
+      "22205991]",
+      "10424811",
+      "19843502",
+      "30794780",
+      "PMID: 8841187",
+      "[15372379",
+      "http://igc.otago.ac.nz/home.html"
+    ],
+    "evidence": [
+      "Literature",
+      "Expert Review Green",
+      "Imprinting GeCIP Subdomain"
+    ],
+    "phenotypes": [
+      "Phenotypes resulting from gene over expression: IMAGE syndrome",
+      "Silver-Russell Syndrome",
+      "Phenotype resulting from under expression: Beckwith-Wiedemann Syndrome",
+      "Affected tissue: all"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, paternally imprinted (maternal allele expressed)",
+    "tags": [],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NESP55",
+        "NESP",
+        "GNASXL",
+        "GPSA",
+        "SCG6",
+        "SgVI"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4392",
+      "gene_name": "GNAS complex locus",
+      "omim_gene": [
+        "139320"
+      ],
+      "alias_name": [
+        "secretogranin VI",
+        "G protein subunit alpha S"
+      ],
+      "gene_symbol": "GNAS",
+      "hgnc_symbol": "GNAS",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:57414773-57486247",
+            "ensembl_id": "ENSG00000087460"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:58839718-58911192",
+            "ensembl_id": "ENSG00000087460"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-12-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "GNAS",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "[11406605",
+      "15592469",
+      "12024004",
+      "15800843]",
+      "11788646",
+      "9506752",
+      "30794780",
+      "[15592469",
+      "15181091",
+      "1944469",
+      "http://igc.otago.ac.nz/home.html",
+      "PMID: 2109828",
+      "12024005",
+      "10980525"
+    ],
+    "evidence": [
+      "Literature",
+      "Expert Review Green",
+      "Imprinting GeCIP Subdomain"
+    ],
+    "phenotypes": [
+      "Pseudohypoparathyroidism Ia, OMIM:103580",
+      "Pseudohypoparathyroidism Ib, OMIM:603233",
+      "Pseudohypoparathyroidism Ic, OMIM:612462"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4564",
+      "gene_name": "growth factor receptor bound protein 10",
+      "omim_gene": [
+        "601523"
+      ],
+      "alias_name": null,
+      "gene_symbol": "GRB10",
+      "hgnc_symbol": "GRB10",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:50657760-50861159",
+            "ensembl_id": "ENSG00000106070"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:50590063-50793462",
+            "ensembl_id": "ENSG00000106070"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1996-05-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "GRB10",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "10631135",
+      "12384779",
+      "10987657",
+      "33187293",
+      "10861285",
+      "10856193",
+      "27370225",
+      "10856193",
+      "11112662",
+      "30794780",
+      "29455159",
+      "http://igc.otago.ac.nz/home.html"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Silver-Russell syndrome 2, OMIM:618905"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, paternally imprinted (maternal allele expressed)",
+    "tags": [],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "D11S813E",
+        "ASM",
+        "ASM1",
+        "NCRNA00008",
+        "LINC00008"
+      ],
+      "biotype": "processed_transcript",
+      "hgnc_id": "HGNC:4713",
+      "gene_name": "H19, imprinted maternally expressed transcript (non-protein coding)",
+      "omim_gene": [
+        "103280"
+      ],
+      "alias_name": [
+        "non-protein coding RNA 8",
+        "long intergenic non-protein coding RNA 8"
+      ],
+      "gene_symbol": "H19",
+      "hgnc_symbol": "H19",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:2016406-2022700",
+            "ensembl_id": "ENSG00000130600"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:1995163-2001470",
+            "ensembl_id": "ENSG00000130600"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-04-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "H19",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "PMID: 20007505",
+      "[21863054",
+      "15743916",
+      "25943194",
+      "24916376",
+      "23118352",
+      "21571108",
+      "18245780]"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Imprinting GeCIP Subdomain"
+    ],
+    "phenotypes": [
+      "Silver-Russell syndrome, OMIM:180860",
+      "Wilms tumor 2, OMIM:194071",
+      "Beckwith-Wiedemann syndrome, OMIM:130650"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, paternally imprinted (maternal allele expressed)",
+    "tags": [
+      "locus-type-rna-long-non-coding"
+    ],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ44734",
+        "IGF-II"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:5466",
+      "gene_name": "insulin like growth factor 2",
+      "omim_gene": [
+        "147470"
+      ],
+      "alias_name": [
+        "somatomedin A",
+        "preptin"
+      ],
+      "gene_symbol": "IGF2",
+      "hgnc_symbol": "IGF2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:2150342-2170833",
+            "ensembl_id": "ENSG00000167244"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:2129112-2141238",
+            "ensembl_id": "ENSG00000167244"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "IGF2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "PMID: 26154720",
+      "30794780",
+      "http://igc.otago.ac.nz/home.html"
+    ],
+    "evidence": [
+      "Literature",
+      "Expert Review Green",
+      "Imprinting GeCIP Subdomain"
+    ],
+    "phenotypes": [
+      "Phenotypes resulting from gene over expression: Beckwith-Wiedemann Syndrome (proven effects of dosage alteration rather than gene muation). Phenotype resulting from under expression: Silver-Russell Syndrome",
+      "Affected tissue: all"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, maternally imprinted (paternal allele expressed)",
+    "tags": [],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "K2p9.1",
+        "TASK3",
+        "TASK-3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6283",
+      "gene_name": "potassium two pore domain channel subfamily K member 9",
+      "omim_gene": [
+        "605874"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KCNK9",
+      "hgnc_symbol": "KCNK9",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:140613081-140715299",
+            "ensembl_id": "ENSG00000169427"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:139600838-139703056",
+            "ensembl_id": "ENSG00000169427"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-05-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "KCNK9",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "30794780",
+      "PMID: 24667089",
+      "http://igc.otago.ac.nz/home.html",
+      "18678320"
+    ],
+    "evidence": [
+      "Literature",
+      "Expert Review Green",
+      "Imprinting GeCIP Subdomain"
+    ],
+    "phenotypes": [
+      "Birk-Barel syndrome",
+      "Phenotype resulting from under expression: mental retardation, hypotonia, dysmprophism",
+      "Affected tissue: brain"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, paternally imprinted (maternal allele expressed)",
+    "tags": [],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Kv7.1",
+        "KCNA8",
+        "KVLQT1",
+        "JLNS1",
+        "LQT1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6294",
+      "gene_name": "potassium voltage-gated channel subfamily Q member 1",
+      "omim_gene": [
+        "607542"
+      ],
+      "alias_name": [
+        "Jervell and Lange-Nielsen syndrome 1"
+      ],
+      "gene_symbol": "KCNQ1",
+      "hgnc_symbol": "KCNQ1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:2465914-2870339",
+            "ensembl_id": "ENSG00000053918"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:2444684-2849109",
+            "ensembl_id": "ENSG00000053918"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-02-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "KCNQ1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "30794780",
+      "http://igc.otago.ac.nz/home.html"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Short QT syndrome 2, OMIM:609621",
+      "Long QT syndrome-1, OMIM:192500",
+      "Atrial fibrillation, familial, 3, OMIM:607554"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, paternally imprinted (maternal allele expressed)",
+    "tags": [],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KvDMR1",
+        "KCNQ1-AS2",
+        "KvLQT1-AS",
+        "LIT1",
+        "NCRNA00012"
+      ],
+      "biotype": "antisense_RNA",
+      "hgnc_id": "HGNC:6295",
+      "gene_name": "KCNQ1 opposite strand/antisense transcript 1 (non-protein coding)",
+      "omim_gene": [
+        "604115"
+      ],
+      "alias_name": [
+        "non-protein coding RNA 12",
+        "KCNQ1 antisense RNA 2 (non-protein coding)",
+        "KCNQ1 overlapping transcript 1 (non-protein coding)"
+      ],
+      "gene_symbol": "KCNQ1OT1",
+      "hgnc_symbol": "KCNQ1OT1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:2629558-2721224",
+            "ensembl_id": "ENSG00000269821"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:2608328-2699994",
+            "ensembl_id": "ENSG00000269821"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-08-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "KCNQ1OT1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "10220444",
+      "23511928",
+      "15372379",
+      "30794780",
+      "http://igc.otago.ac.nz/home.html",
+      "22205991"
+    ],
+    "evidence": [
+      "Literature",
+      "Expert Review Green",
+      "Imprinting GeCIP Subdomain"
+    ],
+    "phenotypes": [
+      "Beckwith-Wiedemann syndrome OMIM:130650"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, maternally imprinted (paternal allele expressed)",
+    "tags": [
+      "locus-type-rna-long-non-coding"
+    ],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ECAT1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:33699",
+      "gene_name": "KH domain containing 3 like, subcortical maternal complex member",
+      "omim_gene": [
+        "611687"
+      ],
+      "alias_name": [
+        "ES cell associated transcript 1"
+      ],
+      "gene_symbol": "KHDC3L",
+      "hgnc_symbol": "KHDC3L",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:74072400-74073894",
+            "ensembl_id": "ENSG00000203908"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:73362677-73364171",
+            "ensembl_id": "ENSG00000203908"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2012-06-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "KHDC3L",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21885028",
+      "23232697",
+      "31847873",
+      "31201414"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Imprinting GeCIP Subdomain"
+    ],
+    "phenotypes": [
+      "Hydatidiform mole, recurrent, 2 OMIM:614293",
+      "hydatidiform mole, recurrent, 2 MONDO:0013671"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ZC2HC3",
+        "dJ138B7.3",
+        "DKFZp586P1522",
+        "KIAA0681"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15905",
+      "gene_name": "L3MBTL1, histone methyl-lysine binding protein",
+      "omim_gene": [
+        "608802"
+      ],
+      "alias_name": [
+        "lethal (3) malignant brain tumor l(3)"
+      ],
+      "gene_symbol": "L3MBTL1",
+      "hgnc_symbol": "L3MBTL1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:42136320-42179590",
+            "ensembl_id": "ENSG00000185513"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:43507680-43550950",
+            "ensembl_id": "ENSG00000185513"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2010-09-03"
+    },
+    "entity_type": "gene",
+    "entity_name": "L3MBTL1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23543057",
+      "30794780",
+      "PMID: 15123827",
+      "http://igc.otago.ac.nz/home.html"
+    ],
+    "evidence": [
+      "Literature",
+      "Expert Review Green",
+      "Imprinting GeCIP Subdomain"
+    ],
+    "phenotypes": [
+      "Phenotype resulting from under expression: lymphoid malignancy",
+      "Affected tissue: myeloid lineages"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, maternally imprinted (paternal allele expressed)",
+    "tags": [],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "nM15"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6814",
+      "gene_name": "MAGE family member L2",
+      "omim_gene": [
+        "605283"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MAGEL2",
+      "hgnc_symbol": "MAGEL2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:23888691-23891175",
+            "ensembl_id": "ENSG00000254585"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:23643544-23647841",
+            "ensembl_id": "ENSG00000254585"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-10-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "MAGEL2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "30794780",
+      "25473036",
+      "29599419",
+      "31397880",
+      "http://igc.otago.ac.nz/home.html"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "PanelApp"
+    ],
+    "phenotypes": [
+      "Schaaf-Yang syndrome, OMIM:615547",
+      "Schaaf-Yang syndrome, MONDO:0014243"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, maternally imprinted (paternal allele expressed)",
+    "tags": [],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GTL2",
+        "NCRNA00023",
+        "LINC00023",
+        "onco-lncRNA-83"
+      ],
+      "biotype": "lincRNA",
+      "hgnc_id": "HGNC:14575",
+      "gene_name": "maternally expressed 3 (non-protein coding)",
+      "omim_gene": [
+        "605636"
+      ],
+      "alias_name": [
+        "non-protein coding RNA 23",
+        "long intergenic non-protein coding RNA 23"
+      ],
+      "gene_symbol": "MEG3",
+      "hgnc_symbol": "MEG3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:101245747-101327368",
+            "ensembl_id": "ENSG00000214548"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:100779410-100861031",
+            "ensembl_id": "ENSG00000214548"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-02-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "MEG3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "33010492",
+      "33746039",
+      "33067531",
+      "30794780",
+      "18271756",
+      "http://igc.otago.ac.nz/home.html",
+      "29641995"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Temple syndrome, OMIM:616222",
+      "Kagami-Ogata syndrome, OMIM:608149"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, paternally imprinted (maternal allele expressed)",
+    "tags": [
+      "locus-type-rna-long-non-coding"
+    ],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PEG1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7028",
+      "gene_name": "mesoderm specific transcript",
+      "omim_gene": [
+        "601029"
+      ],
+      "alias_name": [
+        "Paternally-expressed gene 1"
+      ],
+      "gene_symbol": "MEST",
+      "hgnc_symbol": "MEST",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:130126012-130146133",
+            "ensembl_id": "ENSG00000106484"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:130486171-130506296",
+            "ensembl_id": "ENSG00000106484"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1996-04-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "MEST",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "33536359",
+      "20082469",
+      "30794780",
+      "11754049",
+      "http://igc.otago.ac.nz/home.html"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Silver-Russell syndrome 2, OMIM:618905"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, maternally imprinted (paternal allele expressed)",
+    "tags": [],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "RNF63",
+        "ZFP127",
+        "MGC88288"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7114",
+      "gene_name": "makorin ring finger protein 3",
+      "omim_gene": [
+        "603856"
+      ],
+      "alias_name": [
+        "zinc finger protein 127"
+      ],
+      "gene_symbol": "MKRN3",
+      "hgnc_symbol": "MKRN3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:23810454-23873064",
+            "ensembl_id": "ENSG00000179455"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:23565678-23630075",
+            "ensembl_id": "ENSG00000179455"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-11-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "MKRN3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "30794780",
+      "PMID: 23738509",
+      "http://igc.otago.ac.nz/home.html"
+    ],
+    "evidence": [
+      "Literature",
+      "Expert Review Green",
+      "Imprinting GeCIP Subdomain"
+    ],
+    "phenotypes": [
+      "Phenotype resulting from under expression: Precocious Puberty Syndrome",
+      "Affected tissue: HPA axis"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, maternally imprinted (paternal allele expressed)",
+    "tags": [],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ20510",
+        "PYPAF2",
+        "NBS1",
+        "PAN1",
+        "CLR19.9"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:22948",
+      "gene_name": "NLR family pyrin domain containing 2",
+      "omim_gene": [
+        "609364"
+      ],
+      "alias_name": [
+        "nucleotide-binding oligomerization domain, leucine rich repeat and pyrin domain containing 2"
+      ],
+      "gene_symbol": "NLRP2",
+      "hgnc_symbol": "NLRP2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:55464498-55512510",
+            "ensembl_id": "ENSG00000022556"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:54953130-55001142",
+            "ensembl_id": "ENSG00000022556"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-12-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "NLRP2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Other",
+    "publications": [
+      "19300480",
+      "30221575",
+      "32169557",
+      "28422141",
+      "28317850",
+      "26323243",
+      "29574422",
+      "30877238",
+      "33090377"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Imprinting GeCIP Subdomain"
+    ],
+    "phenotypes": [
+      "Beckwith-Wiedemann syndrome due to imprinting defect of 11p15 MONDO:0016475"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [
+      "watchlist"
+    ],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PYPAF8",
+        "MATER",
+        "PAN11",
+        "CLR19.8"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:21269",
+      "gene_name": "NLR family pyrin domain containing 5",
+      "omim_gene": [
+        "609658"
+      ],
+      "alias_name": [
+        "nucleotide-binding oligomerization domain, leucine rich repeat and pyrin domain containing 5",
+        "maternal antigen that embryos require"
+      ],
+      "gene_symbol": "NLRP5",
+      "hgnc_symbol": "NLRP5",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:56511092-56573179",
+            "ensembl_id": "ENSG00000171487"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:55999726-56061813",
+            "ensembl_id": "ENSG00000171487"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-12-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "NLRP5",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26323243",
+      "31201414",
+      "31829238"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Imprinting GeCIP Subdomain"
+    ],
+    "phenotypes": [
+      "Phenotype resulting from under expression: Biparental complete hydatidiform mole, Beckwith-Wiedemann Syndrome, Multi-locus imprinting disorder",
+      "Affected tissue: all"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PYPAF3",
+        "NOD12",
+        "PAN7",
+        "CLR19.4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:22947",
+      "gene_name": "NLR family pyrin domain containing 7",
+      "omim_gene": [
+        "609661"
+      ],
+      "alias_name": [
+        "nucleotide-binding oligomerization domain, leucine rich repeat and pyrin domain containing 7"
+      ],
+      "gene_symbol": "NLRP7",
+      "hgnc_symbol": "NLRP7",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:55434877-55477680",
+            "ensembl_id": "ENSG00000167634"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:54923509-54966312",
+            "ensembl_id": "ENSG00000167634"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-12-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "NLRP7",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "16462743",
+      "19246479",
+      "31201414",
+      "29574422",
+      "28916717"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Imprinting GeCIP Subdomain"
+    ],
+    "phenotypes": [
+      "Phenotype resulting from under expression: Biparental complete hydatidiform mole",
+      "Affected tissue: all (incompatible with life)",
+      "Multi Locus Imprinting Disturbance",
+      "hydatidiform mole, recurrent, 1 MONDO:0009273"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": null,
+      "hgnc_id": "HGNC:20449",
+      "gene_name": "peptidyl arginine deiminase 6",
+      "omim_gene": [
+        "610363"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PADI6",
+      "hgnc_symbol": "PADI6",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:17698691-17728195",
+            "ensembl_id": "ENSG00000256049"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:17372196-17401699",
+            "ensembl_id": "ENSG00000276747"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-05-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "PADI6",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "32928291",
+      "33221824",
+      "27545678"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Preimplantation embryonic lethality 2 OMIM:617234",
+      "preimplantation embryonic lethality 2 MONDO:0014978",
+      "Beckwith-Wiedemann syndrome",
+      "Multi Locus Imprinting Disturbance"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ZAC",
+        "LOT1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9046",
+      "gene_name": "PLAG1 like zinc finger 1",
+      "omim_gene": [
+        "603044"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PLAGL1",
+      "hgnc_symbol": "PLAGL1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:144261437-144385735",
+            "ensembl_id": "ENSG00000118495"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:143940300-144064599",
+            "ensembl_id": "ENSG00000118495"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-02-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "PLAGL1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "16928428",
+      "7719335",
+      "8842729",
+      "11935319",
+      "17084362",
+      "10655556",
+      "30794780",
+      "http://igc.otago.ac.nz/home.html"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "{Diabetes mellitus, transient neonatal 1}\t, OMIM:601410"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, maternally imprinted (paternal allele expressed)",
+    "tags": [],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10808",
+      "gene_name": "sarcoglycan epsilon",
+      "omim_gene": [
+        "604149"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SGCE",
+      "hgnc_symbol": "SGCE",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:94214542-94285521",
+            "ensembl_id": "ENSG00000127990"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:94585230-94656209",
+            "ensembl_id": "ENSG00000127990"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-01-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "SGCE",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "30794780",
+      "PMID: 25209853",
+      "23365103",
+      "23237735",
+      "http://igc.otago.ac.nz/home.html"
+    ],
+    "evidence": [
+      "Literature",
+      "Expert Review Green",
+      "Imprinting GeCIP Subdomain"
+    ],
+    "phenotypes": [
+      "Phenotype resulting from under expression: upper body myoclonus, dystonia",
+      "Affected tissue: brain"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, maternally imprinted (paternal allele expressed)",
+    "tags": [],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SMN",
+        "SM-D",
+        "HCERN3",
+        "SNRNP-N",
+        "SNURF-SNRPN",
+        "RT-LI"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11164",
+      "gene_name": "small nuclear ribonucleoprotein polypeptide N",
+      "omim_gene": [
+        "182279"
+      ],
+      "alias_name": [
+        "tissue-specific splicing protein",
+        "SM protein N",
+        "small nuclear ribonucleoprotein N"
+      ],
+      "gene_symbol": "SNRPN",
+      "hgnc_symbol": "SNRPN",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:25068794-25223870",
+            "ensembl_id": "ENSG00000128739"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:24823637-24978723",
+            "ensembl_id": "ENSG00000128739"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-08-24"
+    },
+    "entity_type": "gene",
+    "entity_name": "SNRPN",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "29437285",
+      "34200226",
+      "34099539",
+      "30794780",
+      "http://igc.otago.ac.nz/home.html"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Prader-Willi syndrome, OMIM:176270"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, maternally imprinted (paternal allele expressed)",
+    "tags": [],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "AS",
+        "ANCR",
+        "E6-AP",
+        "FLJ26981"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12496",
+      "gene_name": "ubiquitin protein ligase E3A",
+      "omim_gene": [
+        "601623"
+      ],
+      "alias_name": [
+        "Angelman syndrome"
+      ],
+      "gene_symbol": "UBE3A",
+      "hgnc_symbol": "UBE3A",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:25582381-25684128",
+            "ensembl_id": "ENSG00000114062"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:25333728-25439056",
+            "ensembl_id": "ENSG00000114062"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-10-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "UBE3A",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21974935",
+      "18500341]",
+      "2309780",
+      "PMID: 9887341",
+      "30794780",
+      "12545427",
+      "[7795645",
+      "8988171",
+      "http://igc.otago.ac.nz/home.html",
+      "8988172"
+    ],
+    "evidence": [
+      "Literature",
+      "Expert Review Green",
+      "Imprinting GeCIP Subdomain"
+    ],
+    "phenotypes": [
+      "Phenotype resulting from under expression: Angelman Syndrome",
+      "Affected tissue: brain"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, paternally imprinted (maternal allele expressed)",
+    "tags": [],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ZNF698",
+        "bA145L22",
+        "bA145L22.2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18791",
+      "gene_name": "ZFP57 zinc finger protein",
+      "omim_gene": [
+        "612192"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ZFP57",
+      "hgnc_symbol": "ZFP57",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:29640169-29648887",
+            "ensembl_id": "ENSG00000204644"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:29672392-29681110",
+            "ensembl_id": "ENSG00000204644"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-07-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "ZFP57",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18622393",
+      "23150280",
+      "25848000"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Imprinting GeCIP Subdomain"
+    ],
+    "phenotypes": [
+      "Diabetes mellitus, transient neonatal 1 OMIM:601410",
+      "diabetes mellitus, transient neonatal, 1MONDO:0011073",
+      "IUGR",
+      "Multi Locus Imprinting Disturbance"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 227,
+      "hash_id": "590b12638f6203169828a560",
+      "name": "Genomic imprinting",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.150",
+      "version_created": "2024-07-01T09:35:59.973354Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 230,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Research",
+          "slug": "research",
+          "description": "This is a gene panel used for research."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

@@ -1,0 +1,174 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "CARMA2",
+        "BIMP2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16446",
+      "gene_name": "caspase recruitment domain family member 14",
+      "omim_gene": [
+        "607211"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CARD14",
+      "hgnc_symbol": "CARD14",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:78143791-78183130",
+            "ensembl_id": "ENSG00000141527"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:80169992-80209331",
+            "ensembl_id": "ENSG00000141527"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-09-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "CARD14",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "26203641",
+      "23648549",
+      "22521418",
+      "22703878",
+      "23067081",
+      "29704870",
+      "29689250"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Psoriasis 2, OMIM:602723",
+      "Pityriasis rubra pilaris, OMIM:173200"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 132,
+      "hash_id": "5616435a22c1fc212900fbd1",
+      "name": "Generalised pustular psoriasis",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Autoimmune skin disorders",
+      "status": "public",
+      "version": "1.12",
+      "version_created": "2022-01-11T10:18:25.334802Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 12,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FIL1",
+        "FIL1(DELTA)",
+        "FIL1D",
+        "IL1HY1",
+        "IL1RP3",
+        "IL1L1",
+        "IL-1F5",
+        "IL36RA",
+        "MGC29840"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15561",
+      "gene_name": "interleukin 36 receptor antagonist",
+      "omim_gene": [
+        "605507"
+      ],
+      "alias_name": [
+        "family of interleukin 1-delta",
+        "interleukin-1 receptor antagonist homolog 1",
+        "interleukin-1 HY1",
+        "IL-1 related protein 3"
+      ],
+      "gene_symbol": "IL36RN",
+      "hgnc_symbol": "IL36RN",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:113816215-113822959",
+            "ensembl_id": "ENSG00000136695"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:113058638-113065382",
+            "ensembl_id": "ENSG00000136695"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2011-06-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "IL36RN",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21839423",
+      "25458002",
+      "27388993"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Psoriasis 14, pustular, OMIM:614204"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [
+      "monogenic-polygenic"
+    ],
+    "panel": {
+      "id": 132,
+      "hash_id": "5616435a22c1fc212900fbd1",
+      "name": "Generalised pustular psoriasis",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Autoimmune skin disorders",
+      "status": "public",
+      "version": "1.12",
+      "version_created": "2022-01-11T10:18:25.334802Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 12,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

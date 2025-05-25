@@ -1,0 +1,2057 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "ACTSA"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:130",
+      "gene_name": "actin, alpha 2, smooth muscle, aorta",
+      "omim_gene": [
+        "102620"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ACTA2",
+      "hgnc_symbol": "ACTA2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:90694831-90751147",
+            "ensembl_id": "ENSG00000107796"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:88935074-88991339",
+            "ensembl_id": "ENSG00000107796"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-12-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "ACTA2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20734336",
+      "29300374",
+      "33729000"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Multisystemic smooth muscle dysfunction syndrome, OMIM:613834"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ACTSG"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:145",
+      "gene_name": "actin, gamma 2, smooth muscle, enteric",
+      "omim_gene": [
+        "102545"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ACTG2",
+      "hgnc_symbol": "ACTG2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:74119441-74146992",
+            "ensembl_id": "ENSG00000163017"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:73892314-73919865",
+            "ensembl_id": "ENSG00000163017"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-12-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "ACTG2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24676022",
+      "24337657",
+      "33729000",
+      "31848803"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Megacystis-microcolon-intestinal hypoperistalsis syndrome 5, OMIM:619431",
+      "Visceral myopathy 1, OMIM:155310"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ET3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3178",
+      "gene_name": "endothelin 3",
+      "omim_gene": [
+        "131242"
+      ],
+      "alias_name": null,
+      "gene_symbol": "EDN3",
+      "hgnc_symbol": "EDN3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:57875482-57901047",
+            "ensembl_id": "ENSG00000124205"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:59300427-59325992",
+            "ensembl_id": "ENSG00000124205"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-09-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "EDN3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "19764030",
+      "20583152",
+      "20009762",
+      "23840513"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Waardenburg syndrome, type 4B, OMIM:613265",
+      "{Hirschsprung disease, susceptibility to, 4}, OMIM:613712"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [
+      "monogenic-polygenic"
+    ],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ETB"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3180",
+      "gene_name": "endothelin receptor type B",
+      "omim_gene": [
+        "131244"
+      ],
+      "alias_name": null,
+      "gene_symbol": "EDNRB",
+      "hgnc_symbol": "EDNRB",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "13:78469616-78493903",
+            "ensembl_id": "ENSG00000136160"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "13:77895481-77919768",
+            "ensembl_id": "ENSG00000136160"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-02-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "EDNRB",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "28543993",
+      "27370713",
+      "16618617",
+      "20009762",
+      "10528251",
+      "26923755",
+      "25852447"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Waardenburg syndrome, type 4A, OMIM:277580",
+      "{Hirschsprung disease, susceptibility to, 2}, OMIM:600155",
+      "?ABCD syndrome, OMIM:600501"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [
+      "monogenic-polygenic"
+    ],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HER3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3431",
+      "gene_name": "erb-b2 receptor tyrosine kinase 3",
+      "omim_gene": [
+        "190151"
+      ],
+      "alias_name": [
+        "human epidermal growth factor receptor 3"
+      ],
+      "gene_symbol": "ERBB3",
+      "hgnc_symbol": "ERBB3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:56473641-56497289",
+            "ensembl_id": "ENSG00000065361"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:56079857-56103505",
+            "ensembl_id": "ENSG00000065361"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1990-07-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "ERBB3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "33497358",
+      "33720042"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Visceral neuropathy, familial, 1, autosomal recessive, OMIM:243180"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ABP-280"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3754",
+      "gene_name": "filamin A",
+      "omim_gene": [
+        "300017"
+      ],
+      "alias_name": [
+        "actin binding protein 280",
+        "alpha filamin"
+      ],
+      "gene_symbol": "FLNA",
+      "hgnc_symbol": "FLNA",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:153576892-153603006",
+            "ensembl_id": "ENSG00000196924"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:154348524-154374638",
+            "ensembl_id": "ENSG00000196924"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-03-18"
+    },
+    "entity_type": "gene",
+    "entity_name": "FLNA",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "17357080",
+      "20871226",
+      "23873601",
+      "26059841",
+      "31848803",
+      "33729000",
+      "35981053"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Congenital short bowel syndrome, OMIM:300048",
+      "Intestinal pseudoobstruction, neuronal, OMIM:300048"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CD171"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6470",
+      "gene_name": "L1 cell adhesion molecule",
+      "omim_gene": [
+        "308840"
+      ],
+      "alias_name": [
+        "neural cell adhesion molecule L1"
+      ],
+      "gene_symbol": "L1CAM",
+      "hgnc_symbol": "L1CAM",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:153126969-153174677",
+            "ensembl_id": "ENSG00000198910"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:153861514-153909223",
+            "ensembl_id": "ENSG00000198910"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-06-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "L1CAM",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "28543993",
+      "20860806",
+      "22344793",
+      "11857550",
+      "15148591",
+      "19641926",
+      "9279760"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Hydrocephalus with congenital idiopathic intestinal pseudoobstruction, OMIM:307000"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [
+      "monogenic-polygenic"
+    ],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6600",
+      "gene_name": "DNA ligase 3",
+      "omim_gene": [
+        "600940"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LIG3",
+      "hgnc_symbol": "LIG3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:33307513-33332083",
+            "ensembl_id": "ENSG00000005156"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:34980494-35009743",
+            "ensembl_id": "ENSG00000005156"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-05-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "LIG3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "33855352"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Mitochondrial DNA depletion syndrome 20 (MNGIE type), OMIM:619780"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "64kD",
+        "D1",
+        "1D"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6647",
+      "gene_name": "leiomodin 1",
+      "omim_gene": [
+        "602715"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LMOD1",
+      "hgnc_symbol": "LMOD1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:201865580-201915715",
+            "ensembl_id": "ENSG00000163431"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:201896452-201946588",
+            "ensembl_id": "ENSG00000163431"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-03-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "LMOD1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "28292896",
+      "35170814"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Megacystis-microcolon-intestinal hypoperistalsis syndrome 3, OMIM:619362"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SYM1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7224",
+      "gene_name": "MPV17, mitochondrial inner membrane protein",
+      "omim_gene": [
+        "137960"
+      ],
+      "alias_name": [
+        "glomerulosclerosis"
+      ],
+      "gene_symbol": "MPV17",
+      "hgnc_symbol": "MPV17",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:27532360-27548547",
+            "ensembl_id": "ENSG00000115204"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:27309492-27325680",
+            "ensembl_id": "ENSG00000115204"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-03-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "MPV17",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23385875",
+      "29282788",
+      "35750291"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Mitochondrial DNA depletion syndrome 6 (hepatocerebral type), OMIM:256810"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SMMHC",
+        "SMHC"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7569",
+      "gene_name": "myosin heavy chain 11",
+      "omim_gene": [
+        "160745"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MYH11",
+      "hgnc_symbol": "MYH11",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:15797029-15950890",
+            "ensembl_id": "ENSG00000133392"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:15703172-15857033",
+            "ensembl_id": "ENSG00000133392"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-09-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "MYH11",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25407000",
+      "29575632",
+      "31044419",
+      "31389005",
+      "31427716",
+      "31848803",
+      "31944481",
+      "33729000"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Megacystis-microcolon-intestinal hypoperistalsis syndrome 2, OMIM:619351",
+      "Visceral myopathy 2, OMIM:619350"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MYRL2",
+        "MLC2",
+        "LC20",
+        "MRLC1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15754",
+      "gene_name": "myosin light chain 9",
+      "omim_gene": [
+        "609905"
+      ],
+      "alias_name": [
+        "myosin regulatory light chain 2, smooth muscle isoform",
+        "myosin regulatory light chain 1"
+      ],
+      "gene_symbol": "MYL9",
+      "hgnc_symbol": "MYL9",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:35169887-35178228",
+            "ensembl_id": "ENSG00000101335"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:36541484-36551447",
+            "ensembl_id": "ENSG00000101335"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-09-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "MYL9",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27481187",
+      "31848803",
+      "33031641",
+      "33729000",
+      "29453416",
+      "32621347",
+      "33264186"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Megacystis-microcolon-intestinal hypoperistalsis syndrome 4, OMIM:619365"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MLCK",
+        "smMLCK",
+        "MYLK1",
+        "MLCK1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7590",
+      "gene_name": "myosin light chain kinase",
+      "omim_gene": [
+        "600922"
+      ],
+      "alias_name": [
+        "smooth muscle myosin light chain kinase"
+      ],
+      "gene_symbol": "MYLK",
+      "hgnc_symbol": "MYLK",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:123328896-123603178",
+            "ensembl_id": "ENSG00000065534"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:123610049-123884331",
+            "ensembl_id": "ENSG00000065534"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-07-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "MYLK",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "28602422",
+      "31848803",
+      "33729000"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Megacystis-microcolon-intestinal hypoperistalsis syndrome 1, OMIM:249210"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Phox2b",
+        "NBPhox"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9143",
+      "gene_name": "paired like homeobox 2b",
+      "omim_gene": [
+        "603851"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PHOX2B",
+      "hgnc_symbol": "PHOX2B",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:41746099-41750987",
+            "ensembl_id": "ENSG00000109132"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:41744082-41748970",
+            "ensembl_id": "ENSG00000109132"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-02-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "PHOX2B",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "30672101",
+      "29543228",
+      "12438263",
+      "12640453"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Central hypoventilation syndrome, congenital, 1, with or without Hirschsprung disease, OMIM:209880",
+      "central hypoventilation syndrome, congenital, MONDO:0800031",
+      "Neuroblastoma with Hirschsprung disease, OMIM:613013",
+      "neuroblastoma, susceptibility to, 2, MONDO:0700041"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [
+      "STR"
+    ],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "POLG1",
+        "POLGA"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9179",
+      "gene_name": "DNA polymerase gamma, catalytic subunit",
+      "omim_gene": [
+        "174763"
+      ],
+      "alias_name": null,
+      "gene_symbol": "POLG",
+      "hgnc_symbol": "POLG",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:89859534-89878092",
+            "ensembl_id": "ENSG00000140521"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:89305198-89334861",
+            "ensembl_id": "ENSG00000140521"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-02-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "POLG",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "12825077",
+      "19307547",
+      "21993618",
+      "23385875",
+      "31848803"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Mitochondrial DNA depletion syndrome 4B (MNGIE type), OMIM:613662"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PK1",
+        "PRK1",
+        "EGVEGF"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18454",
+      "gene_name": "prokineticin 1",
+      "omim_gene": [
+        "606233"
+      ],
+      "alias_name": [
+        "black mamba toxin-related protein",
+        "mambakine"
+      ],
+      "gene_symbol": "PROK1",
+      "hgnc_symbol": "PROK1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:110993822-110999976",
+            "ensembl_id": "ENSG00000143125"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:110451200-110457354",
+            "ensembl_id": "ENSG00000143125"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-07-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "PROK1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21858136"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Hirschsprung disease, MONDO:0018309"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [
+      "gene-checked"
+    ],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PKR1",
+        "ZAQ",
+        "GPR73a"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4524",
+      "gene_name": "prokineticin receptor 1",
+      "omim_gene": [
+        "607122"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PROKR1",
+      "hgnc_symbol": "PROKR1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:68870721-68882708",
+            "ensembl_id": "ENSG00000169618"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:68643589-68658247",
+            "ensembl_id": "ENSG00000169618"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-02-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "PROKR1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21858136"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Hirschsprung disease, MONDO:0018309"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [
+      "gene-checked"
+    ],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GPR73b",
+        "PKR2",
+        "GPRg2",
+        "dJ680N4.3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15836",
+      "gene_name": "prokineticin receptor 2",
+      "omim_gene": [
+        "607123"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PROKR2",
+      "hgnc_symbol": "PROKR2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:5282317-5297378",
+            "ensembl_id": "ENSG00000101292"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:5302040-5314369",
+            "ensembl_id": "ENSG00000101292"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-02-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "PROKR2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21858136"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Hirschsprung disease, MONDO:0018309"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PTC",
+        "CDHF12",
+        "RET51",
+        "CDHR16"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9967",
+      "gene_name": "ret proto-oncogene",
+      "omim_gene": [
+        "164761"
+      ],
+      "alias_name": [
+        "cadherin-related family member 16",
+        "RET receptor tyrosine kinase",
+        "rearranged during transfection"
+      ],
+      "gene_symbol": "RET",
+      "hgnc_symbol": "RET",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:43572475-43625799",
+            "ensembl_id": "ENSG00000165731"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:43077027-43130351",
+            "ensembl_id": "ENSG00000165731"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1990-07-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "RET",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21960833",
+      "31848803",
+      "34092334",
+      "36521661"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "{Hirschsprung disease, susceptibility to, 1}, 142623",
+      "{Hirschsprung disease, protection against}, 142623"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NY-BR-85"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25088",
+      "gene_name": "shugoshin 1",
+      "omim_gene": [
+        "609168"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SGO1",
+      "hgnc_symbol": "SGO1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:20202085-20227784",
+            "ensembl_id": "ENSG00000129810"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:20160593-20186292",
+            "ensembl_id": "ENSG00000129810"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2016-03-18"
+    },
+    "entity_type": "gene",
+    "entity_name": "SGO1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25282101",
+      "31848803"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Chronic atrial and intestinal dysrhythmia, OMIM:616201"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DOM",
+        "WS4",
+        "WS2E"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11190",
+      "gene_name": "SRY-box 10",
+      "omim_gene": [
+        "602229"
+      ],
+      "alias_name": [
+        "dominant megacolon, mouse, human homolog of"
+      ],
+      "gene_symbol": "SOX10",
+      "hgnc_symbol": "SOX10",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:38366693-38383429",
+            "ensembl_id": "ENSG00000100146"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:37970686-37987422",
+            "ensembl_id": "ENSG00000100146"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-01-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "SOX10",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "12189494",
+      "29570554",
+      "31848803"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "PCWH syndrome, OMIM:609136",
+      "Waardenburg syndrome, type 4C, OMIM:613266"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1140"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:19750",
+      "gene_name": "tetratricopeptide repeat domain 7A",
+      "omim_gene": [
+        "609332"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TTC7A",
+      "hgnc_symbol": "TTC7A",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:47143296-47303276",
+            "ensembl_id": "ENSG00000068724"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:46916157-47076137",
+            "ensembl_id": "ENSG00000068724"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-06-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "TTC7A",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "31787977",
+      "34975848",
+      "34985046",
+      "35627206"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Gastrointestinal defects and immunodeficiency syndrome, OMIM:243150"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3148",
+      "gene_name": "thymidine phosphorylase",
+      "omim_gene": [
+        "131222"
+      ],
+      "alias_name": [
+        "gliostatin"
+      ],
+      "gene_symbol": "TYMP",
+      "hgnc_symbol": "TYMP",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:50964181-50968485",
+            "ensembl_id": "ENSG00000025708"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:50525752-50530056",
+            "ensembl_id": "ENSG00000025708"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2008-01-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "TYMP",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "31848803",
+      "32898308",
+      "33825174"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Mitochondrial DNA depletion syndrome 1 (MNGIE type), OMIM:603041"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0569",
+        "SIP-1",
+        "SIP1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:14881",
+      "gene_name": "zinc finger E-box binding homeobox 2",
+      "omim_gene": [
+        "605802"
+      ],
+      "alias_name": [
+        "SMAD interacting protein 1"
+      ],
+      "gene_symbol": "ZEB2",
+      "hgnc_symbol": "ZEB2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:145141648-145282147",
+            "ensembl_id": "ENSG00000169554"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:144364364-144524583",
+            "ensembl_id": "ENSG00000169554"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-02-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "ZEB2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11279515"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Mowat-Wilson syndrome, OMIM:235730"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 1217,
+      "hash_id": null,
+      "name": "Paediatric pseudo-obstruction syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.1",
+      "version_created": "2025-04-30T16:51:22.836754Z",
+      "relevant_disorders": [
+        "R438"
+      ],
+      "stats": {
+        "number_of_genes": 55,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

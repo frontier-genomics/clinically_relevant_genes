@@ -1,0 +1,2499 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "KALIG-1",
+        "WFDC19"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6211",
+      "gene_name": "anosmin 1",
+      "omim_gene": [
+        "300836"
+      ],
+      "alias_name": [
+        "anosmin-1",
+        "WAP four-disulfide core domain 19",
+        "Adhesion molecule-like, X-linked",
+        "Kallmann syndrome interval gene 1"
+      ],
+      "gene_symbol": "ANOS1",
+      "hgnc_symbol": "ANOS1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:8496915-8700227",
+            "ensembl_id": "ENSG00000011201"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:8528874-8732186",
+            "ensembl_id": "ENSG00000011201"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2015-04-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "ANOS1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25328414",
+      "23410897",
+      "20530987",
+      "26278626",
+      "25328414",
+      "23410897",
+      "20530987",
+      "26278626"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "Other",
+      "",
+      "Radboud University Medical Center, Nijmegen",
+      "OMIM"
+    ],
+    "phenotypes": [
+      "Hypogonadotropic hypogonadism 1 with or without anosmia (Kallmann syndrome 1)\t308700"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1416",
+        "FLJ20357",
+        "FLJ20361"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20626",
+      "gene_name": "chromodomain helicase DNA binding protein 7",
+      "omim_gene": [
+        "608892"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CHD7",
+      "hgnc_symbol": "CHD7",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:61591337-61779465",
+            "ensembl_id": "ENSG00000171316"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:60678778-60868028",
+            "ensembl_id": "ENSG00000171316"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "CHD7",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory",
+      "UKGTN",
+      "OMIM"
+    ],
+    "phenotypes": [
+      "Hypogonadotropic hypogonadism 5 with or without anosmia,612370",
+      "CHARGE syndrome, 214800",
+      "Scoliosis, idiopathic 3, 608765"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2555",
+      "gene_name": "cullin 4B",
+      "omim_gene": [
+        "300304"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CUL4B",
+      "hgnc_symbol": "CUL4B",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:119658464-119709649",
+            "ensembl_id": "ENSG00000158290"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:120524609-120575794",
+            "ensembl_id": "ENSG00000158290"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-10-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "CUL4B",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24898194",
+      "17236139",
+      "25385192"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Mental retardation, X-linked, syndromic 15 (Cabezas type), 300354",
+      "XLMR with Short Stature, Small Testes, Muscle Wasting, and Tremor panel"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ13096"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25784",
+      "gene_name": "DDB1 and CUL4 associated factor 17",
+      "omim_gene": [
+        "612515"
+      ],
+      "alias_name": [
+        "Woodhouse-Sakati syndrome"
+      ],
+      "gene_symbol": "DCAF17",
+      "hgnc_symbol": "DCAF17",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:172290727-172341562",
+            "ensembl_id": "ENSG00000115827"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:171434217-171485052",
+            "ensembl_id": "ENSG00000115827"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2009-07-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "DCAF17",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20507343"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Woodhouse-Sakati syndrome\t241080"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:22788",
+      "gene_name": "FEZ family zinc finger 1",
+      "omim_gene": [
+        "613301"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FEZF1",
+      "hgnc_symbol": "FEZF1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:121941448-121950745",
+            "ensembl_id": "ENSG00000128610"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:122301394-122310691",
+            "ensembl_id": "ENSG00000128610"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-08-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "FEZF1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25192046"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "OMIM"
+    ],
+    "phenotypes": [
+      "Hypogonadotropic hypogonadism 22, with or without anosmia, 616030"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "AIGF"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3686",
+      "gene_name": "fibroblast growth factor 8",
+      "omim_gene": [
+        "600483"
+      ],
+      "alias_name": [
+        "androgen-induced growth factor"
+      ],
+      "gene_symbol": "FGF8",
+      "hgnc_symbol": "FGF8",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:103529899-103535854",
+            "ensembl_id": "ENSG00000107831"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:101770130-101780369",
+            "ensembl_id": "ENSG00000107831"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-08-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "FGF8",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18596921"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory",
+      "OMIM"
+    ],
+    "phenotypes": [
+      "Hypogonadotropic hypogonadism 6 with or without anosmia, 612702",
+      "Endocrine Disorders including conditions such as hypogonadotropic hypogonadism (with or without anosmia): Sequencing Panel (Emory)"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "CEK",
+        "FLG",
+        "BFGFR",
+        "N-SAM",
+        "CD331"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3688",
+      "gene_name": "fibroblast growth factor receptor 1",
+      "omim_gene": [
+        "136350"
+      ],
+      "alias_name": [
+        "Pfeiffer syndrome"
+      ],
+      "gene_symbol": "FGFR1",
+      "hgnc_symbol": "FGFR1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:38268656-38326352",
+            "ensembl_id": "ENSG00000077782"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:38411138-38468834",
+            "ensembl_id": "ENSG00000077782"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-02-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "FGFR1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "17235395",
+      "12627230"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory",
+      "UKGTN",
+      "OMIM"
+    ],
+    "phenotypes": [
+      "Hypogonadotropic hypogonadism 2 with or without anosmia, 147950",
+      "Beare-Stevenson Cutis Gyrata Syndrome, 123790",
+      "Crouzon Syndrome, 123500",
+      "Pfeiffer Syndrome, 101600",
+      "Endocrine Disorders including conditions such as hypogonadotropic hypogonadism (with or without anosmia): Sequencing Panel (Emory)",
+      "Pfeiffer syndrome, 101600",
+      "Jackson-Weiss syndrome, 123150",
+      "Osteoglophonic dysplasia, 166250",
+      "Trigonocephaly 1, 190440",
+      "Hartsfield syndrome, 615465",
+      "Nonsyndromic Trigonocephaly"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "monogenic-polygenic"
+    ],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3964",
+      "gene_name": "follicle stimulating hormone beta subunit",
+      "omim_gene": [
+        "136530"
+      ],
+      "alias_name": [
+        "follitropin, beta chain"
+      ],
+      "gene_symbol": "FSHB",
+      "hgnc_symbol": "FSHB",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:30252563-30256808",
+            "ensembl_id": "ENSG00000131808"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:30231016-30235261",
+            "ensembl_id": "ENSG00000131808"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "FSHB",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "9806482",
+      "20488225",
+      "12161499"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "OMIM"
+    ],
+    "phenotypes": [
+      "Hypogonadotropic hypogonadism 24 without anosmia  229070",
+      "Isolated Follicle-Stimulating Hormone Deficiency"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "THP2",
+        "HPE9",
+        "THP1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4318",
+      "gene_name": "GLI family zinc finger 2",
+      "omim_gene": [
+        "165230"
+      ],
+      "alias_name": [
+        "tax-responsive element-2 holding protein",
+        "tax helper protein 1",
+        "tax helper protein 2"
+      ],
+      "gene_symbol": "GLI2",
+      "hgnc_symbol": "GLI2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:121493199-121750229",
+            "ensembl_id": "ENSG00000074047"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:120735623-120992653",
+            "ensembl_id": "ENSG00000074047"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-05-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "GLI2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "15994174",
+      "20685856"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      ""
+    ],
+    "phenotypes": [
+      "Culler-Jones syndrome, (includes hypogonadotropic hypogonadism) 615849",
+      "Holoprosencephaly-9, 610829"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4419",
+      "gene_name": "gonadotropin releasing hormone 1",
+      "omim_gene": [
+        "152760"
+      ],
+      "alias_name": [
+        "progonadoliberin-1"
+      ],
+      "gene_symbol": "GNRH1",
+      "hgnc_symbol": "GNRH1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:25276776-25282170",
+            "ensembl_id": "ENSG00000147437"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:25419260-25424654",
+            "ensembl_id": "ENSG00000147437"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-12-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "GNRH1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26595427",
+      "23936060",
+      "22724017"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory",
+      "OMIM"
+    ],
+    "phenotypes": [
+      "Hypogonadotropic hypogonadism 12 with or without anosmia  614841",
+      "Endocrine Disorders including conditions such as hypogonadotropic hypogonadism (with or without anosmia): Sequencing Panel",
+      "Isolated GnRH Deficiency"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "LHRHR"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4421",
+      "gene_name": "gonadotropin releasing hormone receptor",
+      "omim_gene": [
+        "138850"
+      ],
+      "alias_name": null,
+      "gene_symbol": "GNRHR",
+      "hgnc_symbol": "GNRHR",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:68605046-68620078",
+            "ensembl_id": "ENSG00000109163"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:67739328-67754360",
+            "ensembl_id": "ENSG00000109163"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-01-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "GNRHR",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "9425890"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory",
+      "OMIM"
+    ],
+    "phenotypes": [
+      "Hypogonadotropic hypogonadism 7 without anosmia,  146110",
+      "Endocrine Disorders including conditions such as hypogonadotropic hypogonadism (with or without anosmia): Sequencing Panel",
+      "Isolated GnRH Deficiency"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "LEAP-1",
+        "HEPC",
+        "HFE2B",
+        "LEAP1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15598",
+      "gene_name": "hepcidin antimicrobial peptide",
+      "omim_gene": [
+        "606464"
+      ],
+      "alias_name": null,
+      "gene_symbol": "HAMP",
+      "hgnc_symbol": "HAMP",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:35771619-35776046",
+            "ensembl_id": "ENSG00000105697"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:35280716-35285143",
+            "ensembl_id": "ENSG00000105697"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-05-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "HAMP",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Hemochromatosis, type 2B 613313"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HLA-H"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4886",
+      "gene_name": "hemochromatosis",
+      "omim_gene": [
+        "613609"
+      ],
+      "alias_name": [
+        "high Fe"
+      ],
+      "gene_symbol": "HFE",
+      "hgnc_symbol": "HFE",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:26087509-26098571",
+            "ensembl_id": "ENSG00000010704"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:26087281-26098343",
+            "ensembl_id": "ENSG00000010704"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "HFE",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Hemochromatosis, OMIM:235200"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SEF",
+        "IL17RLM",
+        "FLJ35755",
+        "IL-17RD"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17616",
+      "gene_name": "interleukin 17 receptor D",
+      "omim_gene": [
+        "606807"
+      ],
+      "alias_name": null,
+      "gene_symbol": "IL17RD",
+      "hgnc_symbol": "IL17RD",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:57124010-57204334",
+            "ensembl_id": "ENSG00000144730"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:57089982-57170306",
+            "ensembl_id": "ENSG00000144730"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-07-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "IL17RD",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23643382"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "Radboud University Medical Center, Nijmegen",
+      "Other"
+    ],
+    "phenotypes": [
+      "Hypogonadotropic hypogonadism 18 with or without anosmia\t615267"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "monogenic-polygenic"
+    ],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HOT7T175",
+        "AXOR12"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4510",
+      "gene_name": "KISS1 receptor",
+      "omim_gene": [
+        "604161"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KISS1R",
+      "hgnc_symbol": "KISS1R",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:917287-921015",
+            "ensembl_id": "ENSG00000116014"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:917287-921015",
+            "ensembl_id": "ENSG00000116014"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-02-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "KISS1R",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "12944565",
+      "17164310",
+      "14573733",
+      "18772143",
+      "23643382"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "Other"
+    ],
+    "phenotypes": [
+      "Hypogonadotropic hypogonadism 8 with or without anosmia, OMIM:614837",
+      "?Precocious puberty, central, 1, OMIM:176400"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "monogenic-polygenic"
+    ],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15527",
+      "gene_name": "klotho beta",
+      "omim_gene": [
+        "611135"
+      ],
+      "alias_name": [
+        "b-Klotho"
+      ],
+      "gene_symbol": "KLB",
+      "hgnc_symbol": "KLB",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:39408473-39453156",
+            "ensembl_id": "ENSG00000134962"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:39406853-39451536",
+            "ensembl_id": "ENSG00000134962"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-10-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "KLB",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "28754744"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Congenital hypogonadotropic hypogonadism"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "LSH-B",
+        "CGB4",
+        "hLHB"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6584",
+      "gene_name": "luteinizing hormone beta polypeptide",
+      "omim_gene": [
+        "152780"
+      ],
+      "alias_name": [
+        "lutropin, beta chain",
+        "interstitial cell stimulating hormone, beta chain",
+        "luteinizing hormone beta subunit"
+      ],
+      "gene_symbol": "LHB",
+      "hgnc_symbol": "LHB",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:49519237-49520338",
+            "ensembl_id": "ENSG00000104826"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:49015980-49017081",
+            "ensembl_id": "ENSG00000104826"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "LHB",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "OMIM"
+    ],
+    "phenotypes": [
+      "Hypogonadotropic hypogonadism 23 with or without anosmia, 228300"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Gsh4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:21734",
+      "gene_name": "LIM homeobox 4",
+      "omim_gene": [
+        "602146"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LHX4",
+      "hgnc_symbol": "LHX4",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:180199421-180249380",
+            "ensembl_id": "ENSG00000121454"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:180230286-180278982",
+            "ensembl_id": "ENSG00000121454"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-07-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "LHX4",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Takagi, M. ESPE Abstracts (2015) 84 P-1-120, Hormone Research in Paediatrics Volume 82 Supplement 1"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Pituitary hormone deficiency, combined, 4, 262700"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DAX1",
+        "AHCH"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7960",
+      "gene_name": "nuclear receptor subfamily 0 group B member 1",
+      "omim_gene": [
+        "300473"
+      ],
+      "alias_name": null,
+      "gene_symbol": "NR0B1",
+      "hgnc_symbol": "NR0B1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:30322323-30327715",
+            "ensembl_id": "ENSG00000169297"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:30304206-30309598",
+            "ensembl_id": "ENSG00000169297"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "NR0B1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23295288",
+      "15884018",
+      "10341858",
+      "18202527",
+      "10210708"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory",
+      "UKGTN",
+      "OMIM"
+    ],
+    "phenotypes": [
+      "Adrenal hypoplasia, congenital, with hypogonadotropic hypogonadism\t300200"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PK2",
+        "BV8",
+        "MIT1",
+        "KAL4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18455",
+      "gene_name": "prokineticin 2",
+      "omim_gene": [
+        "607002"
+      ],
+      "alias_name": [
+        "protein Bv8 homolog"
+      ],
+      "gene_symbol": "PROK2",
+      "hgnc_symbol": "PROK2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:71820807-71834357",
+            "ensembl_id": "ENSG00000163421"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:71771656-71785206",
+            "ensembl_id": "ENSG00000163421"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-07-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "PROK2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "17959774",
+      "17054399",
+      "18559922"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory",
+      "OMIM"
+    ],
+    "phenotypes": [
+      "Hypogonadotropic hypogonadism 4 with or without anosmia,  610628",
+      "Endocrine Disorders including conditions such as hypogonadotropic hypogonadism (with or without anosmia): Sequencing Panel"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "monogenic-polygenic"
+    ],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GPR73b",
+        "PKR2",
+        "GPRg2",
+        "dJ680N4.3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15836",
+      "gene_name": "prokineticin receptor 2",
+      "omim_gene": [
+        "607123"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PROKR2",
+      "hgnc_symbol": "PROKR2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:5282317-5297378",
+            "ensembl_id": "ENSG00000101292"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:5302040-5314369",
+            "ensembl_id": "ENSG00000101292"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-02-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "PROKR2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "17054399"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory",
+      "OMIM"
+    ],
+    "phenotypes": [
+      "Hypogonadotropic hypogonadism 3 with or without anosmia, 244200",
+      "Endocrine Disorders including conditions such as hypogonadotropic hypogonadism (with or without anosmia): Sequencing Panel (Emory)",
+      "Kallmann Syndrome"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "monogenic-polygenic"
+    ],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9455",
+      "gene_name": "PROP paired-like homeobox 1",
+      "omim_gene": [
+        "601538"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PROP1",
+      "hgnc_symbol": "PROP1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:177419236-177423243",
+            "ensembl_id": "ENSG00000175325"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:177992235-177996242",
+            "ensembl_id": "ENSG00000175325"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-02-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "PROP1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Emory Genetics Laboratory",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Pituitary hormone deficiency, combined, 2, 262600",
+      "Proportionate Short Stature/Small for Gestational Age",
+      "Combined Pituitary Hormone Deficiency, Recessive"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ENT3",
+        "FLJ11160"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:23096",
+      "gene_name": "solute carrier family 29 member 3",
+      "omim_gene": [
+        "612373"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SLC29A3",
+      "hgnc_symbol": "SLC29A3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:73079015-73123142",
+            "ensembl_id": "ENSG00000198246"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:71319258-71363385",
+            "ensembl_id": "ENSG00000198246"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-10-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLC29A3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26074390",
+      "20619369",
+      "18940313",
+      "16650224",
+      "22989030"
+    ],
+    "evidence": [
+      "Emory Genetics Laboratory",
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Histiocytosis-lymphadenopathy plus syndrome, OMIM:602782"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MTP1",
+        "IREG1",
+        "FPN1",
+        "HFE4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10909",
+      "gene_name": "solute carrier family 40 member 1",
+      "omim_gene": [
+        "604653"
+      ],
+      "alias_name": [
+        "ferroportin 1"
+      ],
+      "gene_symbol": "SLC40A1",
+      "hgnc_symbol": "SLC40A1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:190425305-190448484",
+            "ensembl_id": "ENSG00000138449"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:189560579-189583758",
+            "ensembl_id": "ENSG00000138449"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-06-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLC40A1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Hemochromatosis, type 4 606069"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DOM",
+        "WS4",
+        "WS2E"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11190",
+      "gene_name": "SRY-box 10",
+      "omim_gene": [
+        "602229"
+      ],
+      "alias_name": [
+        "dominant megacolon, mouse, human homolog of"
+      ],
+      "gene_symbol": "SOX10",
+      "hgnc_symbol": "SOX10",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:38366693-38383429",
+            "ensembl_id": "ENSG00000100146"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:37970686-37987422",
+            "ensembl_id": "ENSG00000100146"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-01-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "SOX10",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23643381"
+    ],
+    "evidence": [
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Expert Review Green",
+      "Literature",
+      "Other"
+    ],
+    "phenotypes": [
+      "Waardenburg syndrome, type 4C\t613266"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11195",
+      "gene_name": "SRY-box 2",
+      "omim_gene": [
+        "184429"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SOX2",
+      "hgnc_symbol": "SOX2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:181429714-181432221",
+            "ensembl_id": "ENSG00000181449"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:181711924-181714436",
+            "ensembl_id": "ENSG00000181449"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-11-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "SOX2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "12612584",
+      "16932809",
+      "21326281"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Other",
+      "Expert list",
+      "Emory Genetics Laboratory",
+      "UKGTN",
+      ""
+    ],
+    "phenotypes": [
+      "Microphthalmia syndromic type 3, Optic nerve hypoplasia and abnormalities of the central nervous system, 206900"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ZNEUROK1",
+        "NKB"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11521",
+      "gene_name": "tachykinin 3",
+      "omim_gene": [
+        "162330"
+      ],
+      "alias_name": [
+        "preprotachykinin-B"
+      ],
+      "gene_symbol": "TAC3",
+      "hgnc_symbol": "TAC3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:57403784-57422667",
+            "ensembl_id": "ENSG00000166863"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:57010000-57028883",
+            "ensembl_id": "ENSG00000166863"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "TAC3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "19079066",
+      "20332248"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory",
+      "OMIM"
+    ],
+    "phenotypes": [
+      "Hypogonadotropic hypogonadism 10 with or without anosmia  614839",
+      "Endocrine Disorders including conditions such as hypogonadotropic hypogonadism (with or without anosmia): Sequencing Panel"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NK3R"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11528",
+      "gene_name": "tachykinin receptor 3",
+      "omim_gene": [
+        "162332"
+      ],
+      "alias_name": [
+        "neurokinin beta receptor"
+      ],
+      "gene_symbol": "TACR3",
+      "hgnc_symbol": "TACR3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:104507188-104640973",
+            "ensembl_id": "ENSG00000169836"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:103586031-103719816",
+            "ensembl_id": "ENSG00000169836"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-11-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "TACR3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20332248",
+      "19079066"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory",
+      "OMIM"
+    ],
+    "phenotypes": [
+      "Hypogonadotropic hypogonadism 11 with or without anosmia, 614840",
+      "Endocrine Disorders including conditions such as hypogonadotropic hypogonadism (with or without anosmia): Sequencing Panel (Emory)",
+      "Isolated GnRH Deficiency"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HFE3",
+        "TFRC2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11762",
+      "gene_name": "transferrin receptor 2",
+      "omim_gene": [
+        "604720"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TFR2",
+      "hgnc_symbol": "TFR2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:100218039-100240402",
+            "ensembl_id": "ENSG00000106327"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:100620416-100642779",
+            "ensembl_id": "ENSG00000106327"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-06-03"
+    },
+    "entity_type": "gene",
+    "entity_name": "TFR2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Hemochromatosis, type 3 604250"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1351",
+        "FLJ10506",
+        "WDR15",
+        "HH14",
+        "DR11",
+        "SRI1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:13831",
+      "gene_name": "WD repeat domain 11",
+      "omim_gene": [
+        "606417"
+      ],
+      "alias_name": [
+        "sensitization to ricin complex subunit 1"
+      ],
+      "gene_symbol": "WDR11",
+      "hgnc_symbol": "WDR11",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:122610687-122669036",
+            "ensembl_id": "ENSG00000120008"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:120851175-120909524",
+            "ensembl_id": "ENSG00000120008"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2010-01-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "WDR11",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21856375",
+      "20887964",
+      "25064402"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "Radboud University Medical Center, Nijmegen",
+      "OMIM"
+    ],
+    "phenotypes": [
+      "Hypogonadotropic hypogonadism 14 with or without anosmia, 614858"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 92,
+      "hash_id": "573b204d8f62030defb98057",
+      "name": "Hypogonadotropic hypogonadism",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Hypothalamic and pituitary disorders",
+      "status": "public",
+      "version": "1.41",
+      "version_created": "2024-01-24T12:19:10.319057Z",
+      "relevant_disorders": [
+        "Kallmann syndrome",
+        "Kallmann syndrom",
+        "Idiopathic hypogonadotropic hypogonadism"
+      ],
+      "stats": {
+        "number_of_genes": 47,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

@@ -1,0 +1,81 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "parafibromin",
+        "FIHP"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16783",
+      "gene_name": "cell division cycle 73",
+      "omim_gene": [
+        "607393"
+      ],
+      "alias_name": [
+        "Paf1/RNA polymerase II complex component"
+      ],
+      "gene_symbol": "CDC73",
+      "hgnc_symbol": "CDC73",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:193091147-193223031",
+            "ensembl_id": "ENSG00000134371"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:193122017-193253901",
+            "ensembl_id": "ENSG00000134371"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-07-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "CDC73",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS"
+    ],
+    "phenotypes": [],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 1348,
+      "hash_id": null,
+      "name": "Inherited parathyroid cancer",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.1",
+      "version_created": "2023-09-14T13:36:47.256878Z",
+      "relevant_disorders": [
+        "R226"
+      ],
+      "stats": {
+        "number_of_genes": 1,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

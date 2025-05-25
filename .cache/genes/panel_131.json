@@ -1,0 +1,6886 @@
+[
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:467",
+      "gene_name": "Alport syndrome, mental retardation, midface hypoplasia and elliptocytosis chromosomal region gene 1",
+      "omim_gene": [
+        "300195"
+      ],
+      "alias_name": null,
+      "gene_symbol": "AMMECR1",
+      "hgnc_symbol": "AMMECR1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:109437414-109683461",
+            "ensembl_id": "ENSG00000101935"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:110194186-110440233",
+            "ensembl_id": "ENSG00000101935"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "AMMECR1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "29193635",
+      "28089922",
+      "27811305"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Short stature",
+      "Midface hypoplasia, hearing impairment, elliptocytosis, and nephrocalcinosis, 300990"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "LZ16",
+        "T13"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:21316",
+      "gene_name": "ankyrin repeat domain 11",
+      "omim_gene": [
+        "611192"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ANKRD11",
+      "hgnc_symbol": "ANKRD11",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:89334038-89556969",
+            "ensembl_id": "ENSG00000167522"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:89267627-89490561",
+            "ensembl_id": "ENSG00000167522"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-01-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "ANKRD11",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21782149"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "KBG syndrome",
+      "148050"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BS",
+        "RECQL3",
+        "RECQ2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1058",
+      "gene_name": "Bloom syndrome RecQ like helicase",
+      "omim_gene": [
+        "604610"
+      ],
+      "alias_name": null,
+      "gene_symbol": "BLM",
+      "hgnc_symbol": "BLM",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:91260558-91358859",
+            "ensembl_id": "ENSG00000197299"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:90717327-90816165",
+            "ensembl_id": "ENSG00000197299"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-11-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "BLM",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Bloom syndrome, OMIM:210900"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BRAF1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1097",
+      "gene_name": "B-Raf proto-oncogene, serine/threonine kinase",
+      "omim_gene": [
+        "164757"
+      ],
+      "alias_name": null,
+      "gene_symbol": "BRAF",
+      "hgnc_symbol": "BRAF",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:140419127-140624564",
+            "ensembl_id": "ENSG00000157764"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:140719327-140924764",
+            "ensembl_id": "ENSG00000157764"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-07-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "BRAF",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "16825433, 16474404"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Cardiofaciocutaneous syndrome"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "RNF55",
+        "c-Cbl"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1541",
+      "gene_name": "Cbl proto-oncogene",
+      "omim_gene": [
+        "165360"
+      ],
+      "alias_name": [
+        "oncogene CBL2"
+      ],
+      "gene_symbol": "CBL",
+      "hgnc_symbol": "CBL",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:119076752-119178859",
+            "ensembl_id": "ENSG00000110395"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:119206276-119313926",
+            "ensembl_id": "ENSG00000110395"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-06-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "CBL",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Other - please provide details in the comments",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "NOONAN SYNDROME-LIKE DISORDER WITH OR WITHOUT JUVENILE MEYLOMONOCYTIC LEUKEMIA"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DKFZp564K0322",
+        "3M3",
+        "PPP1R20"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25367",
+      "gene_name": "coiled-coil domain containing 8",
+      "omim_gene": [
+        "614145"
+      ],
+      "alias_name": [
+        "protein phosphatase 1, regulatory subunit 20"
+      ],
+      "gene_symbol": "CCDC8",
+      "hgnc_symbol": "CCDC8",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:46913629-46916841",
+            "ensembl_id": "ENSG00000169515"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:46410372-46413584",
+            "ensembl_id": "ENSG00000169515"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-02-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "CCDC8",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21737058"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "3-M syndrome 3, 614205"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1744",
+      "gene_name": "cell division cycle 6",
+      "omim_gene": [
+        "602627"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CDC6",
+      "hgnc_symbol": "CDC6",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:38443885-38459171",
+            "ensembl_id": "ENSG00000094804"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:40287633-40304657",
+            "ensembl_id": "ENSG00000094804"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-08-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "CDC6",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21358632"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Meier-Gorlin syndrome 5, OMIM:613805",
+      "patellar hypoplasia/aplasia, microtia, meier-gorlin syndrome, mammary hypoplasia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "P57",
+        "KIP2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1786",
+      "gene_name": "cyclin dependent kinase inhibitor 1C",
+      "omim_gene": [
+        "600856"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CDKN1C",
+      "hgnc_symbol": "CDKN1C",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:2904443-2907111",
+            "ensembl_id": "ENSG00000129757"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:2883213-2885881",
+            "ensembl_id": "ENSG00000129757"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-09-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "CDKN1C",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Intrauterine Growth Retardation, Metaphyseal Dysplasia, Adrenal Hypoplasia Congenita, and Genital Anomalies"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, paternally imprinted (maternal allele expressed)",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DUP",
+        "RIS2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:24576",
+      "gene_name": "chromatin licensing and DNA replication factor 1",
+      "omim_gene": [
+        "605525"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CDT1",
+      "hgnc_symbol": "CDT1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:88869621-88875666",
+            "ensembl_id": "ENSG00000167513"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:88803213-88809258",
+            "ensembl_id": "ENSG00000167513"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-05-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "CDT1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21358632"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Meier-Gorlin syndrome 4, OMIM:613804",
+      "micrognathia, microtia, patellar hypoplasia/aplasia, mammary hypoplasia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CPAP",
+        "BM032",
+        "LAP",
+        "LIP1",
+        "Sas-4",
+        "SASS4",
+        "SCKL4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17272",
+      "gene_name": "centromere protein J",
+      "omim_gene": [
+        "609279"
+      ],
+      "alias_name": [
+        "centrosomal P4.1-associated protein"
+      ],
+      "gene_symbol": "CENPJ",
+      "hgnc_symbol": "CENPJ",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "13:25457171-25497018",
+            "ensembl_id": "ENSG00000151849"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "13:24882284-24922889",
+            "ensembl_id": "ENSG00000151849"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-02-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "CENPJ",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20522431"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "seckel syndrome"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "new-gene-name"
+    ],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1416",
+        "FLJ20357",
+        "FLJ20361"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20626",
+      "gene_name": "chromodomain helicase DNA binding protein 7",
+      "omim_gene": [
+        "608892"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CHD7",
+      "hgnc_symbol": "CHD7",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:61591337-61779465",
+            "ensembl_id": "ENSG00000171316"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:60678778-60868028",
+            "ensembl_id": "ENSG00000171316"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "CHD7",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "16400610"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "CHARGE syndrome - ocular coloboma, choanal atresia, cranial nerve defects, distinctive external and inner ear abnormalities, hearing loss, cardiovascular malformations, urogenital anomalies, and growth retardation",
+      "CHARGE syndrome, 214800"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "RTS",
+        "CBP",
+        "KAT3A"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2348",
+      "gene_name": "CREB binding protein",
+      "omim_gene": [
+        "600140"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CREBBP",
+      "hgnc_symbol": "CREBBP",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:3775055-3930727",
+            "ensembl_id": "ENSG00000005339"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:3725054-3880726",
+            "ensembl_id": "ENSG00000005339"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-01-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "CREBBP",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Rubenstein Taybi"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HSPC139"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:14312",
+      "gene_name": "CXXC repeat containing interactor of PDZ3 domain",
+      "omim_gene": [
+        "604594"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CRIPT",
+      "hgnc_symbol": "CRIPT",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:46843555-46852881",
+            "ensembl_id": "ENSG00000119878"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:46616416-46625742",
+            "ensembl_id": "ENSG00000119878"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "CRIPT",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "PMC3912419"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "frontal bossing, high forehead, sparse hair and eyebrows, telecanthus, mild proptosis (staring look), upturned nostrils, and hypoplastic terminal phalanges with brachydactyly"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "dJ20C7.5"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:21024",
+      "gene_name": "cullin 7",
+      "omim_gene": [
+        "609577"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CUL7",
+      "hgnc_symbol": "CUL7",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:43005355-43021683",
+            "ensembl_id": "ENSG00000044090"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:43037617-43053945",
+            "ensembl_id": "ENSG00000044090"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-03-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "CUL7",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "3-M syndrome 1, 273750"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2860",
+      "gene_name": "7-dehydrocholesterol reductase",
+      "omim_gene": [
+        "602858"
+      ],
+      "alias_name": null,
+      "gene_symbol": "DHCR7",
+      "hgnc_symbol": "DHCR7",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:71139239-71163914",
+            "ensembl_id": "ENSG00000172893"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:71428193-71452868",
+            "ensembl_id": "ENSG00000172893"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-04-27"
+    },
+    "entity_type": "gene",
+    "entity_name": "DHCR7",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Smith Lemli Opitz"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "p300",
+        "KAT3B"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3373",
+      "gene_name": "E1A binding protein p300",
+      "omim_gene": [
+        "602700"
+      ],
+      "alias_name": [
+        "histone acetyltransferase p300"
+      ],
+      "gene_symbol": "EP300",
+      "hgnc_symbol": "EP300",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:41487790-41576081",
+            "ensembl_id": "ENSG00000100393"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:41091786-41180079",
+            "ensembl_id": "ENSG00000100393"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-07-31"
+    },
+    "entity_type": "gene",
+    "entity_name": "EP300",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Rubenstein Taybi"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CSB",
+        "RAD26",
+        "ARMD5"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3438",
+      "gene_name": "ERCC excision repair 6, chromatin remodeling factor",
+      "omim_gene": [
+        "609413"
+      ],
+      "alias_name": [
+        "Cockayne syndrome B protein"
+      ],
+      "gene_symbol": "ERCC6",
+      "hgnc_symbol": "ERCC6",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:50663414-50747584",
+            "ensembl_id": "ENSG00000225830"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:49455368-49539538",
+            "ensembl_id": "ENSG00000225830"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-06-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "ERCC6",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Cockayne syndrome, type B, 133540"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CSA"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3439",
+      "gene_name": "ERCC excision repair 8, CSA ubiquitin ligase complex subunit",
+      "omim_gene": [
+        "609412"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ERCC8",
+      "hgnc_symbol": "ERCC8",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:60169658-60240900",
+            "ensembl_id": "ENSG00000049167"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:60873831-60945073",
+            "ensembl_id": "ENSG00000049167"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-02-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "ERCC8",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "cockayne"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FAA",
+        "FA-H",
+        "FAH"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3582",
+      "gene_name": "Fanconi anemia complementation group A",
+      "omim_gene": [
+        "607139"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FANCA",
+      "hgnc_symbol": "FANCA",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:89803957-89883065",
+            "ensembl_id": "ENSG00000187741"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:89737549-89816657",
+            "ensembl_id": "ENSG00000187741"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-12-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "FANCA",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "16493006"
+    ],
+    "evidence": [
+      "Expert review",
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "pre- and postnatal growth retardation",
+      "malformations of the kidneys, heart, and skeleton (absent or abnormal thumbs and radii)",
+      "a typical facial appearance with small head, eyes, and mouth",
+      "hearing loss",
+      "hypogonadism and reduced fertility",
+      "cutaneous abnormalities (hyper- or hypopigmentation and cafe-au-lait spots)",
+      "bone marrow failure",
+      "and susceptibility to cancer, predominantly acute myeloid leukemia.",
+      "Fanconi Anemia",
+      "Fanconi anemia, complementation group A, 227650",
+      "Fanconi anemia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FAB",
+        "FLJ34064",
+        "FAAP95"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3583",
+      "gene_name": "Fanconi anemia complementation group B",
+      "omim_gene": [
+        "300515"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FANCB",
+      "hgnc_symbol": "FANCB",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:14861529-14891191",
+            "ensembl_id": "ENSG00000181544"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:14843407-14873069",
+            "ensembl_id": "ENSG00000181544"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-08-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "FANCB",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert review"
+    ],
+    "phenotypes": [
+      "Fanconi anemia",
+      "Fanconi anemia, complementation group B, 300514",
+      "Fanconi Anemia, X-Linked",
+      "VACTERL Association with Hydrocephalus"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FAC",
+        "FA3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3584",
+      "gene_name": "Fanconi anemia complementation group C",
+      "omim_gene": [
+        "613899"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FANCC",
+      "hgnc_symbol": "FANCC",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:97861336-98079991",
+            "ensembl_id": "ENSG00000158169"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:95099054-95426796",
+            "ensembl_id": "ENSG00000158169"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-11-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "FANCC",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "16493006"
+    ],
+    "evidence": [
+      "Expert review",
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "pre- and postnatal growth retardation",
+      "malformations of the kidneys, heart, and skeleton (absent or abnormal thumbs and radii)",
+      "a typical facial appearance with small head, eyes, and mouth",
+      "hearing loss",
+      "hypogonadism and reduced fertility",
+      "cutaneous abnormalities (hyper- or hypopigmentation and cafe-au-lait spots)",
+      "bone marrow failure",
+      "and susceptibility to cancer, predominantly acute myeloid leukemia.",
+      "Fanconi Anemia",
+      "Fanconi anemia, complementation group C, 227645",
+      "Fanconi anemia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FAD",
+        "FA-D2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3585",
+      "gene_name": "Fanconi anemia complementation group D2",
+      "omim_gene": [
+        "613984"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FANCD2",
+      "hgnc_symbol": "FANCD2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:10068098-10143614",
+            "ensembl_id": "ENSG00000144554"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:10026414-10101930",
+            "ensembl_id": "ENSG00000144554"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-10-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "FANCD2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert review"
+    ],
+    "phenotypes": [
+      "Fanconi Anemia",
+      "Fanconi anemia, complementation group D2, 227646",
+      "Fanconi anemia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FAE"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3586",
+      "gene_name": "Fanconi anemia complementation group E",
+      "omim_gene": [
+        "613976"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FANCE",
+      "hgnc_symbol": "FANCE",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:35420138-35434880",
+            "ensembl_id": "ENSG00000112039"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:35452361-35467103",
+            "ensembl_id": "ENSG00000112039"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1996-04-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "FANCE",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert review"
+    ],
+    "phenotypes": [
+      "Fanconi Anemia",
+      "Fanconi anemia, complementation group E, 600901",
+      "Fanconi anemia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FAF"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3587",
+      "gene_name": "Fanconi anemia complementation group F",
+      "omim_gene": [
+        "613897"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FANCF",
+      "hgnc_symbol": "FANCF",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:22644079-22647387",
+            "ensembl_id": "ENSG00000183161"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:22622519-22626787",
+            "ensembl_id": "ENSG00000183161"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-08-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "FANCF",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert review"
+    ],
+    "phenotypes": [
+      "Fanconi Anemia",
+      "Fanconi anemia, complementation group F, 603467",
+      "Fanconi anemia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FAG"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3588",
+      "gene_name": "Fanconi anemia complementation group G",
+      "omim_gene": [
+        "602956"
+      ],
+      "alias_name": [
+        "DNA repair protein XRCC9",
+        "X-ray repair, complementing defective, in Chinese hamster, 9",
+        "X-ray repair complementing defective repair in Chinese hamster cells 9"
+      ],
+      "gene_symbol": "FANCG",
+      "hgnc_symbol": "FANCG",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:35073832-35080013",
+            "ensembl_id": "ENSG00000221829"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:35073835-35080016",
+            "ensembl_id": "ENSG00000221829"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-08-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "FANCG",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "16493006"
+    ],
+    "evidence": [
+      "Expert Review",
+      "Expert review",
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "pre- and postnatal growth retardation",
+      "malformations of the kidneys, heart, and skeleton (absent or abnormal thumbs and radii)",
+      "a typical facial appearance with small head, eyes, and mouth",
+      "hearing loss",
+      "hypogonadism and reduced fertility",
+      "cutaneous abnormalities (hyper- or hypopigmentation and cafe-au-lait spots)",
+      "bone marrow failure",
+      "and susceptibility to cancer, predominantly acute myeloid leukemia.",
+      "Fanconi Anemia",
+      "Fanconi anemia, complementation group G, 614082",
+      "Fanconi anemia",
+      "Fanconi anemia complementation group G"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ10719"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25568",
+      "gene_name": "Fanconi anemia complementation group I",
+      "omim_gene": [
+        "611360"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FANCI",
+      "hgnc_symbol": "FANCI",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:89787180-89860492",
+            "ensembl_id": "ENSG00000140525"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:89243949-89317261",
+            "ensembl_id": "ENSG00000140525"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-05-03"
+    },
+    "entity_type": "gene",
+    "entity_name": "FANCI",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert review"
+    ],
+    "phenotypes": [
+      "Fanconi Anemia",
+      "Fanconi anemia, complementation group I, 609053",
+      "Fanconi anemia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ10335",
+        "FAAP43",
+        "Pog"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20748",
+      "gene_name": "Fanconi anemia complementation group L",
+      "omim_gene": [
+        "608111"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FANCL",
+      "hgnc_symbol": "FANCL",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:58386378-58468507",
+            "ensembl_id": "ENSG00000115392"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:58159243-58241372",
+            "ensembl_id": "ENSG00000115392"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-10-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "FANCL",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert review"
+    ],
+    "phenotypes": [
+      "Fanconi Anemia",
+      "Fanconi anemia, complementation group L, 614083",
+      "Fanconi anemia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ZFYVE3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3663",
+      "gene_name": "FYVE, RhoGEF and PH domain containing 1",
+      "omim_gene": [
+        "300546"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FGD1",
+      "hgnc_symbol": "FGD1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:54471887-54522599",
+            "ensembl_id": "ENSG00000102302"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:54445454-54496166",
+            "ensembl_id": "ENSG00000102302"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "FGD1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Aarskog"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "AIGF"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3686",
+      "gene_name": "fibroblast growth factor 8",
+      "omim_gene": [
+        "600483"
+      ],
+      "alias_name": [
+        "androgen-induced growth factor"
+      ],
+      "gene_symbol": "FGF8",
+      "hgnc_symbol": "FGF8",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:103529899-103535854",
+            "ensembl_id": "ENSG00000107831"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:101770130-101780369",
+            "ensembl_id": "ENSG00000107831"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-08-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "FGF8",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22319038"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "hypopituitarism, absent corpus callosum, Holoprosencephaly, Moebius syndrome, craniofacial defects, high arched palate, maxillary hypoplasia, microcepahly, spastic diplegia"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "CEK",
+        "FLG",
+        "BFGFR",
+        "N-SAM",
+        "CD331"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3688",
+      "gene_name": "fibroblast growth factor receptor 1",
+      "omim_gene": [
+        "136350"
+      ],
+      "alias_name": [
+        "Pfeiffer syndrome"
+      ],
+      "gene_symbol": "FGFR1",
+      "hgnc_symbol": "FGFR1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:38268656-38326352",
+            "ensembl_id": "ENSG00000077782"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:38411138-38468834",
+            "ensembl_id": "ENSG00000077782"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-02-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "FGFR1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22319038"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GH-N",
+        "GHN",
+        "GH",
+        "hGH-N"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4261",
+      "gene_name": "growth hormone 1",
+      "omim_gene": [
+        "139250"
+      ],
+      "alias_name": [
+        "pituitary growth hormone",
+        "somatotropin"
+      ],
+      "gene_symbol": "GH1",
+      "hgnc_symbol": "GH1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:61994560-61996179",
+            "ensembl_id": "ENSG00000259384"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:63917200-63918838",
+            "ensembl_id": "ENSG00000259384"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "GH1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Growth hormone deficiency"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GHBP"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4263",
+      "gene_name": "growth hormone receptor",
+      "omim_gene": [
+        "600946"
+      ],
+      "alias_name": [
+        "growth hormone binding protein"
+      ],
+      "gene_symbol": "GHR",
+      "hgnc_symbol": "GHR",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:42423879-42721979",
+            "ensembl_id": "ENSG00000112964"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:42423777-42721878",
+            "ensembl_id": "ENSG00000112964"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-06-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "GHR",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Laron syndrome"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4266",
+      "gene_name": "growth hormone releasing hormone receptor",
+      "omim_gene": [
+        "139191"
+      ],
+      "alias_name": null,
+      "gene_symbol": "GHRHR",
+      "hgnc_symbol": "GHRHR",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:30978284-31032869",
+            "ensembl_id": "ENSG00000106128"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:30938669-30993254",
+            "ensembl_id": "ENSG00000106128"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "GHRHR",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Growth hormone deficiency"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "THP2",
+        "HPE9",
+        "THP1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4318",
+      "gene_name": "GLI family zinc finger 2",
+      "omim_gene": [
+        "165230"
+      ],
+      "alias_name": [
+        "tax-responsive element-2 holding protein",
+        "tax helper protein 1",
+        "tax helper protein 2"
+      ],
+      "gene_symbol": "GLI2",
+      "hgnc_symbol": "GLI2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:121493199-121750229",
+            "ensembl_id": "ENSG00000074047"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:120735623-120992653",
+            "ensembl_id": "ENSG00000074047"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-05-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "GLI2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Holoprosencephaly, hypopituitarism"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PAP-A",
+        "PAPA",
+        "PAPA1",
+        "PAPB",
+        "ACLS",
+        "PPDIV"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4319",
+      "gene_name": "GLI family zinc finger 3",
+      "omim_gene": [
+        "165240"
+      ],
+      "alias_name": [
+        "zinc finger protein GLI3",
+        "oncogene GLI3",
+        "DNA-binding protein"
+      ],
+      "gene_symbol": "GLI3",
+      "hgnc_symbol": "GLI3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:42000548-42277469",
+            "ensembl_id": "ENSG00000106571"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:41960950-42237870",
+            "ensembl_id": "ENSG00000106571"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-05-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "GLI3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "9054938"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Pallister-Hall syndrome"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "RPD3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:13315",
+      "gene_name": "histone deacetylase 8",
+      "omim_gene": [
+        "300269"
+      ],
+      "alias_name": null,
+      "gene_symbol": "HDAC8",
+      "hgnc_symbol": "HDAC8",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:71549366-71792953",
+            "ensembl_id": "ENSG00000147099"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:72329516-72573103",
+            "ensembl_id": "ENSG00000147099"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-09-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "HDAC8",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Cornelia De Lange"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "RPX",
+        "ANF"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4877",
+      "gene_name": "HESX homeobox 1",
+      "omim_gene": [
+        "601802"
+      ],
+      "alias_name": null,
+      "gene_symbol": "HESX1",
+      "hgnc_symbol": "HESX1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:57231944-57260549",
+            "ensembl_id": "ENSG00000163666"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:57197843-57226521",
+            "ensembl_id": "ENSG00000163666"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-11-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "HESX1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Growth hormone deficiency with pituitary anomalies, OMIM:182230",
+      "Pituitary hormone deficiency, combined, 5, OMIM:182230",
+      "Septooptic dysplasia, OMIM:182230"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:5173",
+      "gene_name": "HRas proto-oncogene, GTPase",
+      "omim_gene": [
+        "190020"
+      ],
+      "alias_name": null,
+      "gene_symbol": "HRAS",
+      "hgnc_symbol": "HRAS",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:532242-537287",
+            "ensembl_id": "ENSG00000174775"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:532242-537287",
+            "ensembl_id": "ENSG00000174775"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "HRAS",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "16170316"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Costello syndrome"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "IGF1A",
+        "IGFI",
+        "IGF-I"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:5464",
+      "gene_name": "insulin like growth factor 1",
+      "omim_gene": [
+        "147440"
+      ],
+      "alias_name": [
+        "somatomedin C"
+      ],
+      "gene_symbol": "IGF1",
+      "hgnc_symbol": "IGF1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:102789645-102874423",
+            "ensembl_id": "ENSG00000017427"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:102395867-102480645",
+            "ensembl_id": "ENSG00000017427"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "IGF1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Insulin-like growth factor I deficiency, OMIM:608747"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "JTK13",
+        "CD221",
+        "IGFIR",
+        "MGC18216",
+        "IGFR"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:5465",
+      "gene_name": "insulin like growth factor 1 receptor",
+      "omim_gene": [
+        "147370"
+      ],
+      "alias_name": null,
+      "gene_symbol": "IGF1R",
+      "hgnc_symbol": "IGF1R",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:99192200-99507759",
+            "ensembl_id": "ENSG00000140443"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:98648971-98964530",
+            "ensembl_id": "ENSG00000140443"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1988-07-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "IGF1R",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Insulin-like growth factor I, resistance to, OMIM:270450"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ALS"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:5468",
+      "gene_name": "insulin like growth factor binding protein acid labile subunit",
+      "omim_gene": [
+        "601489"
+      ],
+      "alias_name": null,
+      "gene_symbol": "IGFALS",
+      "hgnc_symbol": "IGFALS",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:1840414-1844972",
+            "ensembl_id": "ENSG00000099769"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:1790413-1794971",
+            "ensembl_id": "ENSG00000099769"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-11-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "IGFALS",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "14762184"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Acid-labile subunit, deficiency of, OMIM:615961",
+      "Short stature",
+      "Delayed puberty",
+      "Very low IGF-I levels"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CD220"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6091",
+      "gene_name": "insulin receptor",
+      "omim_gene": [
+        "147670"
+      ],
+      "alias_name": null,
+      "gene_symbol": "INSR",
+      "hgnc_symbol": "INSR",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:7112266-7294045",
+            "ensembl_id": "ENSG00000171105"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:7112255-7294034",
+            "ensembl_id": "ENSG00000171105"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "INSR",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Leprechaunism"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DKFZP727C091",
+        "MSL1v1",
+        "CENP-36",
+        "NSL1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:24565",
+      "gene_name": "KAT8 regulatory NSL complex subunit 1",
+      "omim_gene": [
+        "612452"
+      ],
+      "alias_name": [
+        "centromere protein 36"
+      ],
+      "gene_symbol": "KANSL1",
+      "hgnc_symbol": "KANSL1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:44107282-44302733",
+            "ensembl_id": "ENSG00000120071"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:46029916-46225389",
+            "ensembl_id": "ENSG00000120071"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2012-02-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "KANSL1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "22544363",
+      "26306646"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Koolen-De Vries syndrome, OMIM:610443",
+      "Facial features",
+      "Delayed psychomotor development",
+      "Intellectual disability"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12637",
+      "gene_name": "lysine demethylase 6A",
+      "omim_gene": [
+        "300128"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KDM6A",
+      "hgnc_symbol": "KDM6A",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:44732757-44971847",
+            "ensembl_id": "ENSG00000147050"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:44873177-45112602",
+            "ensembl_id": "ENSG00000147050"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2009-04-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "KDM6A",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Kabuki"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ALR",
+        "MLL4",
+        "CAGL114"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7133",
+      "gene_name": "lysine methyltransferase 2D",
+      "omim_gene": [
+        "602113"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KMT2D",
+      "hgnc_symbol": "KMT2D",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:49412758-49453557",
+            "ensembl_id": "ENSG00000167548"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:49018975-49059774",
+            "ensembl_id": "ENSG00000167548"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2013-05-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "KMT2D",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Kabuki syndrome 1, OMIM:147920"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KRAS1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6407",
+      "gene_name": "KRAS proto-oncogene, GTPase",
+      "omim_gene": [
+        "190070"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KRAS",
+      "hgnc_symbol": "KRAS",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:25357723-25403870",
+            "ensembl_id": "ENSG00000133703"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:25204789-25250936",
+            "ensembl_id": "ENSG00000133703"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-01-24"
+    },
+    "entity_type": "gene",
+    "entity_name": "KRAS",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Rasopathy"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6595",
+      "gene_name": "LIM homeobox 3",
+      "omim_gene": [
+        "600577"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LHX3",
+      "hgnc_symbol": "LHX3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:139088096-139096955",
+            "ensembl_id": "ENSG00000107187"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:136196250-136205109",
+            "ensembl_id": "ENSG00000107187"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-03-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "LHX3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "GH, TSH, LH, FSH, PRL deficiencies"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Gsh4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:21734",
+      "gene_name": "LIM homeobox 4",
+      "omim_gene": [
+        "602146"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LHX4",
+      "hgnc_symbol": "LHX4",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:180199421-180249380",
+            "ensembl_id": "ENSG00000121454"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:180230286-180278982",
+            "ensembl_id": "ENSG00000121454"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-07-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "LHX4",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11567216,  18073311"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "hypopituitarism"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6601",
+      "gene_name": "DNA ligase 4",
+      "omim_gene": [
+        "601837"
+      ],
+      "alias_name": [
+        "polydeoxyribonucleotide synthase [ATP] 4",
+        "polynucleotide ligase",
+        "sealase",
+        "DNA repair enzyme",
+        "DNA joinase"
+      ],
+      "gene_symbol": "LIG4",
+      "hgnc_symbol": "LIG4",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "13:108859787-108870716",
+            "ensembl_id": "ENSG00000174405"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "13:108207439-108218368",
+            "ensembl_id": "ENSG00000174405"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-08-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "LIG4",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11779494,  16088910,"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "LIG4 syndrome, OMIM:606593",
+      "microcephaly, growth retardation, immunodeficiency, developmental delay"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MEK1",
+        "MAPKK1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6840",
+      "gene_name": "mitogen-activated protein kinase kinase 1",
+      "omim_gene": [
+        "176872"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MAP2K1",
+      "hgnc_symbol": "MAP2K1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:66679155-66784650",
+            "ensembl_id": "ENSG00000169032"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:66386817-66492312",
+            "ensembl_id": "ENSG00000169032"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-11-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "MAP2K1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "16825433, 16439621"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Cardiofaciocutaneous syndrome"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MEK2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6842",
+      "gene_name": "mitogen-activated protein kinase kinase 2",
+      "omim_gene": [
+        "601263"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MAP2K2",
+      "hgnc_symbol": "MAP2K2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:4090319-4124126",
+            "ensembl_id": "ENSG00000126934"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:4090321-4124129",
+            "ensembl_id": "ENSG00000126934"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-11-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "MAP2K2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "16439621"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Cardiofaciocutaneous syndrome"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ATV",
+        "AT-V2",
+        "AT-V1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7652",
+      "gene_name": "nibrin",
+      "omim_gene": [
+        "602667"
+      ],
+      "alias_name": null,
+      "gene_symbol": "NBN",
+      "hgnc_symbol": "NBN",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:90945564-91015456",
+            "ensembl_id": "ENSG00000104320"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:89933336-90003228",
+            "ensembl_id": "ENSG00000104320"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-06-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "NBN",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Nijmegen breakage syndrome"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "IDN3",
+        "DKFZp434L1319",
+        "FLJ11203",
+        "FLJ12597",
+        "FLJ13354",
+        "FLJ13648",
+        "Scc2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:28862",
+      "gene_name": "NIPBL, cohesin loading factor",
+      "omim_gene": [
+        "608667"
+      ],
+      "alias_name": [
+        "sister chromatid cohesion 2 homolog (yeast)"
+      ],
+      "gene_symbol": "NIPBL",
+      "hgnc_symbol": "NIPBL",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:36876861-37066515",
+            "ensembl_id": "ENSG00000164190"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:36876759-37066413",
+            "ensembl_id": "ENSG00000164190"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-07-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "NIPBL",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Cornelia De Lange"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "N-ras"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7989",
+      "gene_name": "NRAS proto-oncogene, GTPase",
+      "omim_gene": [
+        "164790"
+      ],
+      "alias_name": null,
+      "gene_symbol": "NRAS",
+      "hgnc_symbol": "NRAS",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:115247090-115259515",
+            "ensembl_id": "ENSG00000213281"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:114704469-114716894",
+            "ensembl_id": "ENSG00000213281"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "NRAS",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Other - please provide details in the comments",
+    "publications": [
+      "Nat Genet. 42: 27-29, 2010"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "A restricted spectrum of NRAS mutations causes Noonan syndrome. (Nat Genet. 42: 27-29, 2010.)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0657"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:29092",
+      "gene_name": "obscurin like 1",
+      "omim_gene": [
+        "610991"
+      ],
+      "alias_name": null,
+      "gene_symbol": "OBSL1",
+      "hgnc_symbol": "OBSL1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:220415451-220436581",
+            "ensembl_id": "ENSG00000124006"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:219550729-219571859",
+            "ensembl_id": "ENSG00000124006"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-10-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "OBSL1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21737058"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "3-M syndrome 2, 612921"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HSORC1",
+        "PARC1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8487",
+      "gene_name": "origin recognition complex subunit 1",
+      "omim_gene": [
+        "601902"
+      ],
+      "alias_name": [
+        "origin recognition complex, subunit 1, S. cerevisiae, homolog-like",
+        "origin recognition complex 1",
+        "replication control protein 1"
+      ],
+      "gene_symbol": "ORC1",
+      "hgnc_symbol": "ORC1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:52838501-52870131",
+            "ensembl_id": "ENSG00000085840"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:52372829-52404459",
+            "ensembl_id": "ENSG00000085840"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2010-10-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "ORC1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21358632"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Meier-Gorlin syndrome 1, OMIM:224690",
+      "microtia, beaked nose, patellar aplasia/hypoplasia, mammary hypoplasia, micrognathia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HsORC4",
+        "Orc4p"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8490",
+      "gene_name": "origin recognition complex subunit 4",
+      "omim_gene": [
+        "603056"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ORC4",
+      "hgnc_symbol": "ORC4",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:148687968-148779147",
+            "ensembl_id": "ENSG00000115947"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:147930397-148021604",
+            "ensembl_id": "ENSG00000115947"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2010-10-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "ORC4",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21358632"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Meier-Gorlin syndrome 2, OMIM:613800",
+      "micrognathia, patellar aplasia/hypoplasia, microtia, mammary hypoplasia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17151",
+      "gene_name": "origin recognition complex subunit 6",
+      "omim_gene": [
+        "607213"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ORC6",
+      "hgnc_symbol": "ORC6",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:46723555-46732306",
+            "ensembl_id": "ENSG00000091651"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:46689643-46698394",
+            "ensembl_id": "ENSG00000091651"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2010-10-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "ORC6",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21358632"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Meier-Gorlin syndrome 3, OMIM:613803",
+      "micrognathia, patellar aplasia/hypoplasia, microtia, mammary hypoplasia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8522",
+      "gene_name": "orthodenticle homeobox 2",
+      "omim_gene": [
+        "600037"
+      ],
+      "alias_name": null,
+      "gene_symbol": "OTX2",
+      "hgnc_symbol": "OTX2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:57267425-57277197",
+            "ensembl_id": "ENSG00000165588"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:56799905-56810479",
+            "ensembl_id": "ENSG00000165588"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-02-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "OTX2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18728160"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Microcephaly, bilateral anopthalmia, developmental delay, cleft palate"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PAPPE",
+        "PAPP-A2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:14615",
+      "gene_name": "pappalysin 2",
+      "omim_gene": null,
+      "alias_name": null,
+      "gene_symbol": "PAPPA2",
+      "hgnc_symbol": "PAPPA2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:176432307-176814735",
+            "ensembl_id": "ENSG00000116183"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:176463171-176845605",
+            "ensembl_id": "ENSG00000116183"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-07-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "PAPPA2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26902202",
+      "33875846"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Proportionate Short Stature, High Circulating IGF-I, IGFBP-3, and ALS, Mild Microcephaly, thin Long Bones and Decreased Bone Mineral Density"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KEN",
+        "KIAA0402",
+        "PCN",
+        "PCNTB",
+        "SCKL4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16068",
+      "gene_name": "pericentrin",
+      "omim_gene": [
+        "605925"
+      ],
+      "alias_name": [
+        "kendrin",
+        "Seckel syndrome 4"
+      ],
+      "gene_symbol": "PCNT",
+      "hgnc_symbol": "PCNT",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "21:47744036-47865682",
+            "ensembl_id": "ENSG00000160299"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "21:46324122-46445769",
+            "ensembl_id": "ENSG00000160299"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-11-03"
+    },
+    "entity_type": "gene",
+    "entity_name": "PCNT",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18157127, 18174396"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Microcephalic osteodysplastic primordial dwarfism, type II, OMIM:210720"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GRB1",
+        "p85-ALPHA",
+        "p85"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8979",
+      "gene_name": "phosphoinositide-3-kinase regulatory subunit 1",
+      "omim_gene": [
+        "171833"
+      ],
+      "alias_name": [
+        "phosphoinositide-3-kinase regulatory subunit alpha"
+      ],
+      "gene_symbol": "PIK3R1",
+      "hgnc_symbol": "PIK3R1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:67511548-67597649",
+            "ensembl_id": "ENSG00000145675"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:68215720-68301821",
+            "ensembl_id": "ENSG00000145675"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-12-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "PIK3R1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "SHORT syndrome"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "IGDS",
+        "RS",
+        "Brx1",
+        "Otlx2",
+        "ARP1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9005",
+      "gene_name": "paired like homeodomain 2",
+      "omim_gene": [
+        "601542"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PITX2",
+      "hgnc_symbol": "PITX2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:111538579-111563279",
+            "ensembl_id": "ENSG00000164093"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:110617423-110642123",
+            "ensembl_id": "ENSG00000164093"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-10-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "PITX2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "AXENFELD-RIEGER SYNDROME"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NTE",
+        "sws",
+        "iPLA2delta",
+        "SPG39"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16268",
+      "gene_name": "patatin like phospholipase domain containing 6",
+      "omim_gene": [
+        "603197"
+      ],
+      "alias_name": [
+        "neuropathy target esterase"
+      ],
+      "gene_symbol": "PNPLA6",
+      "hgnc_symbol": "PNPLA6",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:7598890-7626650",
+            "ensembl_id": "ENSG00000032444"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:7534004-7561764",
+            "ensembl_id": "ENSG00000032444"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-07-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "PNPLA6",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25480986"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Oliver-Mcfarlane syndrome, Trichomegaly, GH deficiency, retinal dystrophy, hypogonadotrophic hypogonadism"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GHF-1",
+        "POU1F1a"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9210",
+      "gene_name": "POU class 1 homeobox 1",
+      "omim_gene": [
+        "173110"
+      ],
+      "alias_name": [
+        "growth hormone factor 1"
+      ],
+      "gene_symbol": "POU1F1",
+      "hgnc_symbol": "POU1F1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:87308554-87325737",
+            "ensembl_id": "ENSG00000064835"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:87259404-87276587",
+            "ensembl_id": "ENSG00000064835"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-01-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "POU1F1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Pituitary hormone deficiency, combined or isolated, 1, OMIM:613038",
+      "Variable degree of TSH deficiency"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GPR73b",
+        "PKR2",
+        "GPRg2",
+        "dJ680N4.3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15836",
+      "gene_name": "prokineticin receptor 2",
+      "omim_gene": [
+        "607123"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PROKR2",
+      "hgnc_symbol": "PROKR2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:5282317-5297378",
+            "ensembl_id": "ENSG00000101292"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:5302040-5314369",
+            "ensembl_id": "ENSG00000101292"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-02-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "PROKR2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22319038"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "hypopituitarism, Hypoplastic corpus callosum, normal or small anterior pituitary, Club foot, syrinx spinal cord, microcephaly, epilepsy"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9455",
+      "gene_name": "PROP paired-like homeobox 1",
+      "omim_gene": [
+        "601538"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PROP1",
+      "hgnc_symbol": "PROP1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:177419236-177423243",
+            "ensembl_id": "ENSG00000175325"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:177992235-177996242",
+            "ensembl_id": "ENSG00000175325"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-02-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "PROP1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Pituitary hormone deficiency, combined"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BPTP3",
+        "SH-PTP2",
+        "SHP-2",
+        "PTP2C",
+        "SHP2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9644",
+      "gene_name": "protein tyrosine phosphatase, non-receptor type 11",
+      "omim_gene": [
+        "176876"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PTPN11",
+      "hgnc_symbol": "PTPN11",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:112856155-112947717",
+            "ensembl_id": "ENSG00000179295"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:112418351-112509913",
+            "ensembl_id": "ENSG00000179295"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-03-03"
+    },
+    "entity_type": "gene",
+    "entity_name": "PTPN11",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Other - please provide details in the comments",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0078",
+        "hHR21",
+        "SCC1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9811",
+      "gene_name": "RAD21 cohesin complex component",
+      "omim_gene": [
+        "606462"
+      ],
+      "alias_name": [
+        "sister chromatid cohesion 1",
+        "kleisin"
+      ],
+      "gene_symbol": "RAD21",
+      "hgnc_symbol": "RAD21",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:117858174-117887105",
+            "ensembl_id": "ENSG00000164754"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:116845935-116874866",
+            "ensembl_id": "ENSG00000164754"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1996-06-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "RAD21",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Cornelia De Lange"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Raf-1",
+        "c-Raf",
+        "CRAF"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9829",
+      "gene_name": "Raf-1 proto-oncogene, serine/threonine kinase",
+      "omim_gene": [
+        "164760"
+      ],
+      "alias_name": [
+        "C-Raf proto-oncogene, serine/threonine kinase"
+      ],
+      "gene_symbol": "RAF1",
+      "hgnc_symbol": "RAF1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:12625100-12705725",
+            "ensembl_id": "ENSG00000132155"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:12583601-12664226",
+            "ensembl_id": "ENSG00000132155"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "RAF1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Rasopathy"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CtIP",
+        "RIM",
+        "COM1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9891",
+      "gene_name": "RB binding protein 8, endonuclease",
+      "omim_gene": [
+        "604124"
+      ],
+      "alias_name": [
+        "CTBP-interacting protein"
+      ],
+      "gene_symbol": "RBBP8",
+      "hgnc_symbol": "RBBP8",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "18:20378224-20606451",
+            "ensembl_id": "ENSG00000101773"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "18:22798261-23026488",
+            "ensembl_id": "ENSG00000101773"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-02-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "RBBP8",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24389050, 21998596"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "seckel syndrome but with proportionate head/height impairment, cafe au lair macules"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "RIBB",
+        "ROC1",
+        "MGC125864",
+        "MGC125865"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10023",
+      "gene_name": "Ras like without CAAX 1",
+      "omim_gene": [
+        "609591"
+      ],
+      "alias_name": [
+        "Ric-like, expressed in many tissues",
+        "GTP-binding protein Roc1"
+      ],
+      "gene_symbol": "RIT1",
+      "hgnc_symbol": "RIT1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:155867599-155881195",
+            "ensembl_id": "ENSG00000143622"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:155897808-155911404",
+            "ensembl_id": "ENSG00000143622"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-09-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "RIT1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Rasopathy"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1839",
+        "FLJ20008",
+        "RBM40",
+        "SNRNP65"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18666",
+      "gene_name": "RNA binding region (RNP1, RRM) containing 3",
+      "omim_gene": null,
+      "alias_name": [
+        "U11/U12 snRNP 65K"
+      ],
+      "gene_symbol": "RNPC3",
+      "hgnc_symbol": "RNPC3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:104068313-104097861",
+            "ensembl_id": "ENSG00000185946"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:103525691-103555239",
+            "ensembl_id": "ENSG00000185946"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-09-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "RNPC3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24480542",
+      "29866761",
+      "32462814",
+      "33650182"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Pituitary hormone deficiency, combined or isolated, 7, OMIM:618160"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "RNU4ATAC1"
+      ],
+      "biotype": "snRNA",
+      "hgnc_id": "HGNC:34016",
+      "gene_name": "RNA, U4atac small nuclear (U12-dependent splicing)",
+      "omim_gene": [
+        "601428"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RNU4ATAC",
+      "hgnc_symbol": "RNU4ATAC",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:122288457-122288583",
+            "ensembl_id": "ENSG00000264229"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:121530881-121531007",
+            "ensembl_id": "ENSG00000264229"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2008-03-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "RNU4ATAC",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21474760"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "MOPD I"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "locus-type-rna-small-nuclear"
+    ],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10257",
+      "gene_name": "receptor tyrosine kinase like orphan receptor 2",
+      "omim_gene": [
+        "602337"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ROR2",
+      "hgnc_symbol": "ROR2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:94325373-94712444",
+            "ensembl_id": "ENSG00000169071"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:91563091-91950162",
+            "ensembl_id": "ENSG00000169071"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-02-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "ROR2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Robinow syndrome, autosomal recessive, OMIM:268310"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NOV",
+        "QM",
+        "DXS648E",
+        "DXS648",
+        "FLJ23544",
+        "L10"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10298",
+      "gene_name": "ribosomal protein L10",
+      "omim_gene": [
+        "312173"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RPL10",
+      "hgnc_symbol": "RPL10",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:153618315-153637504",
+            "ensembl_id": "ENSG00000147403"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:154389955-154409168",
+            "ensembl_id": "ENSG00000147403"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-07-23"
+    },
+    "entity_type": "gene",
+    "entity_name": "RPL10",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25316788",
+      "25316788",
+      "25316788"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Mental retardation, X-linked, syndromic, 35\t300998"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "RSK",
+        "RSK2",
+        "HU-3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10432",
+      "gene_name": "ribosomal protein S6 kinase A3",
+      "omim_gene": [
+        "300075"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RPS6KA3",
+      "hgnc_symbol": "RPS6KA3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:20168029-20285523",
+            "ensembl_id": "ENSG00000177189"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:20149911-20267100",
+            "ensembl_id": "ENSG00000177189"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-07-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "RPS6KA3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Coffin Lowry"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA2004",
+        "FLJ20073"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1348",
+      "gene_name": "sterile alpha motif domain containing 9",
+      "omim_gene": [
+        "610456"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SAMD9",
+      "hgnc_symbol": "SAMD9",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:92728829-92747336",
+            "ensembl_id": "ENSG00000205413"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:93099513-93118023",
+            "ensembl_id": "ENSG00000205413"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-07-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "SAMD9",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Other - please provide details in the comments",
+    "publications": [
+      "27182967"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "MIRAGE syndrome, 617053"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [
+      "missense"
+    ],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0862",
+        "SOC2",
+        "SUR-8",
+        "SOC-2",
+        "SUR8"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15454",
+      "gene_name": "SHOC2, leucine rich repeat scaffold protein",
+      "omim_gene": [
+        "602775"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SHOC2",
+      "hgnc_symbol": "SHOC2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:112679301-112773425",
+            "ensembl_id": "ENSG00000108061"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:110919547-111013667",
+            "ensembl_id": "ENSG00000108061"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-03-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "SHOC2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Other - please provide details in the comments",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory",
+      "Other"
+    ],
+    "phenotypes": [
+      "Noonan with loss of anagen hair"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PHOG",
+        "GCFX",
+        "SS",
+        "SHOXY"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10853",
+      "gene_name": "short stature homeobox",
+      "omim_gene": [
+        "312865",
+        "400020"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SHOX",
+      "hgnc_symbol": "SHOX",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:585079-620146",
+            "ensembl_id": "ENSG00000185960"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:624344-659411",
+            "ensembl_id": "ENSG00000185960"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-06-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "SHOX",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Langer mesomelic dysplasia, OMIM:249700 (PR)",
+      "Leri-Weill dyschondrosteosis, OMIM:127300 (PD)",
+      "Short stature, idiopathic familial, OMIM:300582"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [
+      "Pseudoautosomal region 1"
+    ],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DXS423E",
+        "KIAA0178",
+        "SB1.8",
+        "Smcb"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11111",
+      "gene_name": "structural maintenance of chromosomes 1A",
+      "omim_gene": [
+        "300040"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SMC1A",
+      "hgnc_symbol": "SMC1A",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:53401070-53449677",
+            "ensembl_id": "ENSG00000072501"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:53374149-53422728",
+            "ensembl_id": "ENSG00000072501"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-07-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "SMC1A",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Cornelia de Lange syndrome 2, OMIM:300590",
+      "Cornelia de Lange syndrome 2, MONDO:0010370"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HCAP",
+        "BAM",
+        "SMC3L1",
+        "bamacan"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2468",
+      "gene_name": "structural maintenance of chromosomes 3",
+      "omim_gene": [
+        "606062"
+      ],
+      "alias_name": [
+        "bamacan proteoglycan"
+      ],
+      "gene_symbol": "SMC3",
+      "hgnc_symbol": "SMC3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:112327449-112364394",
+            "ensembl_id": "ENSG00000108055"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:110567691-110604636",
+            "ensembl_id": "ENSG00000108055"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-07-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "SMC3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Cornelia De Lange"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HGF",
+        "GF1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11187",
+      "gene_name": "SOS Ras/Rac guanine nucleotide exchange factor 1",
+      "omim_gene": [
+        "182530"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SOS1",
+      "hgnc_symbol": "SOS1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:39208537-39351486",
+            "ensembl_id": "ENSG00000115904"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:38981396-39124345",
+            "ensembl_id": "ENSG00000115904"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-10-27"
+    },
+    "entity_type": "gene",
+    "entity_name": "SOS1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Rasopathy"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11195",
+      "gene_name": "SRY-box 2",
+      "omim_gene": [
+        "184429"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SOX2",
+      "hgnc_symbol": "SOX2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:181429714-181432221",
+            "ensembl_id": "ENSG00000181449"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:181711924-181714436",
+            "ensembl_id": "ENSG00000181449"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-11-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "SOX2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11199",
+      "gene_name": "SRY-box 3",
+      "omim_gene": [
+        "313430"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SOX3",
+      "hgnc_symbol": "SOX3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:139585152-139587225",
+            "ensembl_id": "ENSG00000134595"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:140502985-140505116",
+            "ensembl_id": "ENSG00000134595"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-11-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "SOX3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Other - please provide details in the comments",
+    "publications": [
+      "15800844"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Mental retardation, X-linked, with isolated growth hormone deficiency, OMIM:300123",
+      "Intellectual disability, X-linked, with panhypopituitarism, MONDO:0010252",
+      "Panhypopituitarism, X-linked, OMIM:312000",
+      "Panhypopituitarism, X-linked, MONDO:0010712"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0309",
+        "EAF1",
+        "SWR1",
+        "DOMO1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16974",
+      "gene_name": "Snf2 related CREBBP activator protein",
+      "omim_gene": [
+        "611421"
+      ],
+      "alias_name": [
+        "Swi2/Snf2-related ATPase homolog (S. cerevisiae)",
+        "domino homolog 1 (Drosophila)"
+      ],
+      "gene_symbol": "SRCAP",
+      "hgnc_symbol": "SRCAP",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:30709530-30755602",
+            "ensembl_id": "ENSG00000080603"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:30698209-30741409",
+            "ensembl_id": "ENSG00000080603"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-11-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "SRCAP",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Floating-Harbor syndrome, 136140"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11367",
+      "gene_name": "signal transducer and activator of transcription 5B",
+      "omim_gene": [
+        "604260"
+      ],
+      "alias_name": null,
+      "gene_symbol": "STAT5B",
+      "hgnc_symbol": "STAT5B",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:40351186-40428725",
+            "ensembl_id": "ENSG00000173757"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:42199168-42276707",
+            "ensembl_id": "ENSG00000173757"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-01-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "STAT5B",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "29844444"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KCS1",
+        "pac2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11582",
+      "gene_name": "tubulin folding cofactor E",
+      "omim_gene": [
+        "604934"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TBCE",
+      "hgnc_symbol": "TBCE",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:235530675-235612283",
+            "ensembl_id": "ENSG00000116957"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:235367360-235448968",
+            "ensembl_id": "ENSG00000116957"
+          },
+          "107": {
+            "location": "1:235367360-235452443",
+            "ensembl_id": "ENSG00000284770"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-07-31"
+    },
+    "entity_type": "gene",
+    "entity_name": "TBCE",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0898",
+        "POB1",
+        "TEF3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7523",
+      "gene_name": "tripartite motif containing 37",
+      "omim_gene": [
+        "605073"
+      ],
+      "alias_name": [
+        "RING-B-box-coiled-coil protein"
+      ],
+      "gene_symbol": "TRIM37",
+      "hgnc_symbol": "TRIM37",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:57059999-57184282",
+            "ensembl_id": "ENSG00000108395"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:58982638-59106921",
+            "ensembl_id": "ENSG00000108395"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-11-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "TRIM37",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Mulibery Nanism"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "RECQL2",
+        "RECQ3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12791",
+      "gene_name": "Werner syndrome RecQ like helicase",
+      "omim_gene": [
+        "604611"
+      ],
+      "alias_name": null,
+      "gene_symbol": "WRN",
+      "hgnc_symbol": "WRN",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:30891317-31031285",
+            "ensembl_id": "ENSG00000165392"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:31033801-31173769",
+            "ensembl_id": "ENSG00000165392"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-08-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "WRN",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Werner syndrome"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12831",
+      "gene_name": "X-ray repair cross complementing 4",
+      "omim_gene": [
+        "194363"
+      ],
+      "alias_name": [
+        "X-ray repair, complementing defective, repair in Chinese hamster",
+        "DNA repair protein XRCC4"
+      ],
+      "gene_symbol": "XRCC4",
+      "hgnc_symbol": "XRCC4",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:82373317-82649606",
+            "ensembl_id": "ENSG00000152422"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:83077498-83353787",
+            "ensembl_id": "ENSG00000152422"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1990-10-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "XRCC4",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25728776"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Short stature, microcephaly, and endocrine dysfunction, OMIM:616541",
+      "Short stature, microcephaly, hypothyroidism, diabetes mellitus, progressive ataxia, hypergonadotrophic hypogonadism"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ZNF698",
+        "bA145L22",
+        "bA145L22.2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18791",
+      "gene_name": "ZFP57 zinc finger protein",
+      "omim_gene": [
+        "612192"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ZFP57",
+      "hgnc_symbol": "ZFP57",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:29640169-29648887",
+            "ensembl_id": "ENSG00000204644"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:29672392-29681110",
+            "ensembl_id": "ENSG00000204644"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-07-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "ZFP57",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "PMID: 18622393"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Phenotypes consistent with hypomethylation at multiple imprinted loci"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 131,
+      "hash_id": "553f9744bb5a1616e5ed45e8",
+      "name": "IUGR and IGF abnormalities",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Growth hormone disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-04-26T11:14:26.691836Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 112,
+        "number_of_strs": 0,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

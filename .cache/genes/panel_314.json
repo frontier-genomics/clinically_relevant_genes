@@ -1,0 +1,1194 @@
+[
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2553",
+      "gene_name": "cullin 3",
+      "omim_gene": [
+        "603136"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CUL3",
+      "hgnc_symbol": "CUL3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:225334867-225450110",
+            "ensembl_id": "ENSG00000036257"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:224470150-224585397",
+            "ensembl_id": "ENSG00000036257"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-10-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "CUL3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22266938"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "UKGTN",
+      "Literature",
+      "Expert"
+    ],
+    "phenotypes": [
+      "Pseudohypoaldosteronism, type IIE, 614496"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 314,
+      "hash_id": "553f9697bb5a1616e5ed45d4",
+      "name": "Extreme early-onset hypertension",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Disorders of function",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2023-03-06T10:44:04.580725Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 27,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "P450C11",
+        "FHI",
+        "CPN1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2591",
+      "gene_name": "cytochrome P450 family 11 subfamily B member 1",
+      "omim_gene": [
+        "610613"
+      ],
+      "alias_name": [
+        "steroid 11-beta-monooxygenase"
+      ],
+      "gene_symbol": "CYP11B1",
+      "hgnc_symbol": "CYP11B1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:143953772-143961262",
+            "ensembl_id": "ENSG00000160882"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:142872356-142879846",
+            "ensembl_id": "ENSG00000160882"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "CYP11B1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "16670167",
+      "15324322",
+      "11549691"
+    ],
+    "evidence": [
+      "UKGTN",
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Expert"
+    ],
+    "phenotypes": [
+      "Aldosteronism, glucocorticoid-remediable, OMIM:103900",
+      "Adrenal hyperplasia, congenital, due to 11-beta-hydroxylase deficiency, OMIM:202010",
+      "Early onset hypertension with raised urinary 18-hydroxy-steroids, steroid-sensitive"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [
+      "chimeric-gene"
+    ],
+    "panel": {
+      "id": 314,
+      "hash_id": "553f9697bb5a1616e5ed45d4",
+      "name": "Extreme early-onset hypertension",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Disorders of function",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2023-03-06T10:44:04.580725Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 27,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CYP11BL",
+        "CPN2",
+        "P-450C18",
+        "P450aldo",
+        "ALDOS"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2592",
+      "gene_name": "cytochrome P450 family 11 subfamily B member 2",
+      "omim_gene": [
+        "124080"
+      ],
+      "alias_name": [
+        "steroid 11-beta-monooxygenase"
+      ],
+      "gene_symbol": "CYP11B2",
+      "hgnc_symbol": "CYP11B2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:143991975-143999259",
+            "ensembl_id": "ENSG00000179142"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:142910559-142917843",
+            "ensembl_id": "ENSG00000179142"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "CYP11B2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Other - please provide details in the comments",
+    "publications": [
+      "1731223",
+      "26309573",
+      "23150505"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Aldosteronism, glucocorticoid-remediable, OMIM:103900",
+      "{Low renin hypertension, susceptibility to}",
+      "Aldosterone to renin ratio raised"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [
+      "chimeric-gene"
+    ],
+    "panel": {
+      "id": 314,
+      "hash_id": "553f9697bb5a1616e5ed45d4",
+      "name": "Extreme early-onset hypertension",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Disorders of function",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2023-03-06T10:44:04.580725Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 27,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "P450C17",
+        "CPT7",
+        "S17AH"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2593",
+      "gene_name": "cytochrome P450 family 17 subfamily A member 1",
+      "omim_gene": [
+        "609300"
+      ],
+      "alias_name": [
+        "Steroid 17-alpha-monooxygenase"
+      ],
+      "gene_symbol": "CYP17A1",
+      "hgnc_symbol": "CYP17A1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:104590288-104597290",
+            "ensembl_id": "ENSG00000148795"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:102830531-102837533",
+            "ensembl_id": "ENSG00000148795"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-02-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "CYP17A1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory",
+      "UKGTN",
+      "Expert"
+    ],
+    "phenotypes": [
+      "17,20-lyase deficiency, isolated\t202110",
+      "17-alpha-hydroxylase/17,20-lyase deficiency\t202110"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 314,
+      "hash_id": "553f9697bb5a1616e5ed45d4",
+      "name": "Extreme early-onset hypertension",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Disorders of function",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2023-03-06T10:44:04.580725Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 27,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SDR9C3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:5209",
+      "gene_name": "hydroxysteroid 11-beta dehydrogenase 2",
+      "omim_gene": [
+        "614232"
+      ],
+      "alias_name": [
+        "short chain dehydrogenase/reductase family 9C, member 3"
+      ],
+      "gene_symbol": "HSD11B2",
+      "hgnc_symbol": "HSD11B2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:67464555-67471456",
+            "ensembl_id": "ENSG00000176387"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:67430652-67437553",
+            "ensembl_id": "ENSG00000176387"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-11-18"
+    },
+    "entity_type": "gene",
+    "entity_name": "HSD11B2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "17314322",
+      "15126515",
+      "12788846"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen",
+      "Expert"
+    ],
+    "phenotypes": [
+      "Apparent mineralocorticoid excess,\t218030"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 314,
+      "hash_id": "553f9697bb5a1616e5ed45d4",
+      "name": "Extreme early-onset hypertension",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Disorders of function",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2023-03-06T10:44:04.580725Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 27,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Kir3.4",
+        "CIR",
+        "KATP1",
+        "GIRK4",
+        "LQT13"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6266",
+      "gene_name": "potassium voltage-gated channel subfamily J member 5",
+      "omim_gene": [
+        "600734"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KCNJ5",
+      "hgnc_symbol": "KCNJ5",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:128761251-128790930",
+            "ensembl_id": "ENSG00000120457"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:128891356-128921035",
+            "ensembl_id": "ENSG00000120457"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-04-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "KCNJ5",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Emory Genetics Laboratory",
+      "Expert"
+    ],
+    "phenotypes": [
+      "Hyperaldosteronism, familial, type III\t613677"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 314,
+      "hash_id": "553f9697bb5a1616e5ed45d4",
+      "name": "Extreme early-onset hypertension",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Disorders of function",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2023-03-06T10:44:04.580725Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 27,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1129"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6354",
+      "gene_name": "kelch like family member 3",
+      "omim_gene": [
+        "605775"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KLHL3",
+      "hgnc_symbol": "KLHL3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:136953189-137071779",
+            "ensembl_id": "ENSG00000146021"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:137617500-137736090",
+            "ensembl_id": "ENSG00000146021"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-11-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "KLHL3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22266938",
+      "22406640"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Pseudohypoaldosteronism, type IID, 614495"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 314,
+      "hash_id": "553f9697bb5a1616e5ed45d4",
+      "name": "Extreme early-onset hypertension",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Disorders of function",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2023-03-06T10:44:04.580725Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 27,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7506",
+      "gene_name": "metaxin 2",
+      "omim_gene": [
+        "608555"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MTX2",
+      "hgnc_symbol": "MTX2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:177134123-177202753",
+            "ensembl_id": "ENSG00000128654"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:176269395-176338025",
+            "ensembl_id": "ENSG00000128654"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-07-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "MTX2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "32917887"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Mandibuloacral dysplasia",
+      "lipodystrophy",
+      "arterial calcification",
+      "severe hypertension"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 314,
+      "hash_id": "553f9697bb5a1616e5ed45d4",
+      "name": "Extreme early-onset hypertension",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Disorders of function",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2023-03-06T10:44:04.580725Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 27,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GR"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7978",
+      "gene_name": "nuclear receptor subfamily 3 group C member 1",
+      "omim_gene": [
+        "138040"
+      ],
+      "alias_name": [
+        "glucocorticoid receptor"
+      ],
+      "gene_symbol": "NR3C1",
+      "hgnc_symbol": "NR3C1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:142657496-142815077",
+            "ensembl_id": "ENSG00000113580"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:143277931-143435512",
+            "ensembl_id": "ENSG00000113580"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "NR3C1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Expert"
+    ],
+    "phenotypes": [
+      "Glucocorticoid resistance\t615962"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 314,
+      "hash_id": "553f9697bb5a1616e5ed45d4",
+      "name": "Extreme early-onset hypertension",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Disorders of function",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2023-03-06T10:44:04.580725Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 27,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MR"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7979",
+      "gene_name": "nuclear receptor subfamily 3 group C member 2",
+      "omim_gene": [
+        "600983"
+      ],
+      "alias_name": null,
+      "gene_symbol": "NR3C2",
+      "hgnc_symbol": "NR3C2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:148999913-149365850",
+            "ensembl_id": "ENSG00000151623"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:148078762-148444698",
+            "ensembl_id": "ENSG00000151623"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1988-08-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "NR3C2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "10884226",
+      "19325532"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Hypertension, early-onset, autosomal dominant, with exacerbation in pregnancy,\t605115"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 314,
+      "hash_id": "553f9697bb5a1616e5ed45d4",
+      "name": "Extreme early-onset hypertension",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Disorders of function",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2023-03-06T10:44:04.580725Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 27,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ENaCbeta"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10600",
+      "gene_name": "sodium channel epithelial 1 beta subunit",
+      "omim_gene": [
+        "600760"
+      ],
+      "alias_name": [
+        "Liddle syndrome"
+      ],
+      "gene_symbol": "SCNN1B",
+      "hgnc_symbol": "SCNN1B",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:23289552-23392620",
+            "ensembl_id": "ENSG00000168447"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:23278231-23381299",
+            "ensembl_id": "ENSG00000168447"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-12-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "SCNN1B",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "8589714",
+      "9100575",
+      "15483078"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Expert"
+    ],
+    "phenotypes": [
+      "Bronchiectasis with or without elevated sweat chloride 1\t211400",
+      "Liddle syndrome, 177200",
+      "Pseudohypoaldosteronism, type I, 264350"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 314,
+      "hash_id": "553f9697bb5a1616e5ed45d4",
+      "name": "Extreme early-onset hypertension",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Disorders of function",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2023-03-06T10:44:04.580725Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 27,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ENaCgamma",
+        "SCNEG"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10602",
+      "gene_name": "sodium channel epithelial 1 gamma subunit",
+      "omim_gene": [
+        "600761"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SCNN1G",
+      "hgnc_symbol": "SCNN1G",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:23194036-23228204",
+            "ensembl_id": "ENSG00000166828"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:23182715-23216883",
+            "ensembl_id": "ENSG00000166828"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-05-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "SCNN1G",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "7550319",
+      "26537344"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "UKGTN",
+      "Expert"
+    ],
+    "phenotypes": [
+      "Bronchiectasis with or without elevated sweat chloride 3, 613071",
+      "Liddle syndrome, 177200",
+      "Pseudohypoaldosteronism, type I, 264350"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 314,
+      "hash_id": "553f9697bb5a1616e5ed45d4",
+      "name": "Extreme early-onset hypertension",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Disorders of function",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2023-03-06T10:44:04.580725Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 27,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ11457",
+        "JBTS11",
+        "NPHP12",
+        "IFT139B",
+        "THM1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25660",
+      "gene_name": "tetratricopeptide repeat domain 21B",
+      "omim_gene": [
+        "612014"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TTC21B",
+      "hgnc_symbol": "TTC21B",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:166713985-166810353",
+            "ensembl_id": "ENSG00000123607"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:165857475-165953843",
+            "ensembl_id": "ENSG00000123607"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-01-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "TTC21B",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "24876116",
+      "26940125",
+      "34957165",
+      "34805047",
+      "35289079"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Hypertension",
+      "focal segmental glomerulosclerosis",
+      "nephronopthisis",
+      "myopia",
+      "Nephronophthisis 12, OMIM:613820"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 314,
+      "hash_id": "553f9697bb5a1616e5ed45d4",
+      "name": "Extreme early-onset hypertension",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Disorders of function",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2023-03-06T10:44:04.580725Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 27,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HSAN2",
+        "PPP1R167"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:14540",
+      "gene_name": "WNK lysine deficient protein kinase 1",
+      "omim_gene": [
+        "605232"
+      ],
+      "alias_name": [
+        "protein phosphatase 1, regulatory subunit 167"
+      ],
+      "gene_symbol": "WNK1",
+      "hgnc_symbol": "WNK1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:861759-1020618",
+            "ensembl_id": "ENSG00000060237"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:752593-911452",
+            "ensembl_id": "ENSG00000060237"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-01-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "WNK1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "27082544",
+      "11498583"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN",
+      "Expert"
+    ],
+    "phenotypes": [
+      "Neuropathy, hereditary sensory and autonomic, type II, OMIM:201300",
+      "Pseudohypoaldosteronism, type IIC, OMIM:614492"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 314,
+      "hash_id": "553f9697bb5a1616e5ed45d4",
+      "name": "Extreme early-onset hypertension",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Disorders of function",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2023-03-06T10:44:04.580725Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 27,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:14544",
+      "gene_name": "WNK lysine deficient protein kinase 4",
+      "omim_gene": [
+        "601844"
+      ],
+      "alias_name": null,
+      "gene_symbol": "WNK4",
+      "hgnc_symbol": "WNK4",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:40932696-40948954",
+            "ensembl_id": "ENSG00000126562"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:42780678-42796936",
+            "ensembl_id": "ENSG00000126562"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-01-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "WNK4",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "12107233",
+      "12515852",
+      "11498583"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Pseudohypoaldosteronism, type IIB, 614491"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 314,
+      "hash_id": "553f9697bb5a1616e5ed45d4",
+      "name": "Extreme early-onset hypertension",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Disorders of function",
+      "status": "public",
+      "version": "1.21",
+      "version_created": "2023-03-06T10:44:04.580725Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 27,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

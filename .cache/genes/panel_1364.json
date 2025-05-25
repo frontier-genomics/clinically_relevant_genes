@@ -1,0 +1,82 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "GAS",
+        "GALNAC6S"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4122",
+      "gene_name": "galactosamine (N-acetyl)-6-sulfatase",
+      "omim_gene": [
+        "612222"
+      ],
+      "alias_name": [
+        "Morquio syndrome",
+        "mucopolysaccharidosis type IVA"
+      ],
+      "gene_symbol": "GALNS",
+      "hgnc_symbol": "GALNS",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:88880142-88923378",
+            "ensembl_id": "ENSG00000141012"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:88813734-88856970",
+            "ensembl_id": "ENSG00000141012"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-02-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "GALNS",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS"
+    ],
+    "phenotypes": [],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 1364,
+      "hash_id": null,
+      "name": "Mucopolysaccharidosis type IVA",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.1",
+      "version_created": "2023-09-14T13:28:40.662621Z",
+      "relevant_disorders": [
+        "R287"
+      ],
+      "stats": {
+        "number_of_genes": 1,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

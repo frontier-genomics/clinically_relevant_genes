@@ -1,0 +1,533 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "RAP3",
+        "APOA-V"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17288",
+      "gene_name": "apolipoprotein A5",
+      "omim_gene": [
+        "606368"
+      ],
+      "alias_name": null,
+      "gene_symbol": "APOA5",
+      "hgnc_symbol": "APOA5",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:116660083-116663136",
+            "ensembl_id": "ENSG00000110243"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:116789367-116792420",
+            "ensembl_id": "ENSG00000110243"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-12-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "APOA5",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27604308",
+      "12417525",
+      "27678447",
+      "16200213",
+      "23307945"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Hyperchylomicronemia, late-onset OMIM:144650",
+      "hyperlipoproteinemia type V MONDO:0007762",
+      "{Hypertriglyceridemia, susceptibility to} OMIM:145750",
+      "hypertriglyceridemia, familial MONDO:0007788"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 228,
+      "hash_id": "57eab3658f620356ef5e4010",
+      "name": "Severe hypertriglyceridaemia",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Arteriopathies",
+      "status": "public",
+      "version": "1.17",
+      "version_created": "2022-08-03T09:45:17.972684Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 8,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:609",
+      "gene_name": "apolipoprotein C2",
+      "omim_gene": [
+        "608083"
+      ],
+      "alias_name": null,
+      "gene_symbol": "APOC2",
+      "hgnc_symbol": "APOC2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:45449243-45452822",
+            "ensembl_id": "ENSG00000234906"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:44945982-44949565",
+            "ensembl_id": "ENSG00000234906"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "APOC2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "UKGTN",
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Hyperlipoproteinemia, type Ib\t207750"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 228,
+      "hash_id": "57eab3658f620356ef5e4010",
+      "name": "Severe hypertriglyceridaemia",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Arteriopathies",
+      "status": "public",
+      "version": "1.17",
+      "version_created": "2022-08-03T09:45:17.972684Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 8,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CREB-H"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18855",
+      "gene_name": "cAMP responsive element binding protein 3 like 3",
+      "omim_gene": [
+        "611998"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CREB3L3",
+      "hgnc_symbol": "CREB3L3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:4153598-4173051",
+            "ensembl_id": "ENSG00000060566"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:4153601-4173054",
+            "ensembl_id": "ENSG00000060566"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-12-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "CREB3L3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "29954705",
+      "21666694",
+      "26427795",
+      "22135386"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Hypertriglyceridemia 2, OMIM:619324"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 228,
+      "hash_id": "57eab3658f620356ef5e4010",
+      "name": "Severe hypertriglyceridaemia",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Arteriopathies",
+      "status": "public",
+      "version": "1.17",
+      "version_created": "2022-08-03T09:45:17.972684Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 8,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4455",
+      "gene_name": "glycerol-3-phosphate dehydrogenase 1",
+      "omim_gene": [
+        "138420"
+      ],
+      "alias_name": null,
+      "gene_symbol": "GPD1",
+      "hgnc_symbol": "GPD1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:50497602-50505102",
+            "ensembl_id": "ENSG00000167588"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:50103819-50111319",
+            "ensembl_id": "ENSG00000167588"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "GPD1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22226083",
+      "24549054"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Hypertriglyceridemia, transient infantile, 614480"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 228,
+      "hash_id": "57eab3658f620356ef5e4010",
+      "name": "Severe hypertriglyceridaemia",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Arteriopathies",
+      "status": "public",
+      "version": "1.17",
+      "version_created": "2022-08-03T09:45:17.972684Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 8,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "LOC338328",
+        "GPI-HBP1"
+      ],
+      "biotype": null,
+      "hgnc_id": "HGNC:24945",
+      "gene_name": "glycosylphosphatidylinositol anchored high density lipoprotein binding protein 1",
+      "omim_gene": [
+        "612757"
+      ],
+      "alias_name": [
+        "endothelial cell LPL transporter"
+      ],
+      "gene_symbol": "GPIHBP1",
+      "hgnc_symbol": "GPIHBP1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:144295068-144299044",
+            "ensembl_id": "ENSG00000182851"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:143213193-143217170",
+            "ensembl_id": "ENSG00000277494"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2008-02-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "GPIHBP1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Hyperlipoproteinemia, type 1D, 615947"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 228,
+      "hash_id": "57eab3658f620356ef5e4010",
+      "name": "Severe hypertriglyceridaemia",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Arteriopathies",
+      "status": "public",
+      "version": "1.17",
+      "version_created": "2022-08-03T09:45:17.972684Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 8,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ12681",
+        "JFP11",
+        "FLJ22302",
+        "TMEM112A"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:14154",
+      "gene_name": "lipase maturation factor 1",
+      "omim_gene": [
+        "611761"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LMF1",
+      "hgnc_symbol": "LMF1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:903634-1031318",
+            "ensembl_id": "ENSG00000103227"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:853634-981318",
+            "ensembl_id": "ENSG00000103227"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-11-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "LMF1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "17994020",
+      "19820022",
+      "30885219",
+      "30420299",
+      "29910226",
+      "22239554"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Lipase deficiency, combined, 246650"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 228,
+      "hash_id": "57eab3658f620356ef5e4010",
+      "name": "Severe hypertriglyceridaemia",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Arteriopathies",
+      "status": "public",
+      "version": "1.17",
+      "version_created": "2022-08-03T09:45:17.972684Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 8,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6677",
+      "gene_name": "lipoprotein lipase",
+      "omim_gene": [
+        "609708"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LPL",
+      "hgnc_symbol": "LPL",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:19759228-19824769",
+            "ensembl_id": "ENSG00000175445"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:19901717-19967258",
+            "ensembl_id": "ENSG00000175445"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "LPL",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Combined hyperlipidemia, familial \t144250",
+      "Lipoprotein lipase deficiency, 238600"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 228,
+      "hash_id": "57eab3658f620356ef5e4010",
+      "name": "Severe hypertriglyceridaemia",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Arteriopathies",
+      "status": "public",
+      "version": "1.17",
+      "version_created": "2022-08-03T09:45:17.972684Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 8,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]
