@@ -14,7 +14,7 @@ class Files:
             reader = csv.reader(file, delimiter='\t')
             next(reader)  # skip header
             for row in reader:
-                rows.append(PanelDto(row[0], row[1]))
+                rows.append(PanelDto(row[0], row[1],row[2], row[3], row[4],row[5], row[6]))
         return rows
 
     @staticmethod
@@ -32,10 +32,10 @@ class Files:
         with open(filename, 'w', newline='') as file:
             writer = csv.writer(file, delimiter='\t')
 
-            writer.writerow(["id", "name"])
+            writer.writerow(["id", "name", "status", "version", "date", "disease_group", "disease_sub_group"])
 
             for panel in panels:
-                writer.writerow([panel.id, panel.name])
+                writer.writerow([panel.id, panel.name, panel.status, panel.version, panel.version_created.isoformat(), panel.disease_group, panel.disease_sub_group])
 
     @staticmethod
     def write_genes(filename:str, genes: list[GeneDto]):

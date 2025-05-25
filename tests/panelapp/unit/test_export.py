@@ -1,4 +1,5 @@
 import csv
+from datetime import datetime
 import os
 import shutil
 import tempfile
@@ -19,12 +20,12 @@ def temp_dir_fixture():
 def test_panels_can_be_written_to_a_file(temp_dir_fixture):
     # arrange
     test_file = os.path.join(temp_dir_fixture, 'test_panels_write.tsv')
+    now1= datetime.now()
+    now2 = datetime.now()
     panels = [
-        PanelDto('id1', 'name1'),
-        PanelDto('id2', 'name2'),
-    ]
-
-    # act
+        PanelDto('id1', 'name1','x','1',now1),
+        PanelDto('id2', 'name2','x','1',now2),
+    ] # act
     Files.write_panels(test_file, panels)
 
     # assert
@@ -33,17 +34,17 @@ def test_panels_can_be_written_to_a_file(temp_dir_fixture):
         header = next(reader)
         row1 = next(reader)
         row2 = next(reader)
-        assert header == ['id', 'name']
-        assert row1 == ['id1', 'name1']
-        assert row2 == ['id2', 'name2']
+        assert header == ["id", "name", "status", "version", "date", "disease_group", "disease_sub_group"]
+        assert row1 == ['id1', 'name1', 'x', '1', now1.isoformat(), '', '']
+        assert row2 == ['id2', 'name2', 'x', '1', now2.isoformat(), '', '']
 
 
 def test_panels_can_be_written_to_a_file_and_read_back(temp_dir_fixture):
     # arrange
     test_file = os.path.join(temp_dir_fixture, 'test_panels_write_read.tsv')
     panels = [
-        PanelDto('id1', 'name1'),
-        PanelDto('id2', 'name2'),
+        PanelDto('id1', 'name1','x','1',datetime.now()),
+        PanelDto('id2', 'name2','x','1',datetime.now()),
     ]
 
     # act
