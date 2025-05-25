@@ -2,8 +2,9 @@ import argparse
 
 from .config import Config
 from .genes.GeneApi import GeneApi
-from .panels.PanelFilter import PanelFilter
+from .genes.GeneFilter import GeneFilter
 from .panels.PanelApi import PanelApi
+from .panels.PanelFilter import PanelFilter
 from .process import Process
 
 def main():
@@ -11,11 +12,13 @@ def main():
     parser.add_argument('--output', type=str, help='Optional output file to write results to as JSON')
     args = parser.parse_args()
     
-    api = PanelApi()
-    getGenes = GeneApi()
-    filter = PanelFilter(Config.EXCLUDE_PANELS)
+    panelApi = PanelApi()
+    genesApi = GeneApi()
+    panelFilter = PanelFilter(Config.EXCLUDE_PANELS)
+    geneFilter = GeneFilter(Config.EXCLUDE_GENES)
+
     
-    process = Process(api.fetch_panels, filter.filter, getGenes, filter)
+    process = Process(panelApi, panelFilter, genesApi, geneFilter)
     results = process.execute()
 
     if args.output:

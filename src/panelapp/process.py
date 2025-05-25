@@ -13,22 +13,21 @@ class Process:
         self.filterGenes = filterGenes
 
     def execute(self):
+        print("🔵 Starting panel processing...")
 
         panels = self.panel_api.fetch_panels()
-
-        print(f"Found {len(panels)} panels (before filtering)")
-        panels = self.filterPanels(panels)
-        print(f"Found {len(panels)} panels (after filtering)")
+        filtered_panels = self.filterPanels.filter(panels)
+        print(f"🟢 Found {len(panels)} panels, {len(filtered_panels)} remain after filtering")
 
         results = []
 
-        for panel in panels:
+        print("🔵 Starting gene processing...")
+        for panel in filtered_panels:
+            print(f"🔵 Processing panel: {panel.name} (ID: {panel.id})")
             genes = self.genes_api.fetch_genes(panel.id)
+            filtered_genes = self.filterGenes.filter(genes)
+            print(f"👉 Found {len(genes)} genes, {len(filtered_genes)} remain after after filtering")
+            results.extend(filtered_genes)
 
-            print(f"Found {len(genes)} genes (before filtering)")
-            genes = self.filterGenes(genes)
-            print(f"Found {len(genes)} genes (after filtering)")
-
-            results.extend(genes)
-
+        print("🟢 Processing complete")
         return results

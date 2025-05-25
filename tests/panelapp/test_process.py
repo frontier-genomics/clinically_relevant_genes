@@ -16,16 +16,14 @@ def test_process_with_no_filters():
     mock_gene_api = create_autospec(IGeneApi, instance=True)
     mock_gene_api.fetch_genes.return_value = [GeneDto(1, 'A', 'A', 'A'), GeneDto(2, 'B', 'B', 'B')]
 
-    def getPanelFilter(panels):
-        filter = PanelFilter([])
-        return filter.filter(panels)
+    mock_panel_filter = create_autospec(PanelFilter, instance=True)
+    mock_panel_filter.filter.side_effect = lambda x: x
 
-    def getGeneFilter(genes):
-        filter = GeneFilter([])
-        return filter.filter(genes)
-
+    mock_gene_filter = create_autospec(GeneFilter, instance=True)
+    mock_gene_filter.filter.side_effect = lambda x: x
+    
     # act
-    process = Process(mock_panel_api, getPanelFilter, mock_gene_api, getGeneFilter)
+    process = Process(mock_panel_api, mock_panel_filter, mock_gene_api, mock_gene_filter)
     results = process.execute()
 
     # assert
@@ -40,16 +38,11 @@ def test_process_with_some_panels_filtered_out():
     mock_gene_api = create_autospec(IGeneApi, instance=True)
     mock_gene_api.fetch_genes.return_value = [GeneDto(1, 'A', 'A', 'A'), GeneDto(2, 'B', 'B', 'B')]
 
-    def getPanelFilter(panels):
-        filter = PanelFilter(['A'])  # Filter out half of panels
-        return filter.filter(panels)
-
-    def getGeneFilter(genes):
-        filter = GeneFilter([])
-        return filter.filter(genes)
+    panel_filter = PanelFilter(['A'])  # Filter out half of panels
+    gene_filter = GeneFilter([])  # No gene filtering
 
     # act
-    process = Process(mock_panel_api, getPanelFilter, mock_gene_api, getGeneFilter)
+    process = Process(mock_panel_api, panel_filter, mock_gene_api, gene_filter)
     results = process.execute()
 
     # assert
@@ -64,16 +57,11 @@ def test_process_with_all_panels_filtered_out():
     mock_gene_api = create_autospec(IGeneApi, instance=True)
     mock_gene_api.fetch_genes.return_value = [GeneDto(1, 'A', 'A', 'A'), GeneDto(2, 'B', 'B', 'B')]
 
-    def getPanelFilter(panels):
-        filter = PanelFilter(['A', 'B'])  # Filter out all panels
-        return filter.filter(panels)
-
-    def getGeneFilter(genes):
-        filter = GeneFilter([])
-        return filter.filter(genes)
+    panel_filter = PanelFilter(['A', 'B'])  # Filter out all panels
+    gene_filter = GeneFilter([])  # No gene filtering
 
     # act
-    process = Process(mock_panel_api, getPanelFilter, mock_gene_api, getGeneFilter)
+    process = Process(mock_panel_api, panel_filter, mock_gene_api, gene_filter)
     results = process.execute()
 
     # assert
@@ -88,16 +76,11 @@ def test_process_with_some_genes_filtered_out():
     mock_gene_api = create_autospec(IGeneApi, instance=True)
     mock_gene_api.fetch_genes.return_value = [GeneDto(1, 'A', 'A', 'A'), GeneDto(2, 'B', 'B', 'B')]
 
-    def getPanelFilter(panels):
-        filter = PanelFilter([])
-        return filter.filter(panels)
-
-    def getGeneFilter(genes):
-        filter = GeneFilter(['A'])  # Filter out half of genes
-        return filter.filter(genes)
+    panel_filter = PanelFilter([])
+    gene_filter = GeneFilter(['A'])  # Filter out half of genes
 
     # act
-    process = Process(mock_panel_api, getPanelFilter, mock_gene_api, getGeneFilter)
+    process = Process(mock_panel_api, panel_filter, mock_gene_api, gene_filter)
     results = process.execute()
 
     # assert
@@ -112,16 +95,11 @@ def test_process_with_all_genes_filtered_out():
     mock_gene_api = create_autospec(IGeneApi, instance=True)
     mock_gene_api.fetch_genes.return_value = [GeneDto(1, 'A', 'A', 'A'), GeneDto(2, 'B', 'B', 'B')]
 
-    def getPanelFilter(panels):
-        filter = PanelFilter([])
-        return filter.filter(panels)
-
-    def getGeneFilter(genes):
-        filter = GeneFilter(['A', 'B'])  # Filter out all genes
-        return filter.filter(genes)
+    panel_filter = PanelFilter([])
+    gene_filter = GeneFilter(['A', 'B'])
 
     # act
-    process = Process(mock_panel_api, getPanelFilter, mock_gene_api, getGeneFilter)
+    process = Process(mock_panel_api, panel_filter, mock_gene_api, gene_filter)
     results = process.execute()
 
     # assert
