@@ -1,23 +1,23 @@
 from panelapp.config import Config
-from panelapp.files import Files
+from common import Files
 from panelapp.genes.GeneApi import GeneApi
 from panelapp.genes.GeneFilter import GeneFilter
-from panelapp.genes.GeneExtractor import GeneExtractor
+from panelapp.genes.GeneDto import GeneDto
 from panelapp.panels.PanelFilter import PanelFilter
 from panelapp.panels.PanelApi import PanelApi
+from panelapp.panels.PanelDto import PanelDto
+from panelapp.results.ResultDto import ResultDto
 
-panels_unfiltered = "results/panels_unfiltered.tsv"
+panels_unfiltered = "results/panels_unfiltered.tsv" 
 panels_filtered = "results/panels_filtered.tsv"
 panels_excluded = "results/panels_excluded.tsv"
 genes_unfiltered = "results/genes_unfiltered.tsv"
 genes_filtered = "results/genes_filtered.tsv"
 genes_excluded = "results/genes_excluded.tsv"
 clinically_relevant_genes = "results/clinically_relevant_genes.tsv"
-clinically_relevant_genes_report = "results/clinically_relevant_genes_report.txt"
-
         
 rule all:
-  input: clinically_relevant_genes_report, genes_excluded, panels_excluded
+  input: clinically_relevant_genes, genes_excluded, panels_excluded
 
 # Download the panels via the API and write them to a file     
 rule download_panels:
@@ -26,7 +26,7 @@ rule download_panels:
         file = output[0]
         api = PanelApi()
         panels = api.fetch_panels()
-        Files.write_panels(file, panels)
+        PanelDto.write_to_csv(file, panels)
         print(f"Downloaded {len(panels)} panels to {file}")
 
 # Load the panels from a file, filter them and write the results to a file
@@ -37,12 +37,12 @@ rule filter_panels:
         file_in = input[0]
         file_out = output[0]
 
-        panels = Files.read_panels(file_in)
+        panels = PanelDto.read_from_csv(file_in)
         print(f'Loaded {len(panels)} from {file_in}')
 
         filter = PanelFilter(Config.EXCLUDE_PANELS)
         results = filter.filter(panels)
-        Files.write_panels(file_out, results)
+        PanelDto.write_to_csv(file_out, results)
         print(f'Filtered down to {len(results)} and written to {file_out}')
         
 # Download the genes by panels via the API and write them to a file     
@@ -53,7 +53,7 @@ rule download_genes:
         file_in = input[0]
         file_out = output[0]
 
-        panels = Files.read_panels(file_in)
+        panels = PanelDto.read_from_csv(file_in)
         print(f'Loaded {len(panels)} from {file_in}')
 
         api = GeneApi()
@@ -62,7 +62,7 @@ rule download_genes:
             results = api.fetch_genes(panel.id)
             genes.extend(results)
 
-        Files.write_genes(file_out, genes)
+        GeneDto.write_to_csv(file_out, genes)
         print(f'Downloaded {len(genes)} to {file_out}')
 
 # Load the genes from a file, filter them and write the results to a file
@@ -75,15 +75,33 @@ rule filter_genes:
         file_in = input[0]
         file_out = output[0]
 
-        genes = Files.read_genes(file_in)
+        genes = GeneDto.read_from_csv(file_in)
         print(f'Loaded {len(genes)} genes from {file_in}')
 
         filter = GeneFilter(Config.EXCLUDE_GENES)
         results = filter.filter(genes)
 
-        Files.write_genes(file_out, results)
+        GeneDto.write_to_csv(file_out, results)
         print(f'Filtered down to {len(results)} and written to {file_out}')
 
+rule generate_results:
+    input:  rules.filter_panels.output, rules.filter_genes.output
+    output: clinically_relevant_genes
+    run:
+        file_genes = input[0]
+        file_panels = input[1]
+        file_out = output[0]
+
+        genes = GeneDto.read_from_csv(file_genes)
+        print(f'Loaded {len(genes)} genes from {file_genes}')
+
+        panels = PanelDto.read_from_csv(file_panels)
+        print(f'Loaded {len(panels)} panels from {file_panels}')
+
+        results = ResultDto.transform(panels, genes)
+
+        ResultDto.write_to_csv(file_out, results)
+        print(f'Extracted {len(results)} clinically relevant genes and written to {file_out}')
 
 # Produce a difference report between the filtered and unfiltered panels
 rule diff_panels:
@@ -106,29 +124,3 @@ rule diff_genes:
         file_diff = output[0]
 
         Files.diff(file_in, file_out, file_diff)
-
-# Load the filtered genes from a file, make them distinct and order them and write the results to a file
-rule export_genes:
-    input:
-        rules.filter_genes.output
-    output:
-        clinically_relevant_genes
-    run:
-        file_in = input[0]
-        file_out = output[0]
-
-        genes = Files.read_genes(file_in)
-        print(f'Loaded {len(genes)} genes from {file_in}')
-
-        distinct_genes = GeneExtractor.get_distinct_names(genes)
-
-        Files.write_distinct_genes(file_out, distinct_genes)
-        print(f'Extracted {len(distinct_genes)} distinct genes and written to {file_out}')
-
-rule export_report:
-    input:
-        rules.export_genes.output
-    output: 
-        clinically_relevant_genes_report
-    shell: "wc -l results/*.tsv | sed '$d' > {output}"
-        

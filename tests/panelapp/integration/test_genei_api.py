@@ -1,37 +1,21 @@
 import dataclasses
 import json
-from pathlib import Path
-from unittest.mock import patch, Mock
 
 from panelapp.genes.GeneApi import GeneApi
 
 
-def load_json(filename: str) -> dict:
-    base_path = Path(__file__).parent  # directory where the test file lives
-    file_path = base_path / filename
-    with open(file_path, 'r') as f:
-        return json.load(f)
-
-
-@patch("panelapp.genes.GeneApi.requests.get")
-def test_fetch_panels_maps_json_to_dto(mock_get):
-    # Load test JSON from file
-    fake_json = load_json("test_gene_api.json")
-
-    # Setup the mock response
-    mock_response = Mock()
-    mock_response.json.return_value = fake_json
-    mock_get.return_value = mock_response
-
-    # Instantiate the API and fetch panels
+def test_api_return_result():
+    # arrange
     api = GeneApi()
-    genes = api.fetch_genes(1)
 
-    # 🔵 Print all DTOs for manual inspection
+    # act
+    genes = api.fetch_genes(1207)
+
+    # debug
     for gene in genes:
         print(json.dumps(dataclasses.asdict(gene), indent=2, default=str))
 
-    # Assertions
+    # assert
     assert len(genes) == 1
     gene = genes[0]
     assert gene.panel_id == 1207

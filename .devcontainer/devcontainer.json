@@ -11,7 +11,10 @@
 	"customizations": {
 		"vscode": {
 			"extensions": [
-				"ryanluker.vscode-coverage-gutters"
+				"ryanluker.vscode-coverage-gutters",
+				"ms-python.black-formatter",
+				"mechatroner.rainbow-csv",
+				"snakemake.snakemake-lang"
 			]
 		}
 	},

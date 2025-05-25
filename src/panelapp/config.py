@@ -16,4 +16,6 @@ class Config:
     # CONFIDENCE_LEVEL = 2 : Moderate Evidence (Amber) - intermediate; a gene from 2 sources. 
     # CONFIDENCE_LEVEL = 1 : Low Evidence (Red) - lowest level of confidence; 1 of the 4 sources or from other sources.
     CONFIDENCE_LEVEL = 3
+
+    OUTPUT_FILE_NAME = "results.tsv"
     
