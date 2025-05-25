@@ -1,0 +1,451 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "CMD1R"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:143",
+      "gene_name": "actin, alpha, cardiac muscle 1",
+      "omim_gene": [
+        "102540"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ACTC1",
+      "hgnc_symbol": "ACTC1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:35080297-35088340",
+            "ensembl_id": "ENSG00000159251"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:34788096-34796139",
+            "ensembl_id": "ENSG00000159251"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-08-24"
+    },
+    "entity_type": "gene",
+    "entity_name": "ACTC1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Left ventricular noncompaction 4",
+      "Left Ventricular Noncompaction Cardiomyopathy"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 238,
+      "hash_id": "55a38d3a22c1fc64c2942434",
+      "name": "Left Ventricular Noncompaction Cardiomyopathy",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.4",
+      "version_created": "2020-12-02T16:46:32.432500Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 17,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MYBP-C",
+        "FHC"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7551",
+      "gene_name": "myosin binding protein C, cardiac",
+      "omim_gene": [
+        "600958"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MYBPC3",
+      "hgnc_symbol": "MYBPC3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:47352957-47374253",
+            "ensembl_id": "ENSG00000134571"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:47331397-47352702",
+            "ensembl_id": "ENSG00000134571"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-05-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "MYBPC3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing",
+      "Expert list",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Left ventricular noncompaction 10,",
+      "Hypertrophic cardiomyopathy"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 238,
+      "hash_id": "55a38d3a22c1fc64c2942434",
+      "name": "Left Ventricular Noncompaction Cardiomyopathy",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.4",
+      "version_created": "2020-12-02T16:46:32.432500Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 17,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CMD1S"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7577",
+      "gene_name": "myosin heavy chain 7",
+      "omim_gene": [
+        "160760"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MYH7",
+      "hgnc_symbol": "MYH7",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:23881947-23904927",
+            "ensembl_id": "ENSG00000092054"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:23412738-23435718",
+            "ensembl_id": "ENSG00000092054"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "MYH7",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing",
+      "Expert list",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Left ventricular noncompaction 5, OMIM:613426",
+      "Dilated cardiomyopathy 1S, MONDO:0013262"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 238,
+      "hash_id": "55a38d3a22c1fc64c2942434",
+      "name": "Left Ventricular Noncompaction Cardiomyopathy",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.4",
+      "version_created": "2020-12-02T16:46:32.432500Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 17,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BTHS",
+        "XAP-2",
+        "G4.5",
+        "TAZ1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11577",
+      "gene_name": "tafazzin",
+      "omim_gene": [
+        "300394"
+      ],
+      "alias_name": [
+        "Barth syndrome"
+      ],
+      "gene_symbol": "TAZ",
+      "hgnc_symbol": "TAZ",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:153639854-153650065",
+            "ensembl_id": "ENSG00000102125"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:154411518-154421726",
+            "ensembl_id": "ENSG00000102125"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-05-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "TAZ",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Left Ventricular Noncompaction Cardiomyopathy"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [
+      "new-gene-name"
+    ],
+    "panel": {
+      "id": 238,
+      "hash_id": "55a38d3a22c1fc64c2942434",
+      "name": "Left Ventricular Noncompaction Cardiomyopathy",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.4",
+      "version_created": "2020-12-02T16:46:32.432500Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 17,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CMPD2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11949",
+      "gene_name": "troponin T2, cardiac type",
+      "omim_gene": [
+        "191045"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TNNT2",
+      "hgnc_symbol": "TNNT2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:201328136-201346890",
+            "ensembl_id": "ENSG00000118194"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:201359008-201377762",
+            "ensembl_id": "ENSG00000118194"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-09-27"
+    },
+    "entity_type": "gene",
+    "entity_name": "TNNT2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing",
+      "Expert list",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Left ventricular noncompaction 6,",
+      "Hypertrophic cardiomyopathy"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 238,
+      "hash_id": "55a38d3a22c1fc64c2942434",
+      "name": "Left Ventricular Noncompaction Cardiomyopathy",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.4",
+      "version_created": "2020-12-02T16:46:32.432500Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 17,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12010",
+      "gene_name": "tropomyosin 1",
+      "omim_gene": [
+        "191010"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TPM1",
+      "hgnc_symbol": "TPM1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:63334831-63364114",
+            "ensembl_id": "ENSG00000140416"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:63042632-63071915",
+            "ensembl_id": "ENSG00000140416"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-07-18"
+    },
+    "entity_type": "gene",
+    "entity_name": "TPM1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Left ventricular noncompaction 9,"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 238,
+      "hash_id": "55a38d3a22c1fc64c2942434",
+      "name": "Left Ventricular Noncompaction Cardiomyopathy",
+      "disease_group": "Cardiovascular disorders",
+      "disease_sub_group": "Cardiomyopathy",
+      "status": "public",
+      "version": "1.4",
+      "version_created": "2020-12-02T16:46:32.432500Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 17,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

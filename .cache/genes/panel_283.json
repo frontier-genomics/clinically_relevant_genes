@@ -1,0 +1,3523 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "bA421P11.2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20266",
+      "gene_name": "ALG5, dolichyl-phosphate beta-glucosyltransferase",
+      "omim_gene": [
+        "604565"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ALG5",
+      "hgnc_symbol": "ALG5",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "13:37523912-37574398",
+            "ensembl_id": "ENSG00000120697"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "13:36949775-37000261",
+            "ensembl_id": "ENSG00000120697"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-10-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "ALG5",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "35896117"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Polycystic kidney disease 7, OMIM:620056"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MGC2840"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:23161",
+      "gene_name": "ALG8, alpha-1,3-glucosyltransferase",
+      "omim_gene": [
+        "608103"
+      ],
+      "alias_name": [
+        "dolichyl-P-Glc:Glc(1)Man(9)GlcNAc(2)-PP-dolichol alpha- 1->3-glucosyltransferase"
+      ],
+      "gene_symbol": "ALG8",
+      "hgnc_symbol": "ALG8",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:77811982-77850706",
+            "ensembl_id": "ENSG00000159063"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:78100936-78139660",
+            "ensembl_id": "ENSG00000159063"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-10-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "ALG8",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "30135240",
+      "28375157",
+      "15235028"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "cystic liver disease",
+      "cystic kidney disease",
+      "Polycystic liver disease 3 with or without kidney cysts, 617874"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15672",
+      "gene_name": "ALG9, alpha-1,2-mannosyltransferase",
+      "omim_gene": [
+        "606941"
+      ],
+      "alias_name": [
+        "dolichyl-P-Man:Man(6)GlcNAc(2)-PP-dolichol alpha-1,2-mannosyltransferase",
+        "dolichyl-P-Man:Man(8)GlcNAc(2)-PP-dolichol alpha-1,2-mannosyltransferase",
+        "dol-P-Man dependent alpha-1,2-mannosyltransferase"
+      ],
+      "gene_symbol": "ALG9",
+      "hgnc_symbol": "ALG9",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:111652919-111742305",
+            "ensembl_id": "ENSG00000086848"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:111782195-111871581",
+            "ensembl_id": "ENSG00000086848"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-08-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "ALG9",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "31395617",
+      "28932688"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "cystic liver disease",
+      "cystic kidney disease",
+      "Gillessen-Kaesbach-Nishimura syndrome, 263210"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ36928",
+        "NPHP16"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:26724",
+      "gene_name": "ankyrin repeat and sterile alpha motif domain containing 6",
+      "omim_gene": [
+        "615370"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ANKS6",
+      "hgnc_symbol": "ANKS6",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:101493611-101559247",
+            "ensembl_id": "ENSG00000165138"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:98731329-98796965",
+            "ensembl_id": "ENSG00000165138"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-02-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "ANKS6",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "34740236"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert"
+    ],
+    "phenotypes": [
+      "Ciliopathy genes associated with cystic kidney disease",
+      "Nephronophthisis 16, OMIM:615382"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1052",
+        "NPHP15"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:29182",
+      "gene_name": "centrosomal protein 164",
+      "omim_gene": [
+        "614848"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CEP164",
+      "hgnc_symbol": "CEP164",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:117185273-117283984",
+            "ensembl_id": "ENSG00000110274"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:117314557-117413268",
+            "ensembl_id": "ENSG00000110274"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-12-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "CEP164",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert"
+    ],
+    "phenotypes": [
+      "Ciliopathy genes associated with cystic kidney disease"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NY-REN-58",
+        "NPHP18"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17966",
+      "gene_name": "centrosomal protein 83",
+      "omim_gene": [
+        "615847"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CEP83",
+      "hgnc_symbol": "CEP83",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:94700225-94853764",
+            "ensembl_id": "ENSG00000173588"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:94306449-94459988",
+            "ensembl_id": "ENSG00000173588"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2014-03-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "CEP83",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "24882706"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "NEPHRONOPHTHISIS 18"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DENTS",
+        "XLRH",
+        "hClC-K2",
+        "hCIC-K2",
+        "CLC5",
+        "XRN",
+        "ClC-5"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2023",
+      "gene_name": "chloride voltage-gated channel 5",
+      "omim_gene": [
+        "300008"
+      ],
+      "alias_name": [
+        "Dent disease"
+      ],
+      "gene_symbol": "CLCN5",
+      "hgnc_symbol": "CLCN5",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:49687225-49863892",
+            "ensembl_id": "ENSG00000171365"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:49922615-50099235",
+            "ensembl_id": "ENSG00000171365"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-01-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "CLCN5",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "7922301",
+      "8559248",
+      "9259268",
+      "9187673",
+      "9602200",
+      "14569459",
+      "16041495",
+      "16247550",
+      "19673950",
+      "37641036"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Dent disease 1, OMIM:300009",
+      "Hypophosphatemic rickets, OMIM:300554",
+      "Nephrolithiasis, type I, OMIM:310468",
+      "Proteinuria, low molecular weight, with hypercalciuric nephrocalcinosis, OMIM:308990"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2202",
+      "gene_name": "collagen type IV alpha 1 chain",
+      "omim_gene": [
+        "120130"
+      ],
+      "alias_name": null,
+      "gene_symbol": "COL4A1",
+      "hgnc_symbol": "COL4A1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "13:110801318-110959496",
+            "ensembl_id": "ENSG00000187498"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "13:110148963-110307149",
+            "ensembl_id": "ENSG00000187498"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "COL4A1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18160688",
+      "20818663"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Exophytic renal cysts",
+      "raised creatinine kinase",
+      "tortuous retinal vessels",
+      "intracranial anuerysms",
+      "haematuria",
+      "Angiopathy, hereditary, with nephropathy, aneurysms, and muscle cramps 611773"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CP24",
+        "P450-CC24"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2602",
+      "gene_name": "cytochrome P450 family 24 subfamily A member 1",
+      "omim_gene": [
+        "126065"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CYP24A1",
+      "hgnc_symbol": "CYP24A1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:52769988-52790512",
+            "ensembl_id": "ENSG00000019186"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:54153449-54173973",
+            "ensembl_id": "ENSG00000019186"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-02-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "CYP24A1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "34307984",
+      "22337913",
+      "27105398",
+      "28324001"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Hypercalcemia, infantile, 1, OMIM:143880",
+      "hypercalcemia, infantile, 1, MONDO:0020739"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "EDJ",
+        "HEDJ",
+        "ERdj3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:14889",
+      "gene_name": "DnaJ heat shock protein family (Hsp40) member B11",
+      "omim_gene": [
+        "611341"
+      ],
+      "alias_name": null,
+      "gene_symbol": "DNAJB11",
+      "hgnc_symbol": "DNAJB11",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:186285192-186315061",
+            "ensembl_id": "ENSG00000090520"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:186567403-186585800",
+            "ensembl_id": "ENSG00000090520"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-03-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "DNAJB11",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "29706351"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "cystic kidney disease",
+      "end stage renal failure",
+      "non-enlarged kidney",
+      "Polycystic kidney disease",
+      "Tubulointerstitial kidney disease"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ32844",
+        "DZIP2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:26551",
+      "gene_name": "DAZ interacting zinc finger protein 1 like",
+      "omim_gene": [
+        "617570"
+      ],
+      "alias_name": null,
+      "gene_symbol": "DZIP1L",
+      "hgnc_symbol": "DZIP1L",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:137780832-137834660",
+            "ensembl_id": "ENSG00000158163"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:138061990-138115818",
+            "ensembl_id": "ENSG00000158163"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-02-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "DZIP1L",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Other - please provide details in the comments",
+    "publications": [
+      "28530676",
+      "35211789"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Polycystic kidney disease 5, OMIM:617610",
+      "polycystic kidney disease 5, MONDO_0033281"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BHD",
+        "MGC17998",
+        "MGC23445"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:27310",
+      "gene_name": "folliculin",
+      "omim_gene": [
+        "607273"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FLCN",
+      "hgnc_symbol": "FLCN",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:17115526-17140502",
+            "ensembl_id": "ENSG00000154803"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:17212212-17237188",
+            "ensembl_id": "ENSG00000154803"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-08-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "FLCN",
+    "confidence_level": "3",
+    "penetrance": "Incomplete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "19785621",
+      "31266032"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Birt-Hogg-Dube syndrome, OMIM:135150",
+      "renal cysts",
+      "cutaneous fibrofolliculoma",
+      "pneumothorax",
+      "pulmonary cysts",
+      "renal cell carcinoma",
+      "renal oncocytoma"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GluII",
+        "G2AN",
+        "KIAA0088",
+        "GIIA"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4138",
+      "gene_name": "glucosidase II alpha subunit",
+      "omim_gene": [
+        "104160"
+      ],
+      "alias_name": [
+        "neutral alpha-glucosidase AB"
+      ],
+      "gene_symbol": "GANAB",
+      "hgnc_symbol": "GANAB",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:62392298-62414104",
+            "ensembl_id": "ENSG00000089597"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:62624826-62646726",
+            "ensembl_id": "ENSG00000089597"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "GANAB",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Porath B, Gainullin VG, Cornec-Le Gall E, Dillinger EK, Heyer CM, Hopp K, Edwards ME, Madsen CD, Mauritz SR, Banks CJ, Baheti S, Reddy B, Herrero JI, Ba\u00f1ales JM, Hogan MC, Tasic V, Watnick TJ, Chapman AB, Vigneau C, Lavainne F, Audr\u00e9zet MP, Ferec C, Le Meur Y, Torres VE, Genkyst Study Group, HALT Progression of Polycystic Kidney Disease Group, Consortium for Radiologic Imaging Studies of Polycystic Kidney Disease, Harris PC. Mutations in GANAB, Encoding the Glucosidase II\u03b1 Subunit, Cause Autosomal-Dominant Polycystic Kidney and Liver Disease. Am J Hum Genet. 2016 Jun 2",
+      "98(6):1193-207. doi: 10.1016/j.ajhg.2016.05.004. PubMed PMID: 27259053, PubMed Central PMCID: PMC4908191."
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Mild cystic kidney and liver disease",
+      "Polycyctic kidney disease 3"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GALA"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4296",
+      "gene_name": "galactosidase alpha",
+      "omim_gene": [
+        "300644"
+      ],
+      "alias_name": null,
+      "gene_symbol": "GLA",
+      "hgnc_symbol": "GLA",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:100652791-100662913",
+            "ensembl_id": "ENSG00000102393"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:101397803-101407925",
+            "ensembl_id": "ENSG00000102393"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "GLA",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "29770213",
+      "28371803",
+      "27061865",
+      "21290670",
+      "15327390",
+      "15091117"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Expert"
+    ],
+    "phenotypes": [
+      "Fabry disease, OMIM:301500",
+      "Fabry disease, MONDO:0010526",
+      "Renal cyst, HP:0000107",
+      "renal parapelvic cysts"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "LFB3",
+        "VHNF1",
+        "HNF1beta",
+        "MODY5"
+      ],
+      "biotype": null,
+      "hgnc_id": "HGNC:11630",
+      "gene_name": "HNF1 homeobox B",
+      "omim_gene": [
+        "189907"
+      ],
+      "alias_name": null,
+      "gene_symbol": "HNF1B",
+      "hgnc_symbol": "HNF1B",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:36046435-36105237",
+            "ensembl_id": "ENSG00000108753"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:37686432-37745247",
+            "ensembl_id": "ENSG00000275410"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-08-24"
+    },
+    "entity_type": "gene",
+    "entity_name": "HNF1B",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "PMID: 11562418",
+      "12012276",
+      "15085338"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Renal cysts and diabetes syndrome"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "gs114",
+        "KIAA0590"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:29077",
+      "gene_name": "intraflagellar transport 140",
+      "omim_gene": [
+        "614620"
+      ],
+      "alias_name": null,
+      "gene_symbol": "IFT140",
+      "hgnc_symbol": "IFT140",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:1560428-1662111",
+            "ensembl_id": "ENSG00000187535"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:1510427-1612110",
+            "ensembl_id": "ENSG00000187535"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-11-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "IFT140",
+    "confidence_level": "3",
+    "penetrance": "unknown",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "22503633",
+      "23418020",
+      "34890546"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Research",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Short-rib thoracic dysplasia 9 with or without polydactyly, OMIM:266920",
+      "short-rib thoracic dysplasia 9 with or without polydactyly, MONDO:0009964",
+      "cystic kidney disease, MONDO:0002473"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17870",
+      "gene_name": "inversin",
+      "omim_gene": [
+        "243305"
+      ],
+      "alias_name": [
+        "nephrocystin 2"
+      ],
+      "gene_symbol": "INVS",
+      "hgnc_symbol": "INVS",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:102861538-103063282",
+            "ensembl_id": "ENSG00000119509"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:100099256-100301000",
+            "ensembl_id": "ENSG00000119509"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-06-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "INVS",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert"
+    ],
+    "phenotypes": [
+      "Ciliopathy genes associated with cystic kidney disease"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0596"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:29536",
+      "gene_name": "mitogen-activated protein kinase binding protein 1",
+      "omim_gene": [
+        "616786"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MAPKBP1",
+      "hgnc_symbol": "MAPKBP1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:42066632-42120053",
+            "ensembl_id": "ENSG00000137802"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:41774434-41827855",
+            "ensembl_id": "ENSG00000137802"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-07-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "MAPKBP1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "28089251"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "NEPHRONOPHTHISIS 20"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NPHP9"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:13387",
+      "gene_name": "NIMA related kinase 8",
+      "omim_gene": [
+        "609799"
+      ],
+      "alias_name": null,
+      "gene_symbol": "NEK8",
+      "hgnc_symbol": "NEK8",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:27052915-27070473",
+            "ensembl_id": "ENSG00000160602"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:28725897-28743455",
+            "ensembl_id": "ENSG00000160602"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-10-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "NEK8",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "18199800",
+      "37598857"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Expert"
+    ],
+    "phenotypes": [
+      "polycystic kidney disease, MONDO:0020642",
+      "?Nephronophthisis 9, OMIM:613824"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "JBTS4",
+        "SLSN1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7905",
+      "gene_name": "nephrocystin 1",
+      "omim_gene": [
+        "607100"
+      ],
+      "alias_name": null,
+      "gene_symbol": "NPHP1",
+      "hgnc_symbol": "NPHP1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:110879888-110962643",
+            "ensembl_id": "ENSG00000144061"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:110122311-110205066",
+            "ensembl_id": "ENSG00000144061"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-08-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "NPHP1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "34415307"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert"
+    ],
+    "phenotypes": [
+      "Ciliopathy genes associated with cystic kidney disease"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NPH3",
+        "KIAA2000",
+        "FLJ30691",
+        "FLJ36696",
+        "MKS7",
+        "SLSN3",
+        "CFAP31"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7907",
+      "gene_name": "nephrocystin 3",
+      "omim_gene": [
+        "608002"
+      ],
+      "alias_name": [
+        "Meckel syndrome, type 7",
+        "cilia and flagella associated protein 31"
+      ],
+      "gene_symbol": "NPHP3",
+      "hgnc_symbol": "NPHP3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:132276986-132441303",
+            "ensembl_id": "ENSG00000113971"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:132680609-132722442",
+            "ensembl_id": "ENSG00000113971"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-01-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "NPHP3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert"
+    ],
+    "phenotypes": [
+      "Ciliopathy genes associated with cystic kidney disease"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SLSN4",
+        "KIAA0673",
+        "POC10"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:19104",
+      "gene_name": "nephrocystin 4",
+      "omim_gene": [
+        "607215"
+      ],
+      "alias_name": [
+        "nephroretinin",
+        "POC10 centriolar protein homolog (Chlamydomonas)"
+      ],
+      "gene_symbol": "NPHP4",
+      "hgnc_symbol": "NPHP4",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:5922871-6052533",
+            "ensembl_id": "ENSG00000131697"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:5862811-5992473",
+            "ensembl_id": "ENSG00000131697"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-10-03"
+    },
+    "entity_type": "gene",
+    "entity_name": "NPHP4",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert"
+    ],
+    "phenotypes": [
+      "Ciliopathy genes associated with cystic kidney disease"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8616",
+      "gene_name": "paired box 2",
+      "omim_gene": [
+        "167409"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PAX2",
+      "hgnc_symbol": "PAX2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:102495360-102589698",
+            "ensembl_id": "ENSG00000075891"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:100735603-100829941",
+            "ensembl_id": "ENSG00000075891"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-06-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "PAX2",
+    "confidence_level": "3",
+    "penetrance": "unknown",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "33746522",
+      "16049068",
+      "22213154",
+      "31060108"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS"
+    ],
+    "phenotypes": [
+      "Papillorenal syndrome, OMIM:120330",
+      "renal coloboma syndrome, MONDO:0007352"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PBP",
+        "Pc-1",
+        "TRPP1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9008",
+      "gene_name": "polycystin 1, transient receptor potential channel interacting",
+      "omim_gene": [
+        "601313"
+      ],
+      "alias_name": [
+        "polycystin 1",
+        "transient receptor potential cation channel, subfamily P, member 1"
+      ],
+      "gene_symbol": "PKD1",
+      "hgnc_symbol": "PKD1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:2138711-2185899",
+            "ensembl_id": "ENSG00000008710"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:2088710-2135898",
+            "ensembl_id": "ENSG00000008710"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "PKD1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "19165178",
+      "20558538",
+      "22034641",
+      "28378423",
+      "23624871"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing",
+      "Expert",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Polycystic kidney disease, adult type I, 173900",
+      "Autosomal recessive polycystic kidney disease (ARPKD)",
+      "Autosomal dominant polycystic kidney disease (ADPKD)"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PKD4",
+        "PC2",
+        "Pc-2",
+        "TRPP2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9009",
+      "gene_name": "polycystin 2, transient receptor potential cation channel",
+      "omim_gene": [
+        "173910"
+      ],
+      "alias_name": [
+        "transient receptor potential cation channel, subfamily P, member 2"
+      ],
+      "gene_symbol": "PKD2",
+      "hgnc_symbol": "PKD2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:88928820-88998929",
+            "ensembl_id": "ENSG00000118762"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:88007668-88077777",
+            "ensembl_id": "ENSG00000118762"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1988-08-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "PKD2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "28356211",
+      "23431072"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing",
+      "Expert",
+      "Emory Genetics Laboratory",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Polycystic Kidney Disease, Autosomal Dominant",
+      "Polycystic kidney disease 2, 613095",
+      "Autosomal Dominant Polycystic Kidney Disease"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ARPKD",
+        "FCYT",
+        "FPC"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9016",
+      "gene_name": "PKHD1, fibrocystin/polyductin",
+      "omim_gene": [
+        "606702"
+      ],
+      "alias_name": [
+        "tigmin",
+        "polyductin",
+        "fibrocystin",
+        "fibrocystin/polyductin complex"
+      ],
+      "gene_symbol": "PKHD1",
+      "hgnc_symbol": "PKHD1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:51480098-51952423",
+            "ensembl_id": "ENSG00000170927"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:51615300-52087625",
+            "ensembl_id": "ENSG00000170927"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-12-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "PKHD1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing",
+      "Expert",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Autosomal Recessive Polycystic Kidney Disease",
+      "Polycystic Kidney Disease, Autosomal Recessive",
+      "Polycystic kidney and hepatic disease, 263200"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "VASAP-60",
+        "GIIB"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9411",
+      "gene_name": "protein kinase C substrate 80K-H",
+      "omim_gene": [
+        "177060"
+      ],
+      "alias_name": [
+        "advanced glycation end-product receptor 2",
+        "glucosidase II beta subunit",
+        "glucosidase 2 subunit beta",
+        "hepatocystin"
+      ],
+      "gene_symbol": "PRKCSH",
+      "hgnc_symbol": "PRKCSH",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:11546109-11561783",
+            "ensembl_id": "ENSG00000130175"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:11435288-11450968",
+            "ensembl_id": "ENSG00000130175"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-06-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "PRKCSH",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "12529853",
+      "12577059",
+      "24886261"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Expert"
+    ],
+    "phenotypes": [
+      "Polycystic liver disease 1 with or without kidney cysts, OMIM:174050"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SEC63L",
+        "PRO2507",
+        "ERdj2",
+        "DNAJC23"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:21082",
+      "gene_name": "SEC63 homolog, protein translocation regulator",
+      "omim_gene": [
+        "608648"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SEC63",
+      "hgnc_symbol": "SEC63",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:108188960-108279393",
+            "ensembl_id": "ENSG00000025796"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:107867756-107958189",
+            "ensembl_id": "ENSG00000025796"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-05-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "SEC63",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "15133510",
+      "24886261"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Expert"
+    ],
+    "phenotypes": [
+      "Polycystic liver disease 2 with or without kidney cysts, OMIM:617004"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MGC26979",
+        "JBTS6",
+        "NPHP11"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:28396",
+      "gene_name": "transmembrane protein 67",
+      "omim_gene": [
+        "609884"
+      ],
+      "alias_name": [
+        "Meckelin"
+      ],
+      "gene_symbol": "TMEM67",
+      "hgnc_symbol": "TMEM67",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:94767072-94831462",
+            "ensembl_id": "ENSG00000164953"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:93754844-93819234",
+            "ensembl_id": "ENSG00000164953"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-08-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "TMEM67",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert"
+    ],
+    "phenotypes": [
+      "Ciliopathy genes associated with cystic kidney disease"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0243",
+        "LAM",
+        "hamartin"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12362",
+      "gene_name": "TSC complex subunit 1",
+      "omim_gene": [
+        "605284"
+      ],
+      "alias_name": [
+        "hamartin"
+      ],
+      "gene_symbol": "TSC1",
+      "hgnc_symbol": "TSC1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:135766735-135820020",
+            "ensembl_id": "ENSG00000165699"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:132891348-132944633",
+            "ensembl_id": "ENSG00000165699"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "TSC1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "9242607"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert"
+    ],
+    "phenotypes": [],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "tuberin",
+        "LAM",
+        "PPP1R160"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12363",
+      "gene_name": "TSC complex subunit 2",
+      "omim_gene": [
+        "191092"
+      ],
+      "alias_name": [
+        "protein phosphatase 1, regulatory subunit 160"
+      ],
+      "gene_symbol": "TSC2",
+      "hgnc_symbol": "TSC2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:2097466-2138716",
+            "ensembl_id": "ENSG00000103197"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:2047465-2088720",
+            "ensembl_id": "ENSG00000103197"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-05-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "TSC2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      ""
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert"
+    ],
+    "phenotypes": [],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ11457",
+        "JBTS11",
+        "NPHP12",
+        "IFT139B",
+        "THM1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25660",
+      "gene_name": "tetratricopeptide repeat domain 21B",
+      "omim_gene": [
+        "612014"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TTC21B",
+      "hgnc_symbol": "TTC21B",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:166713985-166810353",
+            "ensembl_id": "ENSG00000123607"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:165857475-165953843",
+            "ensembl_id": "ENSG00000123607"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-01-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "TTC21B",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert"
+    ],
+    "phenotypes": [
+      "Ciliopathy genes associated with cystic kidney disease"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "watchlist_moi"
+    ],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "TUBL3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12425",
+      "gene_name": "tubby like protein 3",
+      "omim_gene": [
+        "604730"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TULP3",
+      "hgnc_symbol": "TULP3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:2986389-3050306",
+            "ensembl_id": "ENSG00000078246"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:2877223-2941140",
+            "ensembl_id": "ENSG00000078246"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-05-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "TULP3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "30799239",
+      "30799240",
+      "35397207",
+      "36276950",
+      "36460032"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Hepatorenocardiac degenerative fibrosis, OMIM:619902"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12559",
+      "gene_name": "uromodulin",
+      "omim_gene": [
+        "191845"
+      ],
+      "alias_name": [
+        "Tamm-Horsfall glycoprotein",
+        "uromucoid"
+      ],
+      "gene_symbol": "UMOD",
+      "hgnc_symbol": "UMOD",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:20344374-20367623",
+            "ensembl_id": "ENSG00000169344"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:20333052-20356301",
+            "ensembl_id": "ENSG00000169344"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-07-27"
+    },
+    "entity_type": "gene",
+    "entity_name": "UMOD",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Medullary Cystic Kidney Disease 2",
+      "Hyperuricemic nephropathy, familial juvenile 1, 162000"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "VHL1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12687",
+      "gene_name": "von Hippel-Lindau tumor suppressor",
+      "omim_gene": [
+        "608537"
+      ],
+      "alias_name": null,
+      "gene_symbol": "VHL",
+      "hgnc_symbol": "VHL",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:10182692-10193904",
+            "ensembl_id": "ENSG00000134086"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:10141008-10152220",
+            "ensembl_id": "ENSG00000134086"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "VHL",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert"
+    ],
+    "phenotypes": [],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Pwdmp",
+        "KIAA1638",
+        "FLJ23127",
+        "ORF26",
+        "DYF-2",
+        "Oseg6",
+        "IFT144",
+        "NPHP13"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18340",
+      "gene_name": "WD repeat domain 19",
+      "omim_gene": [
+        "608151"
+      ],
+      "alias_name": [
+        "intraflagellar transport 144 homolog (Chlamydomonas)"
+      ],
+      "gene_symbol": "WDR19",
+      "hgnc_symbol": "WDR19",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:39184024-39287430",
+            "ensembl_id": "ENSG00000157796"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:39182404-39285810",
+            "ensembl_id": "ENSG00000157796"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-04-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "WDR19",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24504730, 25726036, 23683095, 22019273"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert"
+    ],
+    "phenotypes": [
+      "Ciliopathy genes associated with cystic kidney disease",
+      "Nephronophthisis 13, Senior-Loken"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "APP3",
+        "NPHPL1",
+        "ICP55"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:28052",
+      "gene_name": "X-prolyl aminopeptidase 3",
+      "omim_gene": [
+        "613553"
+      ],
+      "alias_name": [
+        "Intermediate Cleaving Peptidase 55"
+      ],
+      "gene_symbol": "XPNPEP3",
+      "hgnc_symbol": "XPNPEP3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:41253081-41363838",
+            "ensembl_id": "ENSG00000196236"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:40857077-40932815",
+            "ensembl_id": "ENSG00000196236"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-08-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "XPNPEP3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20179356",
+      "32660933"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Expert"
+    ],
+    "phenotypes": [
+      "Nephronophthisis-like nephropathy 1 OMIM:613159",
+      "nephronophthisis-like nephropathy 1 MONDO:0013163"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 283,
+      "hash_id": "55a646ef22c1fc6710839b9a",
+      "name": "Cystic kidney disease",
+      "disease_group": "Renal and urinary tract disorders",
+      "disease_sub_group": "Structural renal and urinary tract disease",
+      "status": "public",
+      "version": "8.1",
+      "version_created": "2025-04-30T16:13:48.945325Z",
+      "relevant_disorders": [
+        "Cystic kidney disease"
+      ],
+      "stats": {
+        "number_of_genes": 77,
+        "number_of_strs": 0,
+        "number_of_regions": 2
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

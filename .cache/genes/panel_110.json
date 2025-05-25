@@ -1,0 +1,246 @@
+[
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3631",
+      "gene_name": "farnesyl diphosphate synthase",
+      "omim_gene": [
+        "134629"
+      ],
+      "alias_name": [
+        "farnesyl pyrophosphate synthetase, dimethylallyltranstransferase, geranyltranstransferase"
+      ],
+      "gene_symbol": "FDPS",
+      "hgnc_symbol": "FDPS",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:155278539-155290457",
+            "ensembl_id": "ENSG00000160752"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:155308748-155320666",
+            "ensembl_id": "ENSG00000160752"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-03-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "FDPS",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26202976",
+      "26816331 (correction for PMID:26202976)",
+      "27422687"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Other"
+    ],
+    "phenotypes": [
+      "Porokeratosis 9, multiple types, 616631",
+      "DSAP/DSP",
+      "actinic or nonactinic disseminated superficial porokeratosis",
+      "POROK9"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [
+      "deletions"
+    ],
+    "panel": {
+      "id": 110,
+      "hash_id": "5763f6048f620350a1996052",
+      "name": "Familial disseminated superficial actinic porokeratosis",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.3",
+      "version_created": "2024-04-02T14:30:35.824648Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 7,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MPD"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7529",
+      "gene_name": "mevalonate diphosphate decarboxylase",
+      "omim_gene": [
+        "603236"
+      ],
+      "alias_name": [
+        "mevalonate pyrophosphate decarboxylase",
+        "diphosphomevalonate decarboxylase"
+      ],
+      "gene_symbol": "MVD",
+      "hgnc_symbol": "MVD",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:88718343-88729569",
+            "ensembl_id": "ENSG00000167508"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:88651935-88663161",
+            "ensembl_id": "ENSG00000167508"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-12-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "MVD",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26202976",
+      "26816331 (correction for PMID:26202976)",
+      "28777842"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Porokeratosis 7, multiple types, OMIM:614714"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 110,
+      "hash_id": "5763f6048f620350a1996052",
+      "name": "Familial disseminated superficial actinic porokeratosis",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.3",
+      "version_created": "2024-04-02T14:30:35.824648Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 7,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "LRBP",
+        "MK"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7530",
+      "gene_name": "mevalonate kinase",
+      "omim_gene": [
+        "251170"
+      ],
+      "alias_name": [
+        "LH receptor mRNA-binding protein",
+        "mevalonic aciduria"
+      ],
+      "gene_symbol": "MVK",
+      "hgnc_symbol": "MVK",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:110011060-110035067",
+            "ensembl_id": "ENSG00000110921"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:109573255-109598117",
+            "ensembl_id": "ENSG00000110921"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-10-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "MVK",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22983302",
+      "24781643",
+      "26202976",
+      "26816331 (correction for PMID:26202976)",
+      "26794421",
+      "28543715"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Porokeratosis 3, multiple types, OMIM:175900"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 110,
+      "hash_id": "5763f6048f620350a1996052",
+      "name": "Familial disseminated superficial actinic porokeratosis",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Keratodermas",
+      "status": "public",
+      "version": "1.3",
+      "version_created": "2024-04-02T14:30:35.824648Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 7,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

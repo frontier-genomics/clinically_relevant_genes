@@ -1,0 +1,186 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "SDR36C1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:5154",
+      "gene_name": "15-hydroxyprostaglandin dehydrogenase",
+      "omim_gene": [
+        "601688"
+      ],
+      "alias_name": [
+        "short chain dehydrogenase/reductase family 36C, member 1",
+        "15-hydroxyprostaglandin dehydrogenase (NAD(+))"
+      ],
+      "gene_symbol": "HPGD",
+      "hgnc_symbol": "HPGD",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:175411328-175444305",
+            "ensembl_id": "ENSG00000164120"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:174490177-174523154",
+            "ensembl_id": "ENSG00000164120"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-07-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "HPGD",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "London North GLH",
+      "NHS GMS",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Hypertrophic osteoarthropathy, primary, autosomal recessive 1 OMIM:259100"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 557,
+      "hash_id": null,
+      "name": "Autosomal recessive primary hypertrophic osteoarthropathy",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2025-05-01T09:41:49.901413Z",
+      "relevant_disorders": [
+        "R167"
+      ],
+      "stats": {
+        "number_of_genes": 3,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PGT",
+        "OATP2A1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10955",
+      "gene_name": "solute carrier organic anion transporter family member 2A1",
+      "omim_gene": [
+        "601460"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SLCO2A1",
+      "hgnc_symbol": "SLCO2A1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:133651540-133771028",
+            "ensembl_id": "ENSG00000174640"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:133932696-134052184",
+            "ensembl_id": "ENSG00000174640"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-11-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLCO2A1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23509104",
+      "27134495",
+      "33852188",
+      "22331663",
+      "27134495"
+    ],
+    "evidence": [
+      "London North GLH",
+      "NHS GMS",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Hypertrophic osteoarthropathy, primary, autosomal recessive 2 OMIM:614441",
+      "hypertrophic osteoarthropathy, primary, autosomal recessive, 2, MONDO:0013756",
+      "Hypertrophic osteoarthropathy, primary, autosomal dominant, OMIM:167100",
+      "hypertrophic osteoarthropathy, primary, autosomal dominant, MONDO:0008172"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "Q2_25_ MOI",
+      "Q2_25_expert_review"
+    ],
+    "panel": {
+      "id": 557,
+      "hash_id": null,
+      "name": "Autosomal recessive primary hypertrophic osteoarthropathy",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.14",
+      "version_created": "2025-05-01T09:41:49.901413Z",
+      "relevant_disorders": [
+        "R167"
+      ],
+      "stats": {
+        "number_of_genes": 3,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

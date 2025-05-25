@@ -1,0 +1,400 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "CARMA1",
+        "BIMP3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16393",
+      "gene_name": "caspase recruitment domain family member 11",
+      "omim_gene": [
+        "607210"
+      ],
+      "alias_name": [
+        "card-maguk protein 1",
+        "bcl10-interacting maguk protein 3"
+      ],
+      "gene_symbol": "CARD11",
+      "hgnc_symbol": "CARD11",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:2945775-3083579",
+            "ensembl_id": "ENSG00000198286"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:2906141-3043945",
+            "ensembl_id": "ENSG00000198286"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-08-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "CARD11",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "28628108",
+      "28747751"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "multisystem atopic disease, eczema, raised IgE, low IgM,  eosinophilia",
+      "B-cell expansion with NFKB and T-cell anergy, OMIM:616452"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 62,
+      "hash_id": "553f95d0bb5a1616e5ed45c1",
+      "name": "Severe multi-system atopic disease with high IgE",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Atopy",
+      "status": "public",
+      "version": "1.8",
+      "version_created": "2021-07-13T14:30:23.111196Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 8,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ00026",
+        "FLJ00152",
+        "ZIR8",
+        "FLJ00346"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:19191",
+      "gene_name": "dedicator of cytokinesis 8",
+      "omim_gene": [
+        "611432"
+      ],
+      "alias_name": null,
+      "gene_symbol": "DOCK8",
+      "hgnc_symbol": "DOCK8",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:214854-465259",
+            "ensembl_id": "ENSG00000107099"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:214854-465259",
+            "ensembl_id": "ENSG00000107099"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-12-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "DOCK8",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Mental retardation, autosomal dominant 2, 614113Hyper-IgE recurrent infection syndrome, autosomal recessive, 243700",
+      "Hyper IgE syndromes"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 62,
+      "hash_id": "553f95d0bb5a1616e5ed45c1",
+      "name": "Severe multi-system atopic disease with high IgE",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Atopy",
+      "status": "public",
+      "version": "1.8",
+      "version_created": "2021-07-13T14:30:23.111196Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 8,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "AGM1",
+        "DKFZP434B187",
+        "PAGM"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8907",
+      "gene_name": "phosphoglucomutase 3",
+      "omim_gene": [
+        "172100"
+      ],
+      "alias_name": [
+        "acetylglucosamine phosphomutase"
+      ],
+      "gene_symbol": "PGM3",
+      "hgnc_symbol": "PGM3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:83870869-83903655",
+            "ensembl_id": "ENSG00000013375"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:83161150-83193936",
+            "ensembl_id": "ENSG00000013375"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "PGM3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24589341",
+      "24698316"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Immunodeficiency 23"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 62,
+      "hash_id": "553f95d0bb5a1616e5ed45c1",
+      "name": "Severe multi-system atopic disease with high IgE",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Atopy",
+      "status": "public",
+      "version": "1.8",
+      "version_created": "2021-07-13T14:30:23.111196Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 8,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "VAKTI",
+        "LEKTI",
+        "LETKI",
+        "NETS",
+        "NS",
+        "FLJ21544",
+        "FLJ97536",
+        "FLJ97596",
+        "FLJ99794",
+        "DKFZp686K19184"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15464",
+      "gene_name": "serine peptidase inhibitor, Kazal type 5",
+      "omim_gene": [
+        "605010"
+      ],
+      "alias_name": [
+        "lymphoepithelial Kazal-type-related inhibitor"
+      ],
+      "gene_symbol": "SPINK5",
+      "hgnc_symbol": "SPINK5",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:147405246-147516852",
+            "ensembl_id": "ENSG00000133710"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:148025683-148137289",
+            "ensembl_id": "ENSG00000133710"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-03-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "SPINK5",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "PMID  11841556"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Netherton syndrome, 256500Atopy, 147050",
+      "Netherton syndrome"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "gene-therapy-trial"
+    ],
+    "panel": {
+      "id": 62,
+      "hash_id": "553f95d0bb5a1616e5ed45c1",
+      "name": "Severe multi-system atopic disease with high IgE",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Atopy",
+      "status": "public",
+      "version": "1.8",
+      "version_created": "2021-07-13T14:30:23.111196Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 8,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "APRF"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11364",
+      "gene_name": "signal transducer and activator of transcription 3",
+      "omim_gene": [
+        "102582"
+      ],
+      "alias_name": null,
+      "gene_symbol": "STAT3",
+      "hgnc_symbol": "STAT3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:40465342-40540586",
+            "ensembl_id": "ENSG00000168610"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:42313324-42388568",
+            "ensembl_id": "ENSG00000168610"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-11-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "STAT3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Hyper IgE Syndrome",
+      "Hyper IgE syndromes",
+      "Hyper-IgE recurrent infection syndrome, 147060"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 62,
+      "hash_id": "553f95d0bb5a1616e5ed45c1",
+      "name": "Severe multi-system atopic disease with high IgE",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Atopy",
+      "status": "public",
+      "version": "1.8",
+      "version_created": "2021-07-13T14:30:23.111196Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 8,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

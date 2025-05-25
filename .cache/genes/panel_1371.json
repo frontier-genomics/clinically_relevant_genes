@@ -1,0 +1,78 @@
+[
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2073",
+      "gene_name": "tripeptidyl peptidase 1",
+      "omim_gene": [
+        "607998"
+      ],
+      "alias_name": [
+        "TPP I"
+      ],
+      "gene_symbol": "TPP1",
+      "hgnc_symbol": "TPP1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:6634000-6640692",
+            "ensembl_id": "ENSG00000166340"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:6612763-6619461",
+            "ensembl_id": "ENSG00000166340"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-12-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "TPP1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS"
+    ],
+    "phenotypes": [],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 1371,
+      "hash_id": null,
+      "name": "Neuronal ceroid lipofuscinosis type 2",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.1",
+      "version_created": "2023-09-14T13:41:39.017633Z",
+      "relevant_disorders": [
+        "R271"
+      ],
+      "stats": {
+        "number_of_genes": 1,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

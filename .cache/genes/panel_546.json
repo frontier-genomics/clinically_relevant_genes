@@ -1,0 +1,1261 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "LPAAT-beta"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:325",
+      "gene_name": "1-acylglycerol-3-phosphate O-acyltransferase 2",
+      "omim_gene": [
+        "603100"
+      ],
+      "alias_name": [
+        "lysophosphatidic acid acyltransferase, beta"
+      ],
+      "gene_symbol": "AGPAT2",
+      "hgnc_symbol": "AGPAT2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:139567595-139581875",
+            "ensembl_id": "ENSG00000169692"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:136673143-136687423",
+            "ensembl_id": "ENSG00000169692"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-12-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "AGPAT2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Lipodystrophy, congenital generalized, type 1, 608594"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 546,
+      "hash_id": null,
+      "name": "Lipodystrophy - childhood onset",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.60",
+      "version_created": "2024-11-01T00:51:12.313800Z",
+      "relevant_disorders": [
+        "R158"
+      ],
+      "stats": {
+        "number_of_genes": 34,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15832",
+      "gene_name": "BSCL2, seipin lipid droplet biogenesis associated",
+      "omim_gene": [
+        "606158"
+      ],
+      "alias_name": null,
+      "gene_symbol": "BSCL2",
+      "hgnc_symbol": "BSCL2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:62457747-62477317",
+            "ensembl_id": "ENSG00000168000"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:62690275-62709845",
+            "ensembl_id": "ENSG00000168000"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-07-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "BSCL2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Lipodystrophy, congenital generalized, type 2, OMIM:269700",
+      "Encephalopathy, progressive, with or without lipodystrophy, OMIM:615924"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 546,
+      "hash_id": null,
+      "name": "Lipodystrophy - childhood onset",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.60",
+      "version_created": "2024-11-01T00:51:12.313800Z",
+      "relevant_disorders": [
+        "R158"
+      ],
+      "stats": {
+        "number_of_genes": 34,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1527",
+      "gene_name": "caveolin 1",
+      "omim_gene": [
+        "601047"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CAV1",
+      "hgnc_symbol": "CAV1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:116164839-116201233",
+            "ensembl_id": "ENSG00000105974"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:116524785-116561184",
+            "ensembl_id": "ENSG00000105974"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-11-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "CAV1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "18390817",
+      "18237401",
+      "18211975",
+      "25898808",
+      "26176221",
+      "27717241",
+      "11739396",
+      "23049990"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "?Lipodystrophy, congenital generalized, type 3, 612526",
+      "Lipodystrophy, familial partial, type 7, 606721"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 546,
+      "hash_id": null,
+      "name": "Lipodystrophy - childhood onset",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.60",
+      "version_created": "2024-11-01T00:51:12.313800Z",
+      "relevant_disorders": [
+        "R158"
+      ],
+      "stats": {
+        "number_of_genes": 34,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "cavin-1",
+        "CGL4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9688",
+      "gene_name": "caveolae associated protein 1",
+      "omim_gene": [
+        "603198"
+      ],
+      "alias_name": [
+        "congenital generalized lipodystrophy 4"
+      ],
+      "gene_symbol": "CAVIN1",
+      "hgnc_symbol": "CAVIN1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:40554470-40575535",
+            "ensembl_id": "ENSG00000177469"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:42402452-42423517",
+            "ensembl_id": "ENSG00000177469"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2017-03-24"
+    },
+    "entity_type": "gene",
+    "entity_name": "CAVIN1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "19726876"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Lipodystrophy, congenital generalized, type 4, 613327"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 546,
+      "hash_id": null,
+      "name": "Lipodystrophy - childhood onset",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.60",
+      "version_created": "2024-11-01T00:51:12.313800Z",
+      "relevant_disorders": [
+        "R158"
+      ],
+      "stats": {
+        "number_of_genes": 34,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MASS",
+        "OCTD",
+        "SGS"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3603",
+      "gene_name": "fibrillin 1",
+      "omim_gene": [
+        "134797"
+      ],
+      "alias_name": [
+        "Marfan syndrome",
+        "asprosin"
+      ],
+      "gene_symbol": "FBN1",
+      "hgnc_symbol": "FBN1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:48700503-48938046",
+            "ensembl_id": "ENSG00000166147"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:48408306-48645849",
+            "ensembl_id": "ENSG00000166147"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1987-09-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "FBN1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "20979188",
+      "21594992",
+      "21594993",
+      "24613577",
+      "26860060",
+      "29666143"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Marfan lipodystrophy syndrome, OMIM:616914"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 546,
+      "hash_id": null,
+      "name": "Lipodystrophy - childhood onset",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.60",
+      "version_created": "2024-11-01T00:51:12.313800Z",
+      "relevant_disorders": [
+        "R158"
+      ],
+      "stats": {
+        "number_of_genes": 34,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CD220"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6091",
+      "gene_name": "insulin receptor",
+      "omim_gene": [
+        "147670"
+      ],
+      "alias_name": null,
+      "gene_symbol": "INSR",
+      "hgnc_symbol": "INSR",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:7112266-7294045",
+            "ensembl_id": "ENSG00000171105"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:7112255-7294034",
+            "ensembl_id": "ENSG00000171105"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "INSR",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Diabetes mellitus, insulin-resistant, with acanthosis nigricans, OMIM:610549"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 546,
+      "hash_id": null,
+      "name": "Lipodystrophy - childhood onset",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.60",
+      "version_created": "2024-11-01T00:51:12.313800Z",
+      "relevant_disorders": [
+        "R158"
+      ],
+      "stats": {
+        "number_of_genes": 34,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Kir3.2",
+        "GIRK2",
+        "KATP2",
+        "BIR1",
+        "hiGIRK2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6267",
+      "gene_name": "potassium voltage-gated channel subfamily J member 6",
+      "omim_gene": [
+        "600877"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KCNJ6",
+      "hgnc_symbol": "KCNJ6",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "21:38979678-39288749",
+            "ensembl_id": "ENSG00000157542"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "21:37607376-37916446",
+            "ensembl_id": "ENSG00000157542"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-04-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "KCNJ6",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "25620207",
+      "29852244"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Keppen-Lubinsky syndrome, OMIM:614098",
+      "Keppen-Lubinsky syndrome, MONDO:0013572"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 546,
+      "hash_id": null,
+      "name": "Lipodystrophy - childhood onset",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.60",
+      "version_created": "2024-11-01T00:51:12.313800Z",
+      "relevant_disorders": [
+        "R158"
+      ],
+      "stats": {
+        "number_of_genes": 34,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HSL"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6621",
+      "gene_name": "lipase E, hormone sensitive type",
+      "omim_gene": [
+        "151750"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LIPE",
+      "hgnc_symbol": "LIPE",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:42905659-42931578",
+            "ensembl_id": "ENSG00000079435"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:42401507-42427426",
+            "ensembl_id": "ENSG00000079435"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-02-23"
+    },
+    "entity_type": "gene",
+    "entity_name": "LIPE",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "27862896",
+      "25475467",
+      "24848981"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Lipodystrophy, familial partial, type 6, 615980"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 546,
+      "hash_id": null,
+      "name": "Lipodystrophy - childhood onset",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.60",
+      "version_created": "2024-11-01T00:51:12.313800Z",
+      "relevant_disorders": [
+        "R158"
+      ],
+      "stats": {
+        "number_of_genes": 34,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HGPS",
+        "MADA"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6636",
+      "gene_name": "lamin A/C",
+      "omim_gene": [
+        "150330"
+      ],
+      "alias_name": [
+        "mandibuloacral dysplasia type A"
+      ],
+      "gene_symbol": "LMNA",
+      "hgnc_symbol": "LMNA",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:156052364-156109880",
+            "ensembl_id": "ENSG00000160789"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:156082573-156140089",
+            "ensembl_id": "ENSG00000160789"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-04-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "LMNA",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Eligibility statement prior genetic testing",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Lipodystrophy, familial partial, 2, 151660"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 546,
+      "hash_id": null,
+      "name": "Lipodystrophy - childhood onset",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.60",
+      "version_created": "2024-11-01T00:51:12.313800Z",
+      "relevant_disorders": [
+        "R158"
+      ],
+      "stats": {
+        "number_of_genes": 34,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7506",
+      "gene_name": "metaxin 2",
+      "omim_gene": [
+        "608555"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MTX2",
+      "hgnc_symbol": "MTX2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:177134123-177202753",
+            "ensembl_id": "ENSG00000128654"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:176269395-176338025",
+            "ensembl_id": "ENSG00000128654"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-07-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "MTX2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "32917887"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Mandibuloacral dysplasia",
+      "lipodystrophy",
+      "arterial calcification"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 546,
+      "hash_id": null,
+      "name": "Lipodystrophy - childhood onset",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.60",
+      "version_created": "2024-11-01T00:51:12.313800Z",
+      "relevant_disorders": [
+        "R158"
+      ],
+      "stats": {
+        "number_of_genes": 34,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ34884"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25118",
+      "gene_name": "OTU deubiquitinase with linear linkage specificity",
+      "omim_gene": [
+        "615712"
+      ],
+      "alias_name": [
+        "gumby"
+      ],
+      "gene_symbol": "OTULIN",
+      "hgnc_symbol": "OTULIN",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:14664773-14699820",
+            "ensembl_id": "ENSG00000154124"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:14664664-14699711",
+            "ensembl_id": "ENSG00000154124"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2014-03-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "OTULIN",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "27523608",
+      "27559085"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Autoinflammation, panniculitis, and dermatosis syndrome, OMIM:617099"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 546,
+      "hash_id": null,
+      "name": "Lipodystrophy - childhood onset",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.60",
+      "version_created": "2024-11-01T00:51:12.313800Z",
+      "relevant_disorders": [
+        "R158"
+      ],
+      "stats": {
+        "number_of_genes": 34,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9076",
+      "gene_name": "perilipin 1",
+      "omim_gene": [
+        "170290"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PLIN1",
+      "hgnc_symbol": "PLIN1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:90207596-90222658",
+            "ensembl_id": "ENSG00000166819"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:89664365-89679427",
+            "ensembl_id": "ENSG00000166819"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2009-08-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "PLIN1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "21345103",
+      "30020498",
+      "11371650",
+      "25695774",
+      "25114292",
+      "29747582"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Lipodystrophy, familial partial, type 4, 613877"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 546,
+      "hash_id": null,
+      "name": "Lipodystrophy - childhood onset",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.60",
+      "version_created": "2024-11-01T00:51:12.313800Z",
+      "relevant_disorders": [
+        "R158"
+      ],
+      "stats": {
+        "number_of_genes": 34,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CDC2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9175",
+      "gene_name": "DNA polymerase delta 1, catalytic subunit",
+      "omim_gene": [
+        "174761"
+      ],
+      "alias_name": [
+        "CDC2 homolog (S. cerevisiae)"
+      ],
+      "gene_symbol": "POLD1",
+      "hgnc_symbol": "POLD1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:50887461-50921273",
+            "ensembl_id": "ENSG00000062822"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:50384204-50418018",
+            "ensembl_id": "ENSG00000062822"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-02-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "POLD1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25131834",
+      "26172944",
+      "23770608"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Mandibular hypoplasia, deafness, progeroid features, and lipodystrophy syndrome, 615381"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 546,
+      "hash_id": null,
+      "name": "Lipodystrophy - childhood onset",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.60",
+      "version_created": "2024-11-01T00:51:12.313800Z",
+      "relevant_disorders": [
+        "R158"
+      ],
+      "stats": {
+        "number_of_genes": 34,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PPARG1",
+        "PPARG2",
+        "NR1C3",
+        "PPARgamma"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9236",
+      "gene_name": "peroxisome proliferator activated receptor gamma",
+      "omim_gene": [
+        "601487"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PPARG",
+      "hgnc_symbol": "PPARG",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:12328867-12475855",
+            "ensembl_id": "ENSG00000132170"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:12287368-12434356",
+            "ensembl_id": "ENSG00000132170"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1996-03-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "PPARG",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Insulin resistance, severe, digenic 604367",
+      "Lipodystrophy, familial partial, type 3 604367"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 546,
+      "hash_id": null,
+      "name": "Lipodystrophy - childhood onset",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.60",
+      "version_created": "2024-11-01T00:51:12.313800Z",
+      "relevant_disorders": [
+        "R158"
+      ],
+      "stats": {
+        "number_of_genes": 34,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FACE-1",
+        "Ste24p",
+        "STE24",
+        "HGPS",
+        "PRO1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12877",
+      "gene_name": "zinc metallopeptidase STE24",
+      "omim_gene": [
+        "606480"
+      ],
+      "alias_name": [
+        "Hutchinson-Gilford progeria syndrome",
+        "CAAX prenyl protease 1 homolog"
+      ],
+      "gene_symbol": "ZMPSTE24",
+      "hgnc_symbol": "ZMPSTE24",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:40723779-40759856",
+            "ensembl_id": "ENSG00000084073"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:40258107-40294184",
+            "ensembl_id": "ENSG00000084073"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-09-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "ZMPSTE24",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18435794",
+      "16297189",
+      "20034068",
+      "12913070",
+      "15317753"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Mandibuloacral dysplasia with type B lipodystrophy, 608612"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 546,
+      "hash_id": null,
+      "name": "Lipodystrophy - childhood onset",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.60",
+      "version_created": "2024-11-01T00:51:12.313800Z",
+      "relevant_disorders": [
+        "R158"
+      ],
+      "stats": {
+        "number_of_genes": 34,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

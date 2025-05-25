@@ -1,0 +1,1336 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "AC",
+        "PHP32",
+        "FLJ21558",
+        "ACDase"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:735",
+      "gene_name": "N-acylsphingosine amidohydrolase 1",
+      "omim_gene": [
+        "613468"
+      ],
+      "alias_name": [
+        "acylsphingosine deacylase",
+        "acid ceramidase"
+      ],
+      "gene_symbol": "ASAH1",
+      "hgnc_symbol": "ASAH1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:17913934-17942494",
+            "ensembl_id": "ENSG00000104763"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:18055992-18084998",
+            "ensembl_id": "ENSG00000104763"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-09-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "ASAH1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22703880"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Spinal muscular atrophy with progressive myoclonic epilepsy, OMIM:159950"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 79,
+      "hash_id": "5541ef3dbb5a160c33b964e0",
+      "name": "Paediatric motor neuronopathies",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor and Sensory Disorders of the PNS",
+      "status": "public",
+      "version": "3.10",
+      "version_created": "2025-04-30T16:57:05.161705Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 39,
+        "number_of_strs": 2,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0699"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17208",
+      "gene_name": "BICD cargo adaptor 2",
+      "omim_gene": [
+        "609797"
+      ],
+      "alias_name": null,
+      "gene_symbol": "BICD2",
+      "hgnc_symbol": "BICD2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:95473645-95527094",
+            "ensembl_id": "ENSG00000185963"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:92711363-92764812",
+            "ensembl_id": "ENSG00000185963"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-11-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "BICD2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Spinal muscular atrophy, lower extremity-predominant, 2A, autosomal dominant, OMIM:615290"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 79,
+      "hash_id": "5541ef3dbb5a160c33b964e0",
+      "name": "Paediatric motor neuronopathies",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor and Sensory Disorders of the PNS",
+      "status": "public",
+      "version": "3.10",
+      "version_created": "2025-04-30T16:57:05.161705Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 39,
+        "number_of_strs": 2,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "N27C7-4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15559",
+      "gene_name": "coiled-coil-helix-coiled-coil-helix domain containing 10",
+      "omim_gene": [
+        "615903"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CHCHD10",
+      "hgnc_symbol": "CHCHD10",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:24108021-24110630",
+            "ensembl_id": "ENSG00000250479"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:23765834-23768443",
+            "ensembl_id": "ENSG00000250479"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2008-06-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "CHCHD10",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25428574",
+      "31261376"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Spinal muscular atrophy, Jokela type, OMIM:615048"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 79,
+      "hash_id": "5541ef3dbb5a160c33b964e0",
+      "name": "Paediatric motor neuronopathies",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor and Sensory Disorders of the PNS",
+      "status": "public",
+      "version": "3.10",
+      "version_created": "2025-04-30T16:57:05.161705Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 39,
+        "number_of_strs": 2,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Dnchc1",
+        "HL-3",
+        "p22",
+        "DHC1",
+        "CMT2O"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2961",
+      "gene_name": "dynein cytoplasmic 1 heavy chain 1",
+      "omim_gene": [
+        "600112"
+      ],
+      "alias_name": null,
+      "gene_symbol": "DYNC1H1",
+      "hgnc_symbol": "DYNC1H1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:102430865-102517129",
+            "ensembl_id": "ENSG00000197102"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:101964528-102050792",
+            "ensembl_id": "ENSG00000197102"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-11-24"
+    },
+    "entity_type": "gene",
+    "entity_name": "DYNC1H1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22459677"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Spinal muscular atrophy, lower extremity-predominant 1, AD, OMIM:158600"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 79,
+      "hash_id": "5541ef3dbb5a160c33b964e0",
+      "name": "Paediatric motor neuronopathies",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor and Sensory Disorders of the PNS",
+      "status": "public",
+      "version": "3.10",
+      "version_created": "2025-04-30T16:57:05.161705Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 39,
+        "number_of_strs": 2,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "hRrp40p",
+        "Rrp40p",
+        "RRP40",
+        "CGI-102",
+        "p10",
+        "hRrp-40"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17944",
+      "gene_name": "exosome component 3",
+      "omim_gene": [
+        "606489"
+      ],
+      "alias_name": [
+        "exosome component Rrp40",
+        "CGI-102 protein"
+      ],
+      "gene_symbol": "EXOSC3",
+      "hgnc_symbol": "EXOSC3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:37766975-37801434",
+            "ensembl_id": "ENSG00000107371"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:37766978-37801437",
+            "ensembl_id": "ENSG00000107371"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-03-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "EXOSC3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22544365"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Pontocerebellar hypoplasia, type 1B, OMIM:614678"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 79,
+      "hash_id": "5541ef3dbb5a160c33b964e0",
+      "name": "Paediatric motor neuronopathies",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor and Sensory Disorders of the PNS",
+      "status": "public",
+      "version": "3.10",
+      "version_created": "2025-04-30T16:57:05.161705Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 39,
+        "number_of_strs": 2,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ZFAND7",
+        "SMUBP2",
+        "CATF1",
+        "SMARD1",
+        "HCSA",
+        "HMN6",
+        "CMT2S"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:5542",
+      "gene_name": "immunoglobulin mu binding protein 2",
+      "omim_gene": [
+        "600502"
+      ],
+      "alias_name": [
+        "cardiac transcription factor 1",
+        "zinc finger, AN1-type domain 7"
+      ],
+      "gene_symbol": "IGHMBP2",
+      "hgnc_symbol": "IGHMBP2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:68671310-68708070",
+            "ensembl_id": "ENSG00000132740"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:68903842-68940602",
+            "ensembl_id": "ENSG00000132740"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-12-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "IGHMBP2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "34726235"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert",
+      "UKGTN",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Neuronopathy, distal hereditary motor, type VI, OMIM:604320"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 79,
+      "hash_id": "5541ef3dbb5a160c33b964e0",
+      "name": "Paediatric motor neuronopathies",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor and Sensory Disorders of the PNS",
+      "status": "public",
+      "version": "3.10",
+      "version_created": "2025-04-30T16:57:05.161705Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 39,
+        "number_of_strs": 2,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ11856",
+        "PAR1",
+        "GPCR41",
+        "D15Ertd747e",
+        "RFVT2",
+        "hRFT3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:30224",
+      "gene_name": "solute carrier family 52 member 2",
+      "omim_gene": [
+        "607882"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SLC52A2",
+      "hgnc_symbol": "SLC52A2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:145577795-145584932",
+            "ensembl_id": "ENSG00000185803"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:144354135-144361272",
+            "ensembl_id": "ENSG00000185803"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2012-02-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLC52A2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "22740598",
+      "22864630",
+      "23243084",
+      "24253200",
+      "30343981",
+      "30377535",
+      "31868069",
+      "32909658",
+      "35608644",
+      "36186484"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Brown-Vialetto-Van Laere syndrome 2, MIM# 614707, MONDO:0013867",
+      "Hereditary sensory and autonomic neuropathy, MONDO:0015364"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "treatable"
+    ],
+    "panel": {
+      "id": 79,
+      "hash_id": "5541ef3dbb5a160c33b964e0",
+      "name": "Paediatric motor neuronopathies",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor and Sensory Disorders of the PNS",
+      "status": "public",
+      "version": "3.10",
+      "version_created": "2025-04-30T16:57:05.161705Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 39,
+        "number_of_strs": 2,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "bA371L19.1",
+        "hRFT2",
+        "RFVT3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16187",
+      "gene_name": "solute carrier family 52 member 3",
+      "omim_gene": [
+        "613350"
+      ],
+      "alias_name": [
+        "hypothetical protein LOC113278"
+      ],
+      "gene_symbol": "SLC52A3",
+      "hgnc_symbol": "SLC52A3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:740724-749131",
+            "ensembl_id": "ENSG00000101276"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:760080-776015",
+            "ensembl_id": "ENSG00000101276"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2012-02-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLC52A3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "20206331",
+      "20920669"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Brown-Vialetto-Van Laere syndrome 1, OMIM:211530"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 79,
+      "hash_id": "5541ef3dbb5a160c33b964e0",
+      "name": "Paediatric motor neuronopathies",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor and Sensory Disorders of the PNS",
+      "status": "public",
+      "version": "3.10",
+      "version_created": "2025-04-30T16:57:05.161705Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 39,
+        "number_of_strs": 2,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BCD541",
+        "SMNT",
+        "SMA1",
+        "SMA2",
+        "SMA3",
+        "GEMIN1",
+        "TDRD16A"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11117",
+      "gene_name": "survival of motor neuron 1, telomeric",
+      "omim_gene": [
+        "600354"
+      ],
+      "alias_name": [
+        "gemin-1",
+        "tudor domain containing 16A"
+      ],
+      "gene_symbol": "SMN1",
+      "hgnc_symbol": "SMN1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:70220768-70249769",
+            "ensembl_id": "ENSG00000172062"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:70925030-70953942",
+            "ensembl_id": "ENSG00000172062"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1996-12-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "SMN1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "7813012",
+      "32644125",
+      "32644120"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Spinal muscular atrophy 1, OMIM:253300",
+      "Spinal muscular atrophy 2, OMIM:253550",
+      "Spinal muscular atrophy 3, OMIM:253400",
+      "Spinal muscular atrophy 4, OMIM:271150"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "cnv",
+      "gene-therapy-trial"
+    ],
+    "panel": {
+      "id": 79,
+      "hash_id": "5541ef3dbb5a160c33b964e0",
+      "name": "Paediatric motor neuronopathies",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor and Sensory Disorders of the PNS",
+      "status": "public",
+      "version": "3.10",
+      "version_created": "2025-04-30T16:57:05.161705Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 39,
+        "number_of_strs": 2,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ21439"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11226",
+      "gene_name": "SPG11, spatacsin vesicle trafficking associated",
+      "omim_gene": [
+        "610844"
+      ],
+      "alias_name": [
+        "spatacsin"
+      ],
+      "gene_symbol": "SPG11",
+      "hgnc_symbol": "SPG11",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:44854894-44955876",
+            "ensembl_id": "ENSG00000104133"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:44562696-44663678",
+            "ensembl_id": "ENSG00000104133"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-10-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "SPG11",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20110243"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Amyotrophic lateral sclerosis 5, juvenile, OMIM:602099"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 79,
+      "hash_id": "5541ef3dbb5a160c33b964e0",
+      "name": "Paediatric motor neuronopathies",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor and Sensory Disorders of the PNS",
+      "status": "public",
+      "version": "3.10",
+      "version_created": "2025-04-30T16:57:05.161705Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 39,
+        "number_of_strs": 2,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HsT17391",
+        "ZC2HC5"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12310",
+      "gene_name": "thyroid hormone receptor interactor 4",
+      "omim_gene": [
+        "604501"
+      ],
+      "alias_name": [
+        "zinc finger, C2HC5-type"
+      ],
+      "gene_symbol": "TRIP4",
+      "hgnc_symbol": "TRIP4",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:64679947-64747502",
+            "ensembl_id": "ENSG00000103671"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:64387748-64455303",
+            "ensembl_id": "ENSG00000103671"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-03-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "TRIP4",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26924529"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Spinal muscular atrophy with congenital bone fractures 1, OMIM:616866",
+      "Prenatal-onset spinal muscular atrophy with congenital bone fractures, MONDO:0000209",
+      "Spinal muscular atrophy with congenital bone fractures 1, MONDO:0014806"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 79,
+      "hash_id": "5541ef3dbb5a160c33b964e0",
+      "name": "Paediatric motor neuronopathies",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor and Sensory Disorders of the PNS",
+      "status": "public",
+      "version": "3.10",
+      "version_created": "2025-04-30T16:57:05.161705Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 39,
+        "number_of_strs": 2,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "OTRPC4",
+        "TRP12",
+        "VROAC",
+        "VRL-2",
+        "VR-OAC",
+        "CMT2C"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18083",
+      "gene_name": "transient receptor potential cation channel subfamily V member 4",
+      "omim_gene": [
+        "605427"
+      ],
+      "alias_name": [
+        "osmosensitive transient receptor potential channel 4"
+      ],
+      "gene_symbol": "TRPV4",
+      "hgnc_symbol": "TRPV4",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:110220890-110271212",
+            "ensembl_id": "ENSG00000111199"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:109783085-109833401",
+            "ensembl_id": "ENSG00000111199"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-01-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "TRPV4",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20037588, 20037586, 20037587"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Distal Congenital Nonprogressive Spinal Muscular Atrophy",
+      "Brachyolmia type 3, OMIM:113500"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 79,
+      "hash_id": "5541ef3dbb5a160c33b964e0",
+      "name": "Paediatric motor neuronopathies",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor and Sensory Disorders of the PNS",
+      "status": "public",
+      "version": "3.10",
+      "version_created": "2025-04-30T16:57:05.161705Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 39,
+        "number_of_strs": 2,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "UBE1X",
+        "POC20",
+        "CFAP124"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12469",
+      "gene_name": "ubiquitin like modifier activating enzyme 1",
+      "omim_gene": [
+        "314370"
+      ],
+      "alias_name": [
+        "UBA1, ubiquitin-activating enzyme E1 homolog (yeast)",
+        "POC20 centriolar protein homolog (Chlamydomonas)"
+      ],
+      "gene_symbol": "UBA1",
+      "hgnc_symbol": "UBA1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:47050260-47074527",
+            "ensembl_id": "ENSG00000130985"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:47190861-47215128",
+            "ensembl_id": "ENSG00000130985"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-11-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "UBA1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23518311"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Spinal muscular atrophy, X-linked 2, infantile, OMIM:301830"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 79,
+      "hash_id": "5541ef3dbb5a160c33b964e0",
+      "name": "Paediatric motor neuronopathies",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor and Sensory Disorders of the PNS",
+      "status": "public",
+      "version": "3.10",
+      "version_created": "2025-04-30T16:57:05.161705Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 39,
+        "number_of_strs": 2,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12718",
+      "gene_name": "vaccinia related kinase 1",
+      "omim_gene": [
+        "602168"
+      ],
+      "alias_name": null,
+      "gene_symbol": "VRK1",
+      "hgnc_symbol": "VRK1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:97263641-97398059",
+            "ensembl_id": "ENSG00000100749"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:96797304-96931722",
+            "ensembl_id": "ENSG00000100749"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-06-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "VRK1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "19646678, 27281532"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Pontocerebellar hypoplasia type 1A, OMIM:607596"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 79,
+      "hash_id": "5541ef3dbb5a160c33b964e0",
+      "name": "Paediatric motor neuronopathies",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor and Sensory Disorders of the PNS",
+      "status": "public",
+      "version": "3.10",
+      "version_created": "2025-04-30T16:57:05.161705Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 39,
+        "number_of_strs": 2,
+        "number_of_regions": 5
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "Component Of Super Panel",
+          "slug": "component-of-super-panel",
+          "description": "This panel is a component of a Super Panel"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

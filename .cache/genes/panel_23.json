@@ -1,0 +1,238 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0253",
+        "APH2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17091",
+      "gene_name": "nicastrin",
+      "omim_gene": [
+        "605254"
+      ],
+      "alias_name": null,
+      "gene_symbol": "NCSTN",
+      "hgnc_symbol": "NCSTN",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:160313062-160328742",
+            "ensembl_id": "ENSG00000162736"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:160343272-160358952",
+            "ensembl_id": "ENSG00000162736"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-02-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "NCSTN",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26663538",
+      "26463457",
+      "26224166",
+      "22834455",
+      "22759192",
+      "20929727",
+      "22622421"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Acne inversa, familial, 1, 142690",
+      "hidradenitis suppurativa"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 23,
+      "hash_id": "5885e9db8f620309044f8a0a",
+      "name": "Familial hidradenitis suppurativa",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Skin adnexa disorders",
+      "status": "public",
+      "version": "1.4",
+      "version_created": "2024-01-24T12:11:50.529749Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 11,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FAD",
+        "S182",
+        "PS1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9508",
+      "gene_name": "presenilin 1",
+      "omim_gene": [
+        "104311"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PSEN1",
+      "hgnc_symbol": "PSEN1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:73603126-73690399",
+            "ensembl_id": "ENSG00000080815"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:73136418-73223691",
+            "ensembl_id": "ENSG00000080815"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-11-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "PSEN1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20929727"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Acne inversa, familial, 3, 613737"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 23,
+      "hash_id": "5885e9db8f620309044f8a0a",
+      "name": "Familial hidradenitis suppurativa",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Skin adnexa disorders",
+      "status": "public",
+      "version": "1.4",
+      "version_created": "2024-01-24T12:11:50.529749Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 11,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PEN2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:30100",
+      "gene_name": "presenilin enhancer gamma-secretase subunit",
+      "omim_gene": [
+        "607632"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PSENEN",
+      "hgnc_symbol": "PSENEN",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:36236015-36237911",
+            "ensembl_id": "ENSG00000205155"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:35745114-35747519",
+            "ensembl_id": "ENSG00000205155"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-02-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "PSENEN",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27900998",
+      "21412258",
+      "20929727"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Acne inversa, familial, 2, 613736",
+      "Acne inversa (AI)",
+      "hidradenitis suppurativa"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 23,
+      "hash_id": "5885e9db8f620309044f8a0a",
+      "name": "Familial hidradenitis suppurativa",
+      "disease_group": "Dermatological disorders",
+      "disease_sub_group": "Skin adnexa disorders",
+      "status": "public",
+      "version": "1.4",
+      "version_created": "2024-01-24T12:11:50.529749Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 11,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

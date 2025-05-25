@@ -1,0 +1,2579 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "BRAF1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1097",
+      "gene_name": "B-Raf proto-oncogene, serine/threonine kinase",
+      "omim_gene": [
+        "164757"
+      ],
+      "alias_name": null,
+      "gene_symbol": "BRAF",
+      "hgnc_symbol": "BRAF",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:140419127-140624564",
+            "ensembl_id": "ENSG00000157764"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:140719327-140924764",
+            "ensembl_id": "ENSG00000157764"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-07-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "BRAF",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "33795686"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Expert review"
+    ],
+    "phenotypes": [
+      "Cardiofaciocutaneous syndrome, OMIM:115150",
+      "cardiofaciocutaneous syndrome, MONDO:0015280"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ATK",
+        "XLA",
+        "PSCTK1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1133",
+      "gene_name": "Bruton tyrosine kinase",
+      "omim_gene": [
+        "300300"
+      ],
+      "alias_name": [
+        "Bruton's tyrosine kinase"
+      ],
+      "gene_symbol": "BTK",
+      "hgnc_symbol": "BTK",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:100604435-100641183",
+            "ensembl_id": "ENSG00000010671"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:101349447-101390796",
+            "ensembl_id": "ENSG00000010671"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "BTK",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "8013627",
+      "7849697",
+      "9554752"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Isolated growth hormone deficiency, type III, with agammaglobulinemia (307200)"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1416",
+        "FLJ20357",
+        "FLJ20361"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20626",
+      "gene_name": "chromodomain helicase DNA binding protein 7",
+      "omim_gene": [
+        "608892"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CHD7",
+      "hgnc_symbol": "CHD7",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:61591337-61779465",
+            "ensembl_id": "ENSG00000171316"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:60678778-60868028",
+            "ensembl_id": "ENSG00000171316"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "CHD7",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center"
+    ],
+    "phenotypes": [
+      "CHARGE syndrome (214800)",
+      "Hypogonadotropic hypogonadism 5 with or without anosmia (612370)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "AIGF"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3686",
+      "gene_name": "fibroblast growth factor 8",
+      "omim_gene": [
+        "600483"
+      ],
+      "alias_name": [
+        "androgen-induced growth factor"
+      ],
+      "gene_symbol": "FGF8",
+      "hgnc_symbol": "FGF8",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:103529899-103535854",
+            "ensembl_id": "ENSG00000107831"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:101770130-101780369",
+            "ensembl_id": "ENSG00000107831"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-08-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "FGF8",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22319038",
+      "21832120",
+      "20463092"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center"
+    ],
+    "phenotypes": [
+      "Hypogonadotropic hypogonadism 6 with or without anosmia (612702)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "CEK",
+        "FLG",
+        "BFGFR",
+        "N-SAM",
+        "CD331"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3688",
+      "gene_name": "fibroblast growth factor receptor 1",
+      "omim_gene": [
+        "136350"
+      ],
+      "alias_name": [
+        "Pfeiffer syndrome"
+      ],
+      "gene_symbol": "FGFR1",
+      "hgnc_symbol": "FGFR1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:38268656-38326352",
+            "ensembl_id": "ENSG00000077782"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:38411138-38468834",
+            "ensembl_id": "ENSG00000077782"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-02-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "FGFR1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22319038",
+      "25759380"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Hypogonadotropic hypogonadism 2 with or without anosmia, OMIM:147950",
+      "Hartsfield syndrome, OMIM:615465",
+      "Pfeiffer syndrome, OMIM:101600",
+      "Jackson-Weiss syndrome, OMIM:123150"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:5022",
+      "gene_name": "forkhead box A2",
+      "omim_gene": [
+        "600288"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FOXA2",
+      "hgnc_symbol": "FOXA2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:22561643-22566093",
+            "ensembl_id": "ENSG00000125798"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:22581005-22585455",
+            "ensembl_id": "ENSG00000125798"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-09-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "FOXA2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "28973288",
+      "30414530",
+      "29329447"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "No OMIM number",
+      "Congenital hypopituitarism",
+      "Congenital hyperinsulinism"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [
+      "gene-checked"
+    ],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GH-N",
+        "GHN",
+        "GH",
+        "hGH-N"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4261",
+      "gene_name": "growth hormone 1",
+      "omim_gene": [
+        "139250"
+      ],
+      "alias_name": [
+        "pituitary growth hormone",
+        "somatotropin"
+      ],
+      "gene_symbol": "GH1",
+      "hgnc_symbol": "GH1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:61994560-61996179",
+            "ensembl_id": "ENSG00000259384"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:63917200-63918838",
+            "ensembl_id": "ENSG00000259384"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "GH1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Growth hormone deficiency, isolated, type IA, OMIM:262400",
+      "Growth hormone deficiency, isolated, type IB, OMIM:612781",
+      "Growth hormone deficiency, isolated, type II, OMIM:173100"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GHBP"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4263",
+      "gene_name": "growth hormone receptor",
+      "omim_gene": [
+        "600946"
+      ],
+      "alias_name": [
+        "growth hormone binding protein"
+      ],
+      "gene_symbol": "GHR",
+      "hgnc_symbol": "GHR",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:42423879-42721979",
+            "ensembl_id": "ENSG00000112964"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:42423777-42721878",
+            "ensembl_id": "ENSG00000112964"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-06-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "GHR",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Laron dwarfism, OMIM:262500",
+      "Growth hormone insensitivity, partial, OMIM:604271",
+      "Increased responsiveness to growth hormone, OMIM:604271"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4266",
+      "gene_name": "growth hormone releasing hormone receptor",
+      "omim_gene": [
+        "139191"
+      ],
+      "alias_name": null,
+      "gene_symbol": "GHRHR",
+      "hgnc_symbol": "GHRHR",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:30978284-31032869",
+            "ensembl_id": "ENSG00000106128"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:30938669-30993254",
+            "ensembl_id": "ENSG00000106128"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "GHRHR",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Growth hormone deficiency, isolated, type IV (618157)"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4267",
+      "gene_name": "growth hormone secretagogue receptor",
+      "omim_gene": [
+        "601898"
+      ],
+      "alias_name": null,
+      "gene_symbol": "GHSR",
+      "hgnc_symbol": "GHSR",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:172162923-172166246",
+            "ensembl_id": "ENSG00000121853"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:172445133-172448456",
+            "ensembl_id": "ENSG00000121853"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-09-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "GHSR",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25557026",
+      "19789204"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Growth hormone deficiency, isolated partial (615925)"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "THP2",
+        "HPE9",
+        "THP1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4318",
+      "gene_name": "GLI family zinc finger 2",
+      "omim_gene": [
+        "165230"
+      ],
+      "alias_name": [
+        "tax-responsive element-2 holding protein",
+        "tax helper protein 1",
+        "tax helper protein 2"
+      ],
+      "gene_symbol": "GLI2",
+      "hgnc_symbol": "GLI2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:121493199-121750229",
+            "ensembl_id": "ENSG00000074047"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:120735623-120992653",
+            "ensembl_id": "ENSG00000074047"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-05-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "GLI2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "14581620",
+      "25878059"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center",
+      "UKGTN",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Culler-Jones syndrome (615849)",
+      "Holoprosencephaly 9 (610829)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PAP-A",
+        "PAPA",
+        "PAPA1",
+        "PAPB",
+        "ACLS",
+        "PPDIV"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4319",
+      "gene_name": "GLI family zinc finger 3",
+      "omim_gene": [
+        "165240"
+      ],
+      "alias_name": [
+        "zinc finger protein GLI3",
+        "oncogene GLI3",
+        "DNA-binding protein"
+      ],
+      "gene_symbol": "GLI3",
+      "hgnc_symbol": "GLI3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:42000548-42277469",
+            "ensembl_id": "ENSG00000106571"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:41960950-42237870",
+            "ensembl_id": "ENSG00000106571"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-05-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "GLI3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24736735",
+      "15739154"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Greig cephalopolysyndactyly syndrome, OMIM:175700",
+      "Pallister-Hall syndrome, OMIM:146510"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "LHRHR"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4421",
+      "gene_name": "gonadotropin releasing hormone receptor",
+      "omim_gene": [
+        "138850"
+      ],
+      "alias_name": null,
+      "gene_symbol": "GNRHR",
+      "hgnc_symbol": "GNRHR",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:68605046-68620078",
+            "ensembl_id": "ENSG00000109163"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:67739328-67754360",
+            "ensembl_id": "ENSG00000109163"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-01-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "GNRHR",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Hypogonadotropic hypogonadism 7 without anosmia (146110)"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "RPX",
+        "ANF"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4877",
+      "gene_name": "HESX homeobox 1",
+      "omim_gene": [
+        "601802"
+      ],
+      "alias_name": null,
+      "gene_symbol": "HESX1",
+      "hgnc_symbol": "HESX1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:57231944-57260549",
+            "ensembl_id": "ENSG00000163666"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:57197843-57226521",
+            "ensembl_id": "ENSG00000163666"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-11-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "HESX1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "14561704",
+      "16940453",
+      "11136712",
+      "26781211"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Growth hormone deficiency with pituitary anomalies, OMIM:182230",
+      "Pituitary hormone deficiency, combined, 5, OMIM:182230",
+      "Septooptic dysplasia, OMIM:182230"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DMC1",
+        "HID-1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15736",
+      "gene_name": "HID1 domain containing",
+      "omim_gene": [
+        "605752"
+      ],
+      "alias_name": [
+        "downregulated in multiple cancer 1"
+      ],
+      "gene_symbol": "HID1",
+      "hgnc_symbol": "HID1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:72946838-72969261",
+            "ensembl_id": "ENSG00000167861"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:74950743-74973166",
+            "ensembl_id": "ENSG00000167861"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2012-10-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "HID1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "33999436"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Syndromic infantile encephalopathy",
+      "Hypopituitarism",
+      "Developmental and epileptic encephalopathy 105 with hypopituitarism, OMIM:619983"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0364",
+        "IGDC1",
+        "IGCD1",
+        "INHBP",
+        "MGC75490",
+        "PGSF2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:5948",
+      "gene_name": "immunoglobulin superfamily member 1",
+      "omim_gene": [
+        "300137"
+      ],
+      "alias_name": null,
+      "gene_symbol": "IGSF1",
+      "hgnc_symbol": "IGSF1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:130407480-130533677",
+            "ensembl_id": "ENSG00000147255"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:131273506-131578899",
+            "ensembl_id": "ENSG00000147255"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-10-27"
+    },
+    "entity_type": "gene",
+    "entity_name": "IGSF1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23966245",
+      "23143598",
+      "26302767"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Radboud University Medical Center"
+    ],
+    "phenotypes": [
+      "Hypothyroidism, central, and testicular enlargement, OMIM:300888"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Kv7.1",
+        "KCNA8",
+        "KVLQT1",
+        "JLNS1",
+        "LQT1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6294",
+      "gene_name": "potassium voltage-gated channel subfamily Q member 1",
+      "omim_gene": [
+        "607542"
+      ],
+      "alias_name": [
+        "Jervell and Lange-Nielsen syndrome 1"
+      ],
+      "gene_symbol": "KCNQ1",
+      "hgnc_symbol": "KCNQ1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:2465914-2870339",
+            "ensembl_id": "ENSG00000053918"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:2444684-2849109",
+            "ensembl_id": "ENSG00000053918"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-02-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "KCNQ1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "29097701",
+      "36077086"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Literature",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Long QT syndrome 1 (192500)",
+      "Pituitary hormone deficiency"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6595",
+      "gene_name": "LIM homeobox 3",
+      "omim_gene": [
+        "600577"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LHX3",
+      "hgnc_symbol": "LHX3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:139088096-139096955",
+            "ensembl_id": "ENSG00000107187"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:136196250-136205109",
+            "ensembl_id": "ENSG00000107187"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-03-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "LHX3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Pituitary hormone deficiency, combined, 3 (221750)"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Gsh4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:21734",
+      "gene_name": "LIM homeobox 4",
+      "omim_gene": [
+        "602146"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LHX4",
+      "hgnc_symbol": "LHX4",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:180199421-180249380",
+            "ensembl_id": "ENSG00000121454"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:180230286-180278982",
+            "ensembl_id": "ENSG00000121454"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-07-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "LHX4",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18073311",
+      "11567216",
+      "18445675"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Pituitary hormone deficiency, combined, 4 (262700)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8522",
+      "gene_name": "orthodenticle homeobox 2",
+      "omim_gene": [
+        "600037"
+      ],
+      "alias_name": null,
+      "gene_symbol": "OTX2",
+      "hgnc_symbol": "OTX2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:57267425-57277197",
+            "ensembl_id": "ENSG00000165588"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:56799905-56810479",
+            "ensembl_id": "ENSG00000165588"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-02-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "OTX2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18728160",
+      "18628516",
+      "22715480",
+      "19965921"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Pituitary hormone deficiency, combined, 6 (613986)",
+      "Microphthalmia, syndromic 5 (610125)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "IGDS",
+        "RS",
+        "Brx1",
+        "Otlx2",
+        "ARP1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9005",
+      "gene_name": "paired like homeodomain 2",
+      "omim_gene": [
+        "601542"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PITX2",
+      "hgnc_symbol": "PITX2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:111538579-111563279",
+            "ensembl_id": "ENSG00000164093"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:110617423-110642123",
+            "ensembl_id": "ENSG00000164093"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-10-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "PITX2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Axenfeld-Rieger syndrome, type 1 (180500)",
+      "Anterior segment dysgenesis 4 (137600)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NTE",
+        "sws",
+        "iPLA2delta",
+        "SPG39"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16268",
+      "gene_name": "patatin like phospholipase domain containing 6",
+      "omim_gene": [
+        "603197"
+      ],
+      "alias_name": [
+        "neuropathy target esterase"
+      ],
+      "gene_symbol": "PNPLA6",
+      "hgnc_symbol": "PNPLA6",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:7598890-7626650",
+            "ensembl_id": "ENSG00000032444"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:7534004-7561764",
+            "ensembl_id": "ENSG00000032444"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-07-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "PNPLA6",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25033069"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center"
+    ],
+    "phenotypes": [
+      "Boucher-Neuhauser syndrome (215470)",
+      "Oliver-McFarlane syndrome (275400)",
+      "Spastic paraplegia 39, autosomal recessive (612020)"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GHF-1",
+        "POU1F1a"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9210",
+      "gene_name": "POU class 1 homeobox 1",
+      "omim_gene": [
+        "173110"
+      ],
+      "alias_name": [
+        "growth hormone factor 1"
+      ],
+      "gene_symbol": "POU1F1",
+      "hgnc_symbol": "POU1F1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:87308554-87325737",
+            "ensembl_id": "ENSG00000064835"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:87259404-87276587",
+            "ensembl_id": "ENSG00000064835"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-01-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "POU1F1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Pituitary hormone deficiency, combined or isolated, 1, OMIM:613038"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GPR73b",
+        "PKR2",
+        "GPRg2",
+        "dJ680N4.3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15836",
+      "gene_name": "prokineticin receptor 2",
+      "omim_gene": [
+        "607123"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PROKR2",
+      "hgnc_symbol": "PROKR2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:5282317-5297378",
+            "ensembl_id": "ENSG00000101292"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:5302040-5314369",
+            "ensembl_id": "ENSG00000101292"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-02-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "PROKR2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25759380",
+      "22319038",
+      "25678757"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center"
+    ],
+    "phenotypes": [
+      "Hypogonadotropic hypogonadism 3 with or without anosmia (244200)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9455",
+      "gene_name": "PROP paired-like homeobox 1",
+      "omim_gene": [
+        "601538"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PROP1",
+      "hgnc_symbol": "PROP1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:177419236-177423243",
+            "ensembl_id": "ENSG00000175325"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:177992235-177996242",
+            "ensembl_id": "ENSG00000175325"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-02-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "PROP1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Pituitary hormone deficiency, combined, 2 (262600)"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1839",
+        "FLJ20008",
+        "RBM40",
+        "SNRNP65"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18666",
+      "gene_name": "RNA binding region (RNP1, RRM) containing 3",
+      "omim_gene": null,
+      "alias_name": [
+        "U11/U12 snRNP 65K"
+      ],
+      "gene_symbol": "RNPC3",
+      "hgnc_symbol": "RNPC3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:104068313-104097861",
+            "ensembl_id": "ENSG00000185946"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:103525691-103555239",
+            "ensembl_id": "ENSG00000185946"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-09-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "RNPC3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "24480542",
+      "29866761",
+      "32462814",
+      "33650182",
+      "34906446"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Expert Review",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Pituitary hormone deficiency, combined or isolated 7, OMIM:618160",
+      "isolated growth hormone deficiency, type 5, MONDO:0032569"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "gene-checked"
+    ],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11195",
+      "gene_name": "SRY-box 2",
+      "omim_gene": [
+        "184429"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SOX2",
+      "hgnc_symbol": "SOX2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:181429714-181432221",
+            "ensembl_id": "ENSG00000181449"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:181711924-181714436",
+            "ensembl_id": "ENSG00000181449"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-11-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "SOX2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "16932809",
+      "30450772",
+      "29371155"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Microphthalmia, syndromic 3, OMIM:206900",
+      "anophthalmia/microphthalmia-esophageal atresia syndrome, MONDO:0008799"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11199",
+      "gene_name": "SRY-box 3",
+      "omim_gene": [
+        "313430"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SOX3",
+      "hgnc_symbol": "SOX3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:139585152-139587225",
+            "ensembl_id": "ENSG00000134595"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:140502985-140505116",
+            "ensembl_id": "ENSG00000134595"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-11-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "SOX3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21289259",
+      "24737742",
+      "24346842",
+      "15800844"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Mental retardation, X-linked, with isolated growth hormone deficiency, OMIM:300123",
+      "Intellectual disability, X-linked, with panhypopituitarism, MONDO:0010252",
+      "Panhypopituitarism, X-linked, OMIM:312000",
+      "Panhypopituitarism, X-linked, MONDO:0010712"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ30899",
+        "dJ310J6.1",
+        "FLJ34235",
+        "bA57L9.1",
+        "BROMI"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:21485",
+      "gene_name": "TBC1 domain family member 32",
+      "omim_gene": [
+        "615867"
+      ],
+      "alias_name": [
+        "broad-minded homolog"
+      ],
+      "gene_symbol": "TBC1D32",
+      "hgnc_symbol": "TBC1D32",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:121400640-121655891",
+            "ensembl_id": "ENSG00000146350"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:121079494-121334745",
+            "ensembl_id": "ENSG00000146350"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2013-07-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "TBC1D32",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24285566",
+      "32060556",
+      "35875813"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Expert review"
+    ],
+    "phenotypes": [
+      "Syndromic Hypopituitarism",
+      "orofaciodigital syndrome"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "gene-checked"
+    ],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "dj747L4.1",
+        "TPIT"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11596",
+      "gene_name": "T-box 19",
+      "omim_gene": [
+        "604614"
+      ],
+      "alias_name": [
+        "TBS 19"
+      ],
+      "gene_symbol": "TBX19",
+      "hgnc_symbol": "TBX19",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:168250278-168283664",
+            "ensembl_id": "ENSG00000143178"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:168281040-168314426",
+            "ensembl_id": "ENSG00000143178"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-02-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "TBX19",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11290323",
+      "15476446",
+      "22170728"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Adrenocorticotropic hormone deficiency (201400)"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 483,
+      "hash_id": null,
+      "name": "Pituitary hormone deficiency",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:07:58.216869Z",
+      "relevant_disorders": [
+        "R159"
+      ],
+      "stats": {
+        "number_of_genes": 64,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

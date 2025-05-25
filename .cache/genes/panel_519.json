@@ -1,0 +1,5984 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "Ptop",
+        "Pip1",
+        "Tpp1",
+        "Tint1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25070",
+      "gene_name": "ACD, shelterin complex subunit and telomerase recruitment factor",
+      "omim_gene": [
+        "609377"
+      ],
+      "alias_name": [
+        "TIN2 interacting protein 1",
+        "POT1 and TIN2 organizing protein"
+      ],
+      "gene_symbol": "ACD",
+      "hgnc_symbol": "ACD",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:67691415-67694713",
+            "ensembl_id": "ENSG00000102977"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:67657512-67660815",
+            "ensembl_id": "ENSG00000102977"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-01-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "ACD",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25233904",
+      "25205116"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "NHS GMS",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Dyskeratosis congenita, autosomal dominant 6, OMIM:616553",
+      "Dyskeratosis congenita, autosomal recessive 7, OMIM:616553"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ADGF"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1839",
+      "gene_name": "adenosine deaminase 2",
+      "omim_gene": [
+        "607575"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ADA2",
+      "hgnc_symbol": "ADA2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:17660194-17702879",
+            "ensembl_id": "ENSG00000093072"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:17178790-17221989",
+            "ensembl_id": "ENSG00000093072"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2017-02-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "ADA2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25075847",
+      "24552285",
+      "24552284"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Vasculitis, autoinflammation, immunodeficiency, and hematologic defects syndrome, OMIM:615688",
+      "Sneddon syndrome, OMIM:182410",
+      "Diamond-Blackfan Anemia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:362",
+      "gene_name": "adenylate kinase 2",
+      "omim_gene": [
+        "103020"
+      ],
+      "alias_name": null,
+      "gene_symbol": "AK2",
+      "hgnc_symbol": "AK2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:33473585-33546597",
+            "ensembl_id": "ENSG00000004455"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:33007940-33080996",
+            "ensembl_id": "ENSG00000004455"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "AK2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "19043416",
+      "19043417",
+      "23014587",
+      "31673062",
+      "32532877"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Reticular dysgenesis, 267500"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1074"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:29186",
+      "gene_name": "ankyrin repeat domain 26",
+      "omim_gene": [
+        "610855"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ANKRD26",
+      "hgnc_symbol": "ANKRD26",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:27280843-27389421",
+            "ensembl_id": "ENSG00000107890"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:26991914-27100498",
+            "ensembl_id": "ENSG00000107890"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-02-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "ANKRD26",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "2121161",
+      "20626622"
+    ],
+    "evidence": [
+      "Expert review Green",
+      "North West GLH",
+      "Wessex and West Midlands GLH",
+      "Expert Review Green",
+      "Yorkshire and North East GLH",
+      "NHS GMS",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Thrombocytopenia 2, 188000"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HSP78",
+        "SKD3",
+        "FLJ13152",
+        "ANKCLB"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:30664",
+      "gene_name": "ClpB homolog, mitochondrial AAA ATPase chaperonin",
+      "omim_gene": [
+        "616254"
+      ],
+      "alias_name": [
+        "suppressor of potassium transport defect 3",
+        "ankyrin-repeat containing bacterial clp fusion"
+      ],
+      "gene_symbol": "CLPB",
+      "hgnc_symbol": "CLPB",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:72003469-72145692",
+            "ensembl_id": "ENSG00000162129"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:72292425-72434680",
+            "ensembl_id": "ENSG00000162129"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-10-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "CLPB",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25597510",
+      "25597511",
+      "25650066",
+      "26916670",
+      "28687938",
+      "34140661",
+      "34115842"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert review Red",
+      "NHS GMS",
+      "North West GLH",
+      "London South GLH",
+      "Yorkshire and North East GLH",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "3-methylglutaconic aciduria, type VIIB, autosomal recessive, OMIM:616271",
+      "3-methylglutaconic aciduria, type VIIA, autosomal dominant, OMIM:619835",
+      "Neutropenia, severe congenital, 9, autosomal dominant, OMIM:619813"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GCSFR"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2439",
+      "gene_name": "colony stimulating factor 3 receptor",
+      "omim_gene": [
+        "138971"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CSF3R",
+      "hgnc_symbol": "CSF3R",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:36931644-36948879",
+            "ensembl_id": "ENSG00000119535"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:36466043-36483278",
+            "ensembl_id": "ENSG00000119535"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1990-12-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "CSF3R",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26324699",
+      "12203110",
+      "19620628"
+    ],
+    "evidence": [
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Expert Review Green",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Neutropenia, severe congenital, 7, autosomal recessive, 617014",
+      "617014 Neutropenia, severe congenital, 7",
+      "617014 Neutropenia, severe congenital, 7, autosomal recessive",
+      "Severe congenital neutropenia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ22170",
+        "AAF132"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:26169",
+      "gene_name": "CST telomere replication complex component 1",
+      "omim_gene": [
+        "613129"
+      ],
+      "alias_name": [
+        "conserved telomere maintenance component 1",
+        "alpha accessory factor 132",
+        "conserved telomere capping protein 1"
+      ],
+      "gene_symbol": "CTC1",
+      "hgnc_symbol": "CTC1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:8130191-8151362",
+            "ensembl_id": "ENSG00000178971"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:8224821-8248044",
+            "ensembl_id": "ENSG00000178971"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2011-02-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "CTC1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22532422",
+      "22899577",
+      "22267198",
+      "22387016"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Cerebroretinal microangiopathy with calcifications and cysts/CTC1 related Dyskeratosis Congenita",
+      "Dyskeratosis Congenita, Recessive",
+      "Inherited Bone Marrow Failure Syndromes",
+      "612199 Coats plus syndrome",
+      "Dyskeratosis congenita"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CMKAR2",
+        "CD182"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6027",
+      "gene_name": "C-X-C motif chemokine receptor 2",
+      "omim_gene": [
+        "146928"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CXCR2",
+      "hgnc_symbol": "CXCR2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:218990012-219001976",
+            "ensembl_id": "ENSG00000180871"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:218125289-218137253",
+            "ensembl_id": "ENSG00000180871"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2009-11-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "CXCR2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "24777453",
+      "34854278"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "?WHIM syndrome 2, OMIM:619407"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "LESTR",
+        "NPY3R",
+        "HM89",
+        "NPYY3R",
+        "D2S201E",
+        "fusin",
+        "HSY3RR",
+        "NPYR",
+        "CD184"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2561",
+      "gene_name": "C-X-C motif chemokine receptor 4",
+      "omim_gene": [
+        "162643"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CXCR4",
+      "hgnc_symbol": "CXCR4",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:136871919-136875735",
+            "ensembl_id": "ENSG00000121966"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:136114349-136118165",
+            "ensembl_id": "ENSG00000121966"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-09-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "CXCR4",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "10767001",
+      "12692554"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Warts, hypogammaglobulinemia, infections, and myelokathexis, Myelokathexis, isolated",
+      "193670 WHIM syndrome",
+      "WHIM syndrome, 193670",
+      "Severe congenital neutropenia"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HCS",
+        "CYC"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:19986",
+      "gene_name": "cytochrome c, somatic",
+      "omim_gene": [
+        "123970"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CYCS",
+      "hgnc_symbol": "CYCS",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:25159710-25164980",
+            "ensembl_id": "ENSG00000172115"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:25120091-25125361",
+            "ensembl_id": "ENSG00000172115"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-12-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "CYCS",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "30051457",
+      "18345000"
+    ],
+    "evidence": [
+      "Expert review Green",
+      "North West GLH",
+      "Wessex and West Midlands GLH",
+      "Expert Review Green",
+      "London South GLH",
+      "NHS GMS",
+      "Yorkshire and North East GLH"
+    ],
+    "phenotypes": [
+      "Thrombocytopenia 4, OMIM:612004"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ABS",
+        "MGC8828"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18674",
+      "gene_name": "DEAD-box helicase 41",
+      "omim_gene": [
+        "608170"
+      ],
+      "alias_name": null,
+      "gene_symbol": "DDX41",
+      "hgnc_symbol": "DDX41",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:176938578-176944470",
+            "ensembl_id": "ENSG00000183258"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:177511577-177517469",
+            "ensembl_id": "ENSG00000183258"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-06-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "DDX41",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25920683",
+      "26712909"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Myeloproliferative/lymphoproliferative neoplasms, familial (multiple types), susceptibility to, 616871"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "XAP101",
+        "dyskerin",
+        "NAP57",
+        "NOLA4",
+        "Cbf5"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2890",
+      "gene_name": "dyskerin pseudouridine synthase 1",
+      "omim_gene": [
+        "300126"
+      ],
+      "alias_name": [
+        "H/ACA ribonucleoprotein complex subunit 4"
+      ],
+      "gene_symbol": "DKC1",
+      "hgnc_symbol": "DKC1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:153991031-154005964",
+            "ensembl_id": "ENSG00000130826"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:154762742-154777689",
+            "ensembl_id": "ENSG00000130826"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "DKC1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "10364516",
+      "9888995",
+      "11379875"
+    ],
+    "evidence": [
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Expert Review Green",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Dyskeratosis congenita, X-linked, 305000",
+      "305000 Dyskeratosis congenita",
+      "Dyskeratosis congenita"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GS3",
+        "DNAJA5",
+        "JJJ1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:27030",
+      "gene_name": "DnaJ heat shock protein family (Hsp40) member C21",
+      "omim_gene": [
+        "617048"
+      ],
+      "alias_name": [
+        "JJJ1 DnaJ domain protein homolog (S. cerevisiae)"
+      ],
+      "gene_symbol": "DNAJC21",
+      "hgnc_symbol": "DNAJC21",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:34929698-34959069",
+            "ensembl_id": "ENSG00000168724"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:34929593-34958964",
+            "ensembl_id": "ENSG00000168724"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-11-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "DNAJC21",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27346687"
+    ],
+    "evidence": [
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Expert Review Green",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Pancytopaenia",
+      "Bone Marrow Failure",
+      "617052 Bone marrow failure syndrome 3",
+      "Bone marrow failure syndrome 3, 617052"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "dUTPase"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3078",
+      "gene_name": "deoxyuridine triphosphatase",
+      "omim_gene": [
+        "601266"
+      ],
+      "alias_name": [
+        "dUTP diphosphatase"
+      ],
+      "gene_symbol": "DUT",
+      "hgnc_symbol": "DUT",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:48623208-48635570",
+            "ensembl_id": "ENSG00000128951"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:48331011-48343373",
+            "ensembl_id": "ENSG00000128951"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-09-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "DUT",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "28073829",
+      "35611808",
+      "35931051"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Bone marrow failure and diabetes mellitus syndrome, OMIM:620044"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ13119",
+        "FAM42A",
+        "HsT19294",
+        "RIA1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25789",
+      "gene_name": "elongation factor like GTPase 1",
+      "omim_gene": [
+        "617538"
+      ],
+      "alias_name": [
+        "ribosome assembly 1 homolog (yeast)"
+      ],
+      "gene_symbol": "EFL1",
+      "hgnc_symbol": "EFL1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:82422571-82555104",
+            "ensembl_id": "ENSG00000140598"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:82130230-82262763",
+            "ensembl_id": "ENSG00000140598"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2016-01-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "EFL1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "29970384, 28331068",
+      "31151987"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "NHS GMS",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Shwachman-Diamond syndrome 2, 617941",
+      "617941 Shwachman-Diamond syndrome 2"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NE",
+        "HNE",
+        "HLE"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3309",
+      "gene_name": "elastase, neutrophil expressed",
+      "omim_gene": [
+        "130130"
+      ],
+      "alias_name": [
+        "neutrophil elastase",
+        "leukocyte elastase",
+        "medullasin"
+      ],
+      "gene_symbol": "ELANE",
+      "hgnc_symbol": "ELANE",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:851014-856242",
+            "ensembl_id": "ENSG00000197561"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:851014-856247",
+            "ensembl_id": "ENSG00000197561"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2009-05-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "ELANE",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18028488",
+      "11001877",
+      "10581030"
+    ],
+    "evidence": [
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Expert Review Green",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Neutropenia, severe congenital 1, autosomal dominant, 202700",
+      "Neutropenia, cyclic, 162800",
+      "Neutropenia, severe congenital 1, autosomal dominant 202700",
+      "202700 Neutropenia, severe congenital 1",
+      "202700 Neutropenia, severe congenital 1, autosomal dominant",
+      "Neutropenia, cyclic 162800",
+      "162800 Cyclic neutropenia",
+      "162800 Neutropenia, cyclic"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ37706",
+        "RAD26L"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:26922",
+      "gene_name": "ERCC excision repair 6 like 2",
+      "omim_gene": [
+        "615667"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ERCC6L2",
+      "hgnc_symbol": "ERCC6L2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:98637983-98776842",
+            "ensembl_id": "ENSG00000182150"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:95875701-96014571",
+            "ensembl_id": "ENSG00000182150"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2012-03-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "ERCC6L2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24507776",
+      "27185855"
+    ],
+    "evidence": [
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Expert Review Green",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "615715 Bone marrow failure syndrome 2",
+      "Bone marrow failure syndrome 2, 615715"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "TEL"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3495",
+      "gene_name": "ETS variant 6",
+      "omim_gene": [
+        "600618"
+      ],
+      "alias_name": [
+        "TEL oncogene"
+      ],
+      "gene_symbol": "ETV6",
+      "hgnc_symbol": "ETV6",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:11802788-12048336",
+            "ensembl_id": "ENSG00000139083"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:11649854-11895402",
+            "ensembl_id": "ENSG00000139083"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-11-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "ETV6",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25581430",
+      "25807284"
+    ],
+    "evidence": [
+      "Expert review Green",
+      "North West GLH",
+      "Wessex and West Midlands GLH",
+      "Expert Review Green",
+      "Yorkshire and North East GLH",
+      "NHS GMS",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "616216 Thrombocytopenia 5"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SLAP-130",
+        "FYB-120/130",
+        "ADAP"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4036",
+      "gene_name": "FYN binding protein 1",
+      "omim_gene": [
+        "602731"
+      ],
+      "alias_name": [
+        "adhesion and degranulation promoting adaptor protein"
+      ],
+      "gene_symbol": "FYB1",
+      "hgnc_symbol": "FYB1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:39105338-39274630",
+            "ensembl_id": "ENSG00000082074"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:39105236-39274528",
+            "ensembl_id": "ENSG00000082074"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2017-05-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "FYB1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25516138",
+      "25876182"
+    ],
+    "evidence": [
+      "Expert review Green",
+      "Wessex and West Midlands GLH",
+      "Expert Review Green",
+      "London South GLH",
+      "North West GLH",
+      "NHS GMS",
+      "Yorkshire and North East GLH"
+    ],
+    "phenotypes": [
+      "273900 Thrombocytopenia 3",
+      "Thrombocytopenia 3, 273900"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "UGRP"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:24861",
+      "gene_name": "glucose-6-phosphatase catalytic subunit 3",
+      "omim_gene": [
+        "611045"
+      ],
+      "alias_name": null,
+      "gene_symbol": "G6PC3",
+      "hgnc_symbol": "G6PC3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:42148103-42153709",
+            "ensembl_id": "ENSG00000141349"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:44070735-44076344",
+            "ensembl_id": "ENSG00000141349"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-03-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "G6PC3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "19696212",
+      "19118303",
+      "20717171"
+    ],
+    "evidence": [
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Expert Review Green",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Dursun syndrome, 612541",
+      "Severe congenital neutropenic",
+      "612541 Neutropenia, severe congenital 4, autosomal recessive",
+      "Inherited Bone Marrow Failure Syndromes - Neutropenia",
+      "Neutropenia, severe congenital 4, autosomal recessive, 612541",
+      "Neutropenia, Severe Congenital, 4 Autosomal Dominant",
+      "612541 Neutropenia, severe congenital 4",
+      "Severe Congenital Neutropenia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ERYF1",
+        "NFE1",
+        "GATA-1",
+        "NF-E1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4170",
+      "gene_name": "GATA binding protein 1",
+      "omim_gene": [
+        "305371"
+      ],
+      "alias_name": [
+        "nuclear factor, erythroid 1"
+      ],
+      "gene_symbol": "GATA1",
+      "hgnc_symbol": "GATA1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:48644962-48652716",
+            "ensembl_id": "ENSG00000102145"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:48786554-48794311",
+            "ensembl_id": "ENSG00000102145"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1990-09-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "GATA1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22706301",
+      "24952648",
+      "24766296",
+      "10700180",
+      "24453067",
+      "12200364",
+      "11809723"
+    ],
+    "evidence": [
+      "Expert review Green",
+      "Expert Review Green",
+      "London South GLH",
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "314050 Thrombocytopenia with beta-thalassemia, X-linked",
+      "Diamond Blackfan Anaemia",
+      "Thrombocytopenia, X-linked, with or without dyserythropoietic anemia, 300367",
+      "Anemia, X-linked, with/without neutropenia and/or platelet abnormalities, 300835",
+      "Myelodysplastic syndrome (MDS), Paediatric",
+      "Anaemia",
+      "thrombocytopenia"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NFE1B"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4171",
+      "gene_name": "GATA binding protein 2",
+      "omim_gene": [
+        "137295"
+      ],
+      "alias_name": null,
+      "gene_symbol": "GATA2",
+      "hgnc_symbol": "GATA2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:128198270-128212028",
+            "ensembl_id": "ENSG00000179348"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:128479427-128493185",
+            "ensembl_id": "ENSG00000179348"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-11-03"
+    },
+    "entity_type": "gene",
+    "entity_name": "GATA2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21892158",
+      "21892162"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Congenital dyserythropoietic anemia (CDA)",
+      "Myelodysplastic Syndrome",
+      "Familial MDS (Myelodysplastic syndromes)",
+      "Leukemia, Acute Myeloid",
+      "{Leukemia, acute myeloid, susceptibility to}, 601626",
+      "Inherited Bone Marrow Failure Syndromes - GATA2 deficiencies",
+      "{Myelodysplastic syndrome, susceptibility to}, 614286",
+      "Primary Lymphedema with Myelodysplasia",
+      "Lymphedema, Primary, With Myelodysplasia",
+      "Dendritic Cell, Monocyte, B Lymphocyte, And Natural Killer Lymphocyte Deficiency",
+      "614038 Emberger syndrome",
+      "Immunodeficiency 21",
+      "Emberger syndrome, 614038 (includes pancytopenia)",
+      "Dendritic cell, monocyte, B lymphocyte, and natural killer lymphocyte deficiency, 614172"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GFI1A",
+        "GFI-1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4237",
+      "gene_name": "growth factor independent 1 transcriptional repressor",
+      "omim_gene": [
+        "600871"
+      ],
+      "alias_name": null,
+      "gene_symbol": "GFI1",
+      "hgnc_symbol": "GFI1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:92940319-92952433",
+            "ensembl_id": "ENSG00000162676"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:92474762-92486876",
+            "ensembl_id": "ENSG00000162676"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-10-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "GFI1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "12778173"
+    ],
+    "evidence": [
+      "Expert review Green",
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Expert Review Green",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "613107 Neutropenia, severe congenital 2",
+      "Severe congenital neutropenic",
+      "Inherited Bone Marrow Failure Syndromes - Neutropenia",
+      "Neutropenia, Severe Congenital, 2 Autosomal Dominant",
+      "Neutropenia, Nonimmune Chronic Idiopathic, Of Adults",
+      "Neutropenia, severe congenital 2, autosomal dominant, 613107",
+      "607847 ?Neutropenia, nonimmune chronic idiopathic, of adults"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HS1BP1",
+        "HCLSBP1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16915",
+      "gene_name": "HCLS1 associated protein X-1",
+      "omim_gene": [
+        "605998"
+      ],
+      "alias_name": [
+        "HCLS1 (and PKD2) associated protein"
+      ],
+      "gene_symbol": "HAX1",
+      "hgnc_symbol": "HAX1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:154244987-154248351",
+            "ensembl_id": "ENSG00000143575"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:154272511-154275875",
+            "ensembl_id": "ENSG00000143575"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-05-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "HAX1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18611981",
+      "17187068",
+      "18337561"
+    ],
+    "evidence": [
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Expert Review Green",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Neutropenia, severe congenital 3, autosomal recessive, 610738",
+      "Severe congenital neutropenic",
+      "Inherited Bone Marrow Failure Syndromes - Neutropenia",
+      "610738 Neutropenia, severe congenital 3, autosomal recessive",
+      "610738 Neutropenia, severe congenital 3",
+      "Neutropenia, Severe Congenital, 3 Autosomal Dominant"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GL009",
+        "FLJ14602"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:26926",
+      "gene_name": "jagunal homolog 1",
+      "omim_gene": [
+        "616012"
+      ],
+      "alias_name": null,
+      "gene_symbol": "JAGN1",
+      "hgnc_symbol": "JAGN1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:9932238-9936033",
+            "ensembl_id": "ENSG00000171135"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:9890554-9894349",
+            "ensembl_id": "ENSG00000171135"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-01-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "JAGN1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11101832"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "NHS GMS",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "616022 Neutropenia, severe congenital, 6",
+      "616022 Neutropenia, severe congenital, 6, autosomal recessive"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "EKLF"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6345",
+      "gene_name": "Kruppel like factor 1",
+      "omim_gene": [
+        "600599"
+      ],
+      "alias_name": [
+        "erythroid Kruppel-like factor"
+      ],
+      "gene_symbol": "KLF1",
+      "hgnc_symbol": "KLF1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:12995237-12997995",
+            "ensembl_id": "ENSG00000105610"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:12884423-12887181",
+            "ensembl_id": "ENSG00000105610"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-12-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "KLF1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21055716",
+      "29200155",
+      "24443441",
+      "25724378",
+      "27282573",
+      "28361594",
+      "28369821"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "North West GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Dyserythropoietic anemia, congenital, type IV, OMIM:613673"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MDS1-EVI1",
+        "PRDM3",
+        "KMT8E"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3498",
+      "gene_name": "MDS1 and EVI1 complex locus",
+      "omim_gene": [
+        "165215"
+      ],
+      "alias_name": [
+        "PR domain 3"
+      ],
+      "gene_symbol": "MECOM",
+      "hgnc_symbol": "MECOM",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:168801287-169381406",
+            "ensembl_id": "ENSG00000085276"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:169083499-169663618",
+            "ensembl_id": "ENSG00000085276"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2009-08-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "MECOM",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "29540340"
+    ],
+    "evidence": [
+      "Expert review Green",
+      "Wessex and West Midlands GLH",
+      "Expert Review Green",
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "NHS GMS",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Radioulnar synostosis with amegakaryocytic thrombocytopenia 2, OMIM:616738"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CD110",
+        "TPOR"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7217",
+      "gene_name": "MPL proto-oncogene, thrombopoietin receptor",
+      "omim_gene": [
+        "159530"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MPL",
+      "hgnc_symbol": "MPL",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:43803478-43818443",
+            "ensembl_id": "ENSG00000117400"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:43337849-43352772",
+            "ensembl_id": "ENSG00000117400"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1990-09-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "MPL",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "10077649",
+      "18024606"
+    ],
+    "evidence": [
+      "Expert review Green",
+      "Wessex and West Midlands GLH",
+      "Expert Review Green",
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "NHS GMS",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Thrombocytopenia, congenital amegakaryocytic, OMIM:604498"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1915"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:29401",
+      "gene_name": "Myb like, SWIRM and MPN domains 1",
+      "omim_gene": [
+        "612176"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MYSM1",
+      "hgnc_symbol": "MYSM1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:59120411-59165764",
+            "ensembl_id": "ENSG00000162601"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:58654739-58700092",
+            "ensembl_id": "ENSG00000162601"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-07-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "MYSM1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24288411",
+      "28115216",
+      "26220525",
+      "32640305",
+      "22184403"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "Yorkshire and North East GLH"
+    ],
+    "phenotypes": [
+      "Bone marrow failure syndrome 4, 618116"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ20479"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:14377",
+      "gene_name": "NHP2 ribonucleoprotein",
+      "omim_gene": [
+        "606470"
+      ],
+      "alias_name": null,
+      "gene_symbol": "NHP2",
+      "hgnc_symbol": "NHP2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:177576461-177580968",
+            "ensembl_id": "ENSG00000145912"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:178149460-178153967",
+            "ensembl_id": "ENSG00000145912"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2008-10-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "NHP2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18523010",
+      "31985013"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "North West GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Dyskeratosis congenita, autosomal recessive 2, 613987"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DAN"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8609",
+      "gene_name": "poly(A)-specific ribonuclease",
+      "omim_gene": [
+        "604212"
+      ],
+      "alias_name": [
+        "deadenylation nuclease"
+      ],
+      "gene_symbol": "PARN",
+      "hgnc_symbol": "PARN",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:14529558-14726585",
+            "ensembl_id": "ENSG00000140694"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:14435701-14632728",
+            "ensembl_id": "ENSG00000140694"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-07-23"
+    },
+    "entity_type": "gene",
+    "entity_name": "PARN",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25848748",
+      "26342108",
+      "25893599"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "NHS GMS",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Dyskeratosis congenita, autosomal recessive 6, OMIM:616353",
+      "Pulmonary fibrosis and/or bone marrow failure, telomere-related, 4, OMIM:616371"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "K-REV",
+        "RAL1B",
+        "DKFZp586H0723"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9857",
+      "gene_name": "RAP1B, member of RAS oncogene family",
+      "omim_gene": [
+        "179530"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RAP1B",
+      "hgnc_symbol": "RAP1B",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:69004619-69054372",
+            "ensembl_id": "ENSG00000127314"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:68610839-68671901",
+            "ensembl_id": "ENSG00000127314"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-06-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "RAP1B",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "26280580",
+      "32627184",
+      "35451551"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Syndromic intellectual disability",
+      "cytopenia"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "RMRPR",
+        "RRP2",
+        "NME1"
+      ],
+      "biotype": null,
+      "hgnc_id": "HGNC:10031",
+      "gene_name": "RNA component of mitochondrial RNA processing endoribonuclease",
+      "omim_gene": [
+        "157660"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RMRP",
+      "hgnc_symbol": "RMRP",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:35657748-35658015",
+            "ensembl_id": "ENSG00000269900"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:35657751-35658018",
+            "ensembl_id": "ENSG00000269900"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-06-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "RMRP",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11207361",
+      "16832578"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "North West GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Cartilage-hair hypoplasia",
+      "250250 Cartilage-hair hypoplasia",
+      "Severe congenital neutropenia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "locus-type-rna-long-non-coding"
+    ],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "REPA1",
+        "RPA70",
+        "HSSB",
+        "RF-A",
+        "RP-A"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10289",
+      "gene_name": "replication protein A1",
+      "omim_gene": [
+        "179835"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RPA1",
+      "hgnc_symbol": "RPA1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:1732996-1803376",
+            "ensembl_id": "ENSG00000132383"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:1829702-1900082",
+            "ensembl_id": "ENSG00000132383"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-12-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "RPA1",
+    "confidence_level": "3",
+    "penetrance": "Incomplete",
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "34767620"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Pulmonary fibrosis and/or bone marrow failure, telomere-related, 6, OMIM:619767"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "L11"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10301",
+      "gene_name": "ribosomal protein L11",
+      "omim_gene": [
+        "604175"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RPL11",
+      "hgnc_symbol": "RPL11",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:24018269-24022915",
+            "ensembl_id": "ENSG00000142676"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:23691779-23696425",
+            "ensembl_id": "ENSG00000142676"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-07-23"
+    },
+    "entity_type": "gene",
+    "entity_name": "RPL11",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "19191325",
+      "19061985",
+      "23718193",
+      "23812780"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Diamond_Blackfan Anemia 7",
+      "Diamond-Blackfan Anemia",
+      "DIAMOND-BLACKFAN ANEMIA 7",
+      "Diamond-Blackfan anemia 7, 612562",
+      "Inherited Bone Marrow Failure Syndromes",
+      "Diamond Blackfan anemia"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "RPL10",
+        "RPLY10",
+        "RPYL10",
+        "EC45",
+        "L15"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10306",
+      "gene_name": "ribosomal protein L15",
+      "omim_gene": [
+        "604174"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RPL15",
+      "hgnc_symbol": "RPL15",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:23958036-23965183",
+            "ensembl_id": "ENSG00000174748"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:23916545-23923692",
+            "ensembl_id": "ENSG00000174748"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-07-23"
+    },
+    "entity_type": "gene",
+    "entity_name": "RPL15",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23812780",
+      "19438500",
+      "29599205"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "?Diamond-Blackfan anemia 12, 615550"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "L35A"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10345",
+      "gene_name": "ribosomal protein L35a",
+      "omim_gene": [
+        "180468"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RPL35A",
+      "hgnc_symbol": "RPL35A",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:197676858-197683481",
+            "ensembl_id": "ENSG00000182899"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:197949987-197956610",
+            "ensembl_id": "ENSG00000182899"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-11-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "RPL35A",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25946618",
+      "18535205"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Diamond-Blackfan anemia 5, 612528",
+      "Diamond-Blackfan Anemia",
+      "DIAMOND-BLACKFAN ANEMIA 5",
+      "Inherited Bone Marrow Failure Syndromes",
+      "Diamond Blackfan Anemia 5",
+      "Diamond Blackfan anemia"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "L5",
+        "PPP1R135"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10360",
+      "gene_name": "ribosomal protein L5",
+      "omim_gene": [
+        "603634"
+      ],
+      "alias_name": [
+        "protein phosphatase 1, regulatory subunit 135"
+      ],
+      "gene_symbol": "RPL5",
+      "hgnc_symbol": "RPL5",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:93297582-93307481",
+            "ensembl_id": "ENSG00000122406"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:92832025-92841924",
+            "ensembl_id": "ENSG00000122406"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-09-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "RPL5",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25946618",
+      "19191325",
+      "19061985"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Diamond-Blackfan anemia 6, 612561",
+      "DIAMOND-BLACKFAN ANEMIA 6",
+      "Diamond Blackfan Anemia 6",
+      "Diamond-Blackfan Anemia",
+      "Inherited Bone Marrow Failure Syndromes",
+      "Diamond Blackfan anemia"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MGC88819",
+        "S10"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10383",
+      "gene_name": "ribosomal protein S10",
+      "omim_gene": [
+        "603632"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RPS10",
+      "hgnc_symbol": "RPS10",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:34385231-34393902",
+            "ensembl_id": "ENSG00000124614"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:34417454-34426125",
+            "ensembl_id": "ENSG00000124614"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-07-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "RPS10",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25946618",
+      "20116044",
+      "23718193"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Inherited Bone Marrow Failure Syndromes",
+      "Diamond_Blackfan Anemia 9",
+      "Diamond-Blackfan Anemia",
+      "Diamond-Blackfan anemia 9, 613308",
+      "DIAMOND-BLACKFAN ANEMIA 9",
+      "Diamond Blackfan anemia"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "RPS17L1",
+        "RPS17L2",
+        "MGC72007",
+        "S17"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10397",
+      "gene_name": "ribosomal protein S17",
+      "omim_gene": [
+        "180472"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RPS17",
+      "hgnc_symbol": "RPS17",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:83205504-83209315",
+            "ensembl_id": "ENSG00000182774"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:82536753-82540564",
+            "ensembl_id": "ENSG00000182774"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-11-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "RPS17",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22045982",
+      "19953637",
+      "17647292",
+      "19061985",
+      "23812780"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Diamond-Blackfan anemia 4, 612527"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DBA",
+        "S19"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10402",
+      "gene_name": "ribosomal protein S19",
+      "omim_gene": [
+        "603474"
+      ],
+      "alias_name": [
+        "Diamond-Blackfan anemia"
+      ],
+      "gene_symbol": "RPS19",
+      "hgnc_symbol": "RPS19",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:42363988-42376994",
+            "ensembl_id": "ENSG00000105372"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:41859918-41872926",
+            "ensembl_id": "ENSG00000105372"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-07-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "RPS19",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25946618",
+      "24675553",
+      "15384984",
+      "9988267"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Diamond_Blackfan Anemia",
+      "Diamond-Blackfan anemia 1, 105650",
+      "DIAMOND-BLACKFAN ANEMIA 1",
+      "Diamond-Blackfan Anemia",
+      "Inherited Bone Marrow Failure Syndromes",
+      "Diamond Blackfan anemia"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "S24"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10411",
+      "gene_name": "ribosomal protein S24",
+      "omim_gene": [
+        "602412"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RPS24",
+      "hgnc_symbol": "RPS24",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:79793518-79816570",
+            "ensembl_id": "ENSG00000138326"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:78033760-78056812",
+            "ensembl_id": "ENSG00000138326"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1990-08-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "RPS24",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "17186470",
+      "19689926",
+      "19773262",
+      "25946618",
+      "8647458",
+      "2210388",
+      "23812780"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Diamond_Blackfan Anemia 3",
+      "DIAMOND-BLACKFAN ANEMIA 3",
+      "Diamond-Blackfan Anemia",
+      "Inherited Bone Marrow Failure Syndromes",
+      "Diamond-blackfan anemia 3, 610629",
+      "Diamond Blackfan anemia"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "S26"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10414",
+      "gene_name": "ribosomal protein S26",
+      "omim_gene": [
+        "603701"
+      ],
+      "alias_name": [
+        "40S ribosomal protein S26"
+      ],
+      "gene_symbol": "RPS26",
+      "hgnc_symbol": "RPS26",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:56435637-56438116",
+            "ensembl_id": "ENSG00000197728"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:56041853-56044675",
+            "ensembl_id": "ENSG00000197728"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-01-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "RPS26",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24675553",
+      "25946618",
+      "24942156",
+      "20116044",
+      "23812780"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Inherited Bone Marrow Failure Syndromes",
+      "Diamond-Blackfan anemia 10",
+      "Diamond-Blackfan Anemia",
+      "Diamond-Blackfan anemia 10, 613309",
+      "Diamond Blackfan anemia"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "S29"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10419",
+      "gene_name": "ribosomal protein S29",
+      "omim_gene": [
+        "603633"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RPS29",
+      "hgnc_symbol": "RPS29",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:50043390-50065408",
+            "ensembl_id": "ENSG00000213741"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:49570984-49599164",
+            "ensembl_id": "ENSG00000213741"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-07-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "RPS29",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24829207"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Diamond-Blackfan anemia 13, 615909",
+      "Diamond-Blackfan anaemia"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "S7"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10440",
+      "gene_name": "ribosomal protein S7",
+      "omim_gene": [
+        "603658"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RPS7",
+      "hgnc_symbol": "RPS7",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:3622795-3628509",
+            "ensembl_id": "ENSG00000171863"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:3575205-3580919",
+            "ensembl_id": "ENSG00000171863"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-07-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "RPS7",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25946618",
+      "23718193",
+      "27882484",
+      "19061985"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "DIAMOND-BLACKFAN ANEMIA 8",
+      "Diamond_Blackfan Anemia 8",
+      "Diamond-Blackfan anemia 8, 612563",
+      "Diamond-Blackfan Anemia",
+      "Inherited Bone Marrow Failure Syndromes",
+      "Diamond Blackfan anemia"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "R-Ras"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10447",
+      "gene_name": "RAS related",
+      "omim_gene": [
+        "165090"
+      ],
+      "alias_name": [
+        "Oncogene RRAS"
+      ],
+      "gene_symbol": "RRAS",
+      "hgnc_symbol": "RRAS",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:50138549-50143458",
+            "ensembl_id": "ENSG00000126458"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:49635292-49640201",
+            "ensembl_id": "ENSG00000126458"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "RRAS",
+    "confidence_level": "3",
+    "penetrance": "unknown",
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "24705357",
+      "32815881",
+      "34935735"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "RRAS-related atypical Noonan syndrome"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [
+      "gene-checked"
+    ],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "bK3184A7.3",
+        "NHL",
+        "DKFZP434C013",
+        "KIAA1088",
+        "RTEL"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15888",
+      "gene_name": "regulator of telomere elongation helicase 1",
+      "omim_gene": [
+        "608833"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RTEL1",
+      "hgnc_symbol": "RTEL1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:62289163-62328416",
+            "ensembl_id": "ENSG00000258366"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:63657810-63696253",
+            "ensembl_id": "ENSG00000258366"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-10-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "RTEL1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23453664",
+      "23329068",
+      "23959892"
+    ],
+    "evidence": [
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Expert Review Green",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "616373 Pulmonary fibrosis and/or bone marrow failure, telomere-related",
+      "615190 Dyskeratosis congenita",
+      "616373 Pulmonary fibrosis and/or bone marrow failure, telomere-related, 3",
+      "615190 DC type 4 and 5",
+      "Dyskeratosis congenita, autosomal dominant 4, 615190",
+      "Dyskeratosis congenita, autosomal recessive 5, 615190",
+      "Dyskeratosis congenita, autosomal recessive 5 615190"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA2004",
+        "FLJ20073"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1348",
+      "gene_name": "sterile alpha motif domain containing 9",
+      "omim_gene": [
+        "610456"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SAMD9",
+      "hgnc_symbol": "SAMD9",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:92728829-92747336",
+            "ensembl_id": "ENSG00000205413"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:93099513-93118023",
+            "ensembl_id": "ENSG00000205413"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-07-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "SAMD9",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27182967"
+    ],
+    "evidence": [
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Expert Review Green",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "MIRAGE syndrome, 617053",
+      "617053 MIRAGE syndrome"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA2005",
+        "FLJ39885"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1349",
+      "gene_name": "sterile alpha motif domain containing 9 like",
+      "omim_gene": [
+        "611170"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SAMD9L",
+      "hgnc_symbol": "SAMD9L",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:92759368-92777682",
+            "ensembl_id": "ENSG00000177409"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:93130055-93148369",
+            "ensembl_id": "ENSG00000177409"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-04-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "SAMD9L",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27259050"
+    ],
+    "evidence": [
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Expert Review Green",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "159550 Ataxia-pancytopenia syndrome",
+      "Ataxia-pancytopenia syndrome, 159550"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CGI-97",
+        "FLJ10917",
+        "SDS",
+        "SWDS"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:19440",
+      "gene_name": "SBDS, ribosome maturation factor",
+      "omim_gene": [
+        "607444"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SBDS",
+      "hgnc_symbol": "SBDS",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:66452664-66460588",
+            "ensembl_id": "ENSG00000126524"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:66987677-66995601",
+            "ensembl_id": "ENSG00000126524"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-07-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "SBDS",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "12496757"
+    ],
+    "evidence": [
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Expert Review Green",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Shwachman-Diamond syndrome, 260400",
+      "260400 Shwachman-Diamond syndrome",
+      "Shwachman-Diamond syndrome 260400"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ASV",
+        "c-src"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11283",
+      "gene_name": "SRC proto-oncogene, non-receptor tyrosine kinase",
+      "omim_gene": [
+        "190090"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SRC",
+      "hgnc_symbol": "SRC",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:35973088-36034453",
+            "ensembl_id": "ENSG00000197122"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:37344685-37406050",
+            "ensembl_id": "ENSG00000197122"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "SRC",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert review Green",
+      "NHS GMS",
+      "North West GLH",
+      "London South GLH",
+      "Yorkshire and North East GLH",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "?Thrombocytopenia 6, 616937"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11301",
+      "gene_name": "signal recognition particle 54",
+      "omim_gene": [
+        "604857"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SRP54",
+      "hgnc_symbol": "SRP54",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:35451163-35498773",
+            "ensembl_id": "ENSG00000100883"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:34981957-35029567",
+            "ensembl_id": "ENSG00000100883"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-12-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "SRP54",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "28972538",
+      "29914977",
+      "32277798"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Neutropenia, severe congenital, 8, autosomal dominant, 618752"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ22559",
+        "bA541N10.2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:26200",
+      "gene_name": "STN1, CST complex subunit",
+      "omim_gene": [
+        "613128"
+      ],
+      "alias_name": null,
+      "gene_symbol": "STN1",
+      "hgnc_symbol": "STN1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:105642300-105677963",
+            "ensembl_id": "ENSG00000107960"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:103882542-103918205",
+            "ensembl_id": "ENSG00000107960"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2016-10-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "STN1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "27432940",
+      "32627942"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Cerebroretinal microangiopathy with calcifications and cysts 2 OMIM:617341"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BTHS",
+        "XAP-2",
+        "G4.5",
+        "TAZ1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11577",
+      "gene_name": "tafazzin",
+      "omim_gene": [
+        "300394"
+      ],
+      "alias_name": [
+        "Barth syndrome"
+      ],
+      "gene_symbol": "TAZ",
+      "hgnc_symbol": "TAZ",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:153639854-153650065",
+            "ensembl_id": "ENSG00000102125"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:154411518-154421726",
+            "ensembl_id": "ENSG00000102125"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-05-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "TAZ",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "9345098",
+      "9382096"
+    ],
+    "evidence": [
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Expert Review Green",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Barth syndrome, 302060",
+      "302060 Barth syndrome"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [
+      "new-gene-name"
+    ],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "TR",
+        "hTR",
+        "TRC3",
+        "SCARNA19"
+      ],
+      "biotype": "lincRNA",
+      "hgnc_id": "HGNC:11727",
+      "gene_name": "telomerase RNA component",
+      "omim_gene": [
+        "602322"
+      ],
+      "alias_name": [
+        "small Cajal body-specific RNA 19"
+      ],
+      "gene_symbol": "TERC",
+      "hgnc_symbol": "TERC",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:169482308-169482848",
+            "ensembl_id": "ENSG00000270141"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:169764520-169765060",
+            "ensembl_id": "ENSG00000270141"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-07-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "TERC",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11574891",
+      "12090986"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Inherited Bone Marrow Failure Syndromes - Aplastic Anaemia",
+      "614743 pulmonary fibrosis and/or bone marrow failure",
+      "129550 Dyskeratosis congenita, autosomal dominant 1",
+      "Telomere_Related Pulmonary Fibrosis And/Or Bone Marrow Failure_2",
+      "Telomere_Related Pulmonary Fibrosis And/Or Bone Marrow Failure_1",
+      "DYSKERATOSIS CONGENITA, AUTOSOMAL DOMINANT, 1",
+      "127550 Dyskeratosis congenita, autosomal dominant 1",
+      "Dyskeratosis congenita",
+      "Dyskeratosis Congenita, Autosomal Dominant, 1",
+      "Inherited Bone Marrow Failure Syndromes"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [
+      "locus-type-rna-long-non-coding"
+    ],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "TRT",
+        "TP2",
+        "TCS1",
+        "hEST2",
+        "EST2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11730",
+      "gene_name": "telomerase reverse transcriptase",
+      "omim_gene": [
+        "187270"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TERT",
+      "hgnc_symbol": "TERT",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:1253262-1295184",
+            "ensembl_id": "ENSG00000164362"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:1253147-1295069",
+            "ensembl_id": "ENSG00000164362"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-01-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "TERT",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21436073",
+      "18460650",
+      "18042801"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Dyskeratosis congenita, autosomal dominant 2, OMIM:613989",
+      "Dyskeratosis congenita, autosomal recessive 4, OMIM:613989",
+      "Pulmonary fibrosis and/or bone marrow failure, telomere-related, 1, OMIM:614742"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "TPO",
+        "MPLLG"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11795",
+      "gene_name": "thrombopoietin",
+      "omim_gene": [
+        "600044"
+      ],
+      "alias_name": [
+        "prepro-thrombopoietin",
+        "megakaryocyte stimulating factor",
+        "myeloproliferative leukemia virus oncogene ligand",
+        "megakaryocyte growth and development factor",
+        "MPL ligand",
+        "megakaryocyte colony-stimulating factor",
+        "c-mpl ligand",
+        "thrombopoietin nirs variant 1"
+      ],
+      "gene_symbol": "THPO",
+      "hgnc_symbol": "THPO",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:184089723-184095932",
+            "ensembl_id": "ENSG00000090534"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:184371935-184378144",
+            "ensembl_id": "ENSG00000090534"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-11-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "THPO",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24085763",
+      "28466964",
+      "28559357",
+      "29191945"
+    ],
+    "evidence": [
+      "Expert review Green",
+      "Wessex and West Midlands GLH",
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "Expert Review Green",
+      "NHS GMS",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "187950 Thrombocythemia 1",
+      "Thrombocythemia 1, 187950"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "TIN2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11824",
+      "gene_name": "TERF1 interacting nuclear factor 2",
+      "omim_gene": [
+        "604319"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TINF2",
+      "hgnc_symbol": "TINF2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:24708849-24711880",
+            "ensembl_id": "ENSG00000092330"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:24239643-24242674",
+            "ensembl_id": "ENSG00000092330"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-11-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "TINF2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18669893",
+      "21536674"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Dyskeratosis congenita, autosomal dominant 3, 613990",
+      "Revesz syndrome, 268130",
+      "Inherited Bone Marrow Failure Syndromes - Aplastic Anaemia"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ13154",
+        "HVSL1",
+        "Mpn1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25792",
+      "gene_name": "U6 snRNA biogenesis phosphodiesterase 1",
+      "omim_gene": [
+        "613276"
+      ],
+      "alias_name": [
+        "HVSL motif containing 1",
+        "poikiloderma with neutropenia",
+        "U six biogenesis 1",
+        "mutated in poikiloderma with neutropenia protein 1"
+      ],
+      "gene_symbol": "USB1",
+      "hgnc_symbol": "USB1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:58033450-58055522",
+            "ensembl_id": "ENSG00000103005"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:57999546-58021618",
+            "ensembl_id": "ENSG00000103005"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2012-08-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "USB1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20503306",
+      "20004881"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Poikiloderma with neutropenia, 604173",
+      "604173 Poikiloderma with neutropenia",
+      "Dyskeratosis congenita"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "h-vps45",
+        "H1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:14579",
+      "gene_name": "vacuolar protein sorting 45 homolog",
+      "omim_gene": [
+        "610035"
+      ],
+      "alias_name": null,
+      "gene_symbol": "VPS45",
+      "hgnc_symbol": "VPS45",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:150039369-150117505",
+            "ensembl_id": "ENSG00000136631"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:150067293-150145327",
+            "ensembl_id": "ENSG00000136631"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-12-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "VPS45",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23738510",
+      "23599270"
+    ],
+    "evidence": [
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Expert Review Green",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "615285 Neutropenia, severe congenital, 5",
+      "VPS45 deficiency",
+      "Congenital neutropenia-bone marrow fibrosis-nephromegaly syndrome",
+      "Neutropenia, severe congenital, 5, autosomal recessive, 615285",
+      "615285 Neutropenia, severe congenital, 5, autosomal recessive",
+      "Severe congenital neutropenia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "WASP",
+        "WASPA"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12731",
+      "gene_name": "Wiskott-Aldrich syndrome",
+      "omim_gene": [
+        "300392"
+      ],
+      "alias_name": [
+        "eczema-thrombocytopenia"
+      ],
+      "gene_symbol": "WAS",
+      "hgnc_symbol": "WAS",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:48534985-48549818",
+            "ensembl_id": "ENSG00000015285"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:48676596-48691427",
+            "ensembl_id": "ENSG00000015285"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "WAS",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "8528199",
+      "8757563",
+      "11167787"
+    ],
+    "evidence": [
+      "Expert review Green",
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Expert Review Green",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "313900 Thrombocytopenia, X-linked",
+      "Neutropenia, severe congenital, X-linked, 300299",
+      "Thrombocytopenia, X-linked, intermittent 313900",
+      "313900 Thrombocytopenia",
+      "Wiskott-Aldrich syndrome, 301000",
+      "Thrombocytopenia, X-linked 313900",
+      "Thrombocytopenia, X-linked, intermittent, 313900"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "WIP"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12736",
+      "gene_name": "WAS/WASL interacting protein family member 1",
+      "omim_gene": [
+        "602357"
+      ],
+      "alias_name": null,
+      "gene_symbol": "WIPF1",
+      "hgnc_symbol": "WIPF1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:175424300-175547644",
+            "ensembl_id": "ENSG00000115935"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:174559572-174682916",
+            "ensembl_id": "ENSG00000115935"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-10-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "WIPF1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27742395",
+      "11869681",
+      "22231303",
+      "14757742",
+      "9405671"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "North West GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "WIP deficiency",
+      "Wiskott-Aldrich syndrome like, WIP deficiency",
+      "?Wiskott-Aldrich syndrome 2,  614493",
+      "Thrombocytopenia with or without small platelets, recurrent bacterial and viral infections, eczema, bloody diarrhea, WAS protein absent",
+      "?Wiskott-Aldrich syndrome 2, 614493"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ10385",
+        "TCAB1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25522",
+      "gene_name": "WD repeat containing antisense to TP53",
+      "omim_gene": [
+        "612661"
+      ],
+      "alias_name": [
+        "telomerase cajal body protein 1",
+        "WD-encoding RNA antisense to p53"
+      ],
+      "gene_symbol": "WRAP53",
+      "hgnc_symbol": "WRAP53",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:7589389-7606820",
+            "ensembl_id": "ENSG00000141499"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:7686071-7703502",
+            "ensembl_id": "ENSG00000141499"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2009-02-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "WRAP53",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "29514627",
+      "21205863"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "North West GLH",
+      "Yorkshire and North East GLH",
+      "London South GLH",
+      "NHS GMS",
+      "Wessex and West Midlands GLH"
+    ],
+    "phenotypes": [
+      "Dyskeratosis congenita, autosomal recessive 3, 613988",
+      "613988 Dyskeratosis congenita, autosomal recessive 3",
+      "Dyskeratosis Congenita, Recessive",
+      "300299 Neutropenia, severe congenital, X-linked",
+      "Dyskeratosis congenita",
+      "Dyskeratosis Congenita, Autosomal Recessive, 3",
+      "Inherited Bone Marrow Failure Syndromes"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 519,
+      "hash_id": null,
+      "name": "Cytopenia - NOT Fanconi anaemia",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:15:22.123282Z",
+      "relevant_disorders": [
+        "R91"
+      ],
+      "stats": {
+        "number_of_genes": 140,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

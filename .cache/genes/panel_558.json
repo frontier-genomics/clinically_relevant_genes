@@ -1,0 +1,491 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0849",
+        "USPL2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2584",
+      "gene_name": "CYLD lysine 63 deubiquitinase",
+      "omim_gene": [
+        "605018"
+      ],
+      "alias_name": [
+        "ubiquitin specific peptidase like 2"
+      ],
+      "gene_symbol": "CYLD",
+      "hgnc_symbol": "CYLD",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:50775961-50835846",
+            "ensembl_id": "ENSG00000083799"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:50742050-50801935",
+            "ensembl_id": "ENSG00000083799"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1996-12-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "CYLD",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "London North GLH",
+      "NHS GMS",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Cylindromatosis, familial, OMIM:132700, Trichoepithelioma, multiple familial, 1, OMIM:601606"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 558,
+      "hash_id": null,
+      "name": "Multiple monogenic benign skin tumours",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.4",
+      "version_created": "2023-10-25T20:40:37.710864Z",
+      "relevant_disorders": [
+        "R230"
+      ],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BHD",
+        "MGC17998",
+        "MGC23445"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:27310",
+      "gene_name": "folliculin",
+      "omim_gene": [
+        "607273"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FLCN",
+      "hgnc_symbol": "FLCN",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:17115526-17140502",
+            "ensembl_id": "ENSG00000154803"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:17212212-17237188",
+            "ensembl_id": "ENSG00000154803"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-08-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "FLCN",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "London North GLH",
+      "NHS GMS",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Birt-Hogg-Dub syndrome, OMIM:135150"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 558,
+      "hash_id": null,
+      "name": "Multiple monogenic benign skin tumours",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.4",
+      "version_created": "2023-10-25T20:40:37.710864Z",
+      "relevant_disorders": [
+        "R230"
+      ],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MAN1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:28887",
+      "gene_name": "LEM domain containing 3",
+      "omim_gene": [
+        "607844"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LEMD3",
+      "hgnc_symbol": "LEMD3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:65563351-65642107",
+            "ensembl_id": "ENSG00000174106"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:65169571-65248327",
+            "ensembl_id": "ENSG00000174106"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-11-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "LEMD3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "London North GLH",
+      "NHS GMS",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Osteopoikilosis with or without melorheostosis, OMIM:166700",
+      "BUSCHKE-OLLENDORFF SYNDROME, OMIM:166700"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 558,
+      "hash_id": null,
+      "name": "Multiple monogenic benign skin tumours",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.4",
+      "version_created": "2023-10-25T20:40:37.710864Z",
+      "relevant_disorders": [
+        "R230"
+      ],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HNPCC",
+        "FCC2",
+        "HNPCC2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7127",
+      "gene_name": "mutL homolog 1",
+      "omim_gene": [
+        "120436"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MLH1",
+      "hgnc_symbol": "MLH1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:37034823-37107380",
+            "ensembl_id": "ENSG00000076242"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:36993332-37050918",
+            "ensembl_id": "ENSG00000076242"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-11-24"
+    },
+    "entity_type": "gene",
+    "entity_name": "MLH1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Muir-Torre syndrome, OMIM:158320"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 558,
+      "hash_id": null,
+      "name": "Multiple monogenic benign skin tumours",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.4",
+      "version_created": "2023-10-25T20:40:37.710864Z",
+      "relevant_disorders": [
+        "R230"
+      ],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HNPCC",
+        "HNPCC1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7325",
+      "gene_name": "mutS homolog 2",
+      "omim_gene": [
+        "609309"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MSH2",
+      "hgnc_symbol": "MSH2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:47630108-47789450",
+            "ensembl_id": "ENSG00000095002"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:47402969-47562311",
+            "ensembl_id": "ENSG00000095002"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-07-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "MSH2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Muir-Torre syndrome, OMIM:158320"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 558,
+      "hash_id": null,
+      "name": "Multiple monogenic benign skin tumours",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.4",
+      "version_created": "2023-10-25T20:40:37.710864Z",
+      "relevant_disorders": [
+        "R230"
+      ],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "JTK12",
+        "CD140b",
+        "PDGFR1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8804",
+      "gene_name": "platelet derived growth factor receptor beta",
+      "omim_gene": [
+        "173410"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PDGFRB",
+      "hgnc_symbol": "PDGFRB",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:149493400-149535435",
+            "ensembl_id": "ENSG00000113721"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:150113837-150155872",
+            "ensembl_id": "ENSG00000113721"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "PDGFRB",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23731537",
+      "23731542"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "London North GLH",
+      "NHS GMS"
+    ],
+    "phenotypes": [
+      "Myofibromatosis, infantile, 1, OMIM:228550",
+      "myofibromatosis, infantile, 1, MONDO:0009227"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 558,
+      "hash_id": null,
+      "name": "Multiple monogenic benign skin tumours",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "2.4",
+      "version_created": "2023-10-25T20:40:37.710864Z",
+      "relevant_disorders": [
+        "R230"
+      ],
+      "stats": {
+        "number_of_genes": 46,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

@@ -1,0 +1,6184 @@
+[
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:132",
+      "gene_name": "actin beta",
+      "omim_gene": [
+        "102630"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ACTB",
+      "hgnc_symbol": "ACTB",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:5566782-5603415",
+            "ensembl_id": "ENSG00000075624"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:5527151-5563784",
+            "ensembl_id": "ENSG00000075624"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "ACTB",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "28849312",
+      "16685646",
+      "27862284",
+      "28487785",
+      "29788902"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "South West GLH"
+    ],
+    "phenotypes": [
+      "Dystonia, juvenile-onset, OMIM:607371",
+      "developmental malformations-deafness-dystonia syndrome MONDO:0011823",
+      "Baraitser-Winter syndrome 1 OMIM:243310:Baraitser-Winter syndrome 1 MONDO:0009470"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SPAX5"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:315",
+      "gene_name": "AFG3 like matrix AAA peptidase subunit 2",
+      "omim_gene": [
+        "604581"
+      ],
+      "alias_name": null,
+      "gene_symbol": "AFG3L2",
+      "hgnc_symbol": "AFG3L2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "18:12328943-12377313",
+            "ensembl_id": "ENSG00000141385"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "18:12328944-12377314",
+            "ensembl_id": "ENSG00000141385"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-07-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "AFG3L2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "South West GLH"
+    ],
+    "phenotypes": [
+      "Spinocerebellar ataxia 28, OMIM:610246",
+      "Spastic ataxia 5, autosomal recessive, OMIM:614487"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GENX-3947",
+        "DYT23"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:14004",
+      "gene_name": "anoctamin 3",
+      "omim_gene": [
+        "610110"
+      ],
+      "alias_name": [
+        "transmembrane protein 16C (eight membrane-spanning domains)"
+      ],
+      "gene_symbol": "ANO3",
+      "hgnc_symbol": "ANO3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:26210829-26684835",
+            "ensembl_id": "ENSG00000134343"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:26309599-26663288",
+            "ensembl_id": "ENSG00000134343"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2008-08-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "ANO3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27392807",
+      "24094724",
+      "24442708",
+      "25847575",
+      "24151159",
+      "23200863"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Dystonia 24 OMIM:615034",
+      "dystonia 24 MONDO:0014019"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ20157",
+        "AOA",
+        "AOA1",
+        "EAOH",
+        "EOAHA"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15984",
+      "gene_name": "aprataxin",
+      "omim_gene": [
+        "606350"
+      ],
+      "alias_name": null,
+      "gene_symbol": "APTX",
+      "hgnc_symbol": "APTX",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:32972604-33025166",
+            "ensembl_id": "ENSG00000137074"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:32972606-33025168",
+            "ensembl_id": "ENSG00000137074"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-07-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "APTX",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Ataxia, early-onset, with oculomotor apraxia and hypoalbuminemia OMIM:208920",
+      "ataxia with oculomotor apraxia type 1 MONDO:0008842"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:713",
+      "gene_name": "arylsulfatase A",
+      "omim_gene": [
+        "607574"
+      ],
+      "alias_name": [
+        "metachromatic leucodystrophy"
+      ],
+      "gene_symbol": "ARSA",
+      "hgnc_symbol": "ARSA",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:51061182-51066607",
+            "ensembl_id": "ENSG00000100299"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:50622754-50628173",
+            "ensembl_id": "ENSG00000100299"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "ARSA",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20301334",
+      "1670590",
+      "9600244",
+      "1673291",
+      "1684088",
+      "31684987"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "South West GLH"
+    ],
+    "phenotypes": [
+      "Metachromatic leukodystrophy, OMIM:250100",
+      "metachromatic leukodystrophy, juvenile form, MONDO:0009591"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "TEL1",
+        "TELO1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:795",
+      "gene_name": "ATM serine/threonine kinase",
+      "omim_gene": [
+        "607585"
+      ],
+      "alias_name": [
+        "TEL1, telomere maintenance 1, homolog (S. cerevisiae)"
+      ],
+      "gene_symbol": "ATM",
+      "hgnc_symbol": "ATM",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:108093211-108239829",
+            "ensembl_id": "ENSG00000149311"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:108222484-108369102",
+            "ensembl_id": "ENSG00000149311"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-07-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "ATM",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Ataxia-telangiectasia OMIM:208900",
+      "ataxia telangiectasia MONDO:0008840"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HSA9947",
+        "CLN12"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:30213",
+      "gene_name": "ATPase 13A2",
+      "omim_gene": [
+        "610513"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ATP13A2",
+      "hgnc_symbol": "ATP13A2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:17312453-17338423",
+            "ensembl_id": "ENSG00000159363"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:16985958-17011928",
+            "ensembl_id": "ENSG00000159363"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-01-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "ATP13A2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21060012"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Kufor-Rakeb Syndrome OMIM:606693",
+      "Kufor-Rakeb syndrome MONDO:0011706"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FHM2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:800",
+      "gene_name": "ATPase Na+/K+ transporting subunit alpha 2",
+      "omim_gene": [
+        "182340"
+      ],
+      "alias_name": [
+        "sodium/potassium-transporting ATPase subunit alpha-2",
+        "sodium pump subunit alpha-2",
+        "sodium-potassium ATPase catalytic subunit alpha-2"
+      ],
+      "gene_symbol": "ATP1A2",
+      "hgnc_symbol": "ATP1A2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:160085549-160113381",
+            "ensembl_id": "ENSG00000018625"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:160115759-160143591",
+            "ensembl_id": "ENSG00000018625"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1988-05-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "ATP1A2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "12539047",
+      "12953268",
+      "18056581"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "familial basilar migraine OMIM:602481",
+      "familial hemiplegic migraine type 2 OMIM:602481",
+      "migraine, familial hemiplegic, 2 MONDO:0011232",
+      "alternating hemiplegia of childhood OMIM:104290",
+      "alternating hemiplegia of childhood 1 MONDO:0007087"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:801",
+      "gene_name": "ATPase Na+/K+ transporting subunit alpha 3",
+      "omim_gene": [
+        "182350"
+      ],
+      "alias_name": [
+        "sodium/potassium-transporting ATPase subunit alpha-3",
+        "sodium pump subunit alpha-3",
+        "sodium-potassium ATPase catalytic subunit alpha-3"
+      ],
+      "gene_symbol": "ATP1A3",
+      "hgnc_symbol": "ATP1A3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:42470734-42501649",
+            "ensembl_id": "ENSG00000105409"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:41966582-41997497",
+            "ensembl_id": "ENSG00000105409"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "ATP1A3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22842232",
+      "http://www.ncbi.nlm.nih.gov/books/NBK1155/",
+      "22850527"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Alternating hemiplegia of childhood 2 OMIM:614820",
+      "alternating hemiplegia of childhood 2 MONDO:0013900",
+      "CAPOS syndrome OMIM:601338",
+      "cerebellar ataxia-areflexia-pes cavus-optic atrophy-sensorineural hearing loss syndrome MONDO:0011038",
+      "Dystonia-12 OMIM:128235",
+      "dystonia 12 MONDO:0007496"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:870",
+      "gene_name": "ATPase copper transporting beta",
+      "omim_gene": [
+        "606882"
+      ],
+      "alias_name": [
+        "Wilson disease",
+        "copper pump 2",
+        "copper-transporting ATPase 2"
+      ],
+      "gene_symbol": "ATP7B",
+      "hgnc_symbol": "ATP7B",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "13:52506809-52585630",
+            "ensembl_id": "ENSG00000123191"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "13:51930436-52012125",
+            "ensembl_id": "ENSG00000123191"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "ATP7B",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20301685"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Wilson disease OMIM:277900",
+      "Wilson disease MONDO:0010200"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MGC10922",
+        "DKFZP762D096",
+        "NBIA4",
+        "MPAN"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25443",
+      "gene_name": "chromosome 19 open reading frame 12",
+      "omim_gene": [
+        "614297"
+      ],
+      "alias_name": [
+        "neurodegeneration with brain iron accumulation 4",
+        "membrane protein-associated neurodegeneration"
+      ],
+      "gene_symbol": "C19orf12",
+      "hgnc_symbol": "C19orf12",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:30191721-30206364",
+            "ensembl_id": "ENSG00000131943"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:29698886-29715789",
+            "ensembl_id": "ENSG00000131943"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-02-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "C19orf12",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21981780",
+      "29295770",
+      "31087512"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "?Spastic paraplegia 43, autosomal recessive\tOMIM:615043",
+      "hereditary spastic paraplegia 43 MONDO:0014024",
+      "Neurodegeneration with brain iron accumulation 4 OMIM:614298",
+      "neurodegeneration with brain iron accumulation 4 MONDO:0013674"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Cav2.1",
+        "EA2",
+        "APCA",
+        "HPCA",
+        "FHM"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1388",
+      "gene_name": "calcium voltage-gated channel subunit alpha1 A",
+      "omim_gene": [
+        "601011"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CACNA1A",
+      "hgnc_symbol": "CACNA1A",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:13317256-13734804",
+            "ensembl_id": "ENSG00000141837"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:13206442-13633025",
+            "ensembl_id": "ENSG00000141837"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1996-06-18"
+    },
+    "entity_type": "gene",
+    "entity_name": "CACNA1A",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "17575281",
+      "21734179"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Episodic ataxia, type 2, OMIM:108500",
+      "Migraine, familial hemiplegic, 1, OMIM:141500",
+      "Migraine, familial hemiplegic, 1, with progressive cerebellar ataxia, OMIM:141500"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DKFZP564O123",
+        "CHMP2.5",
+        "VPS2B"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:24537",
+      "gene_name": "charged multivesicular body protein 2B",
+      "omim_gene": [
+        "609512"
+      ],
+      "alias_name": [
+        "VPS2 homolog B (S. cerevisiae)"
+      ],
+      "gene_symbol": "CHMP2B",
+      "hgnc_symbol": "CHMP2B",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:87276421-87304698",
+            "ensembl_id": "ENSG00000083937"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:87227271-87255548",
+            "ensembl_id": "ENSG00000083937"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-04-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "CHMP2B",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Frontotemporal dementia and/or amyotrophic lateral sclerosis 7, OMIM:600795"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2295",
+      "gene_name": "ceruloplasmin",
+      "omim_gene": [
+        "117700"
+      ],
+      "alias_name": [
+        "ferroxidase"
+      ],
+      "gene_symbol": "CP",
+      "hgnc_symbol": "CP",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:148880197-148939842",
+            "ensembl_id": "ENSG00000047457"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:149162410-149222055",
+            "ensembl_id": "ENSG00000047457"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "CP",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Cerebellar ataxia, OMIM:604290",
+      "Hypoceruloplasminemia, hereditary, OMIM:604290",
+      "Hemosiderosis, systemic, due to aceruloplasminemia, OMIM:604290"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "C-FMS",
+        "CSFR",
+        "CD115"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2433",
+      "gene_name": "colony stimulating factor 1 receptor",
+      "omim_gene": [
+        "164770"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CSF1R",
+      "hgnc_symbol": "CSF1R",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:149432854-149492935",
+            "ensembl_id": "ENSG00000182578"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:150053291-150113372",
+            "ensembl_id": "ENSG00000182578"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "CSF1R",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22197934",
+      "22197934",
+      "23787135",
+      "24336230"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Leukoencephalopathy, diffuse hereditary, with spheroids, OMIM:221820"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CTX",
+        "CP27"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2605",
+      "gene_name": "cytochrome P450 family 27 subfamily A member 1",
+      "omim_gene": [
+        "606530"
+      ],
+      "alias_name": [
+        "cerebrotendinous xanthomatosis"
+      ],
+      "gene_symbol": "CYP27A1",
+      "hgnc_symbol": "CYP27A1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:219646472-219680016",
+            "ensembl_id": "ENSG00000135929"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:218781749-218815293",
+            "ensembl_id": "ENSG00000135929"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-08-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "CYP27A1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24442603",
+      "30054180",
+      "29484516"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "South West GLH"
+    ],
+    "phenotypes": [
+      "Cerebrotendinous xanthomatosis, OMIM:213700"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ13096"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25784",
+      "gene_name": "DDB1 and CUL4 associated factor 17",
+      "omim_gene": [
+        "612515"
+      ],
+      "alias_name": [
+        "Woodhouse-Sakati syndrome"
+      ],
+      "gene_symbol": "DCAF17",
+      "hgnc_symbol": "DCAF17",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:172290727-172341562",
+            "ensembl_id": "ENSG00000115827"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:171434217-171485052",
+            "ensembl_id": "ENSG00000115827"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2009-07-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "DCAF17",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Woodhouse-Sakati syndrome, OMIM:241080"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2711",
+      "gene_name": "dynactin subunit 1",
+      "omim_gene": [
+        "601143"
+      ],
+      "alias_name": [
+        "p150 glued homolog (Drosophila)"
+      ],
+      "gene_symbol": "DCTN1",
+      "hgnc_symbol": "DCTN1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:74588281-74619214",
+            "ensembl_id": "ENSG00000204843"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:74361154-74392087",
+            "ensembl_id": "ENSG00000204843"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-10-03"
+    },
+    "entity_type": "gene",
+    "entity_name": "DCTN1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20945553 (Gene Reviews)",
+      "24343258",
+      "20437543",
+      "19136952",
+      "27132499",
+      "27346608"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Perry syndrome, OMIM:168605",
+      "Neuronopathy, distal hereditary motor, type VIIB, OMIM:607641"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0473",
+        "PARK19"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15469",
+      "gene_name": "DnaJ heat shock protein family (Hsp40) member C6",
+      "omim_gene": [
+        "608375"
+      ],
+      "alias_name": [
+        "auxilin"
+      ],
+      "gene_symbol": "DNAJC6",
+      "hgnc_symbol": "DNAJC6",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:65713902-65881552",
+            "ensembl_id": "ENSG00000116675"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:65248219-65415869",
+            "ensembl_id": "ENSG00000116675"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-03-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "DNAJC6",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27687717",
+      "22563501",
+      "23211418",
+      "26528954",
+      "34175496",
+      "26703368",
+      "33181391",
+      "32472658"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Parkinson disease 19b, early-onset, OMIM:615528",
+      "Parkinson disease 19a juvenile-onset, OMIM:615528",
+      "juvenile onset Parkinson disease 19A, MONDO:0014231"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FBX7",
+        "Fbx",
+        "PARK15"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:13586",
+      "gene_name": "F-box protein 7",
+      "omim_gene": [
+        "605648"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FBXO7",
+      "hgnc_symbol": "FBXO7",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:32870663-32894818",
+            "ensembl_id": "ENSG00000100225"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:32474676-32498829",
+            "ensembl_id": "ENSG00000100225"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-09-27"
+    },
+    "entity_type": "gene",
+    "entity_name": "FBXO7",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Parkinson disease 15, autosomal recessive, OMIM:260300"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MGC71996",
+        "NBIA3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3999",
+      "gene_name": "ferritin light chain",
+      "omim_gene": [
+        "134790"
+      ],
+      "alias_name": [
+        "ferritin light polypeptide-like 3",
+        "L apoferritin",
+        "ferritin L subunit",
+        "ferritin light chain",
+        "ferritin L-chain",
+        "neurodegeneration with brain iron accumulation 3"
+      ],
+      "gene_symbol": "FTL",
+      "hgnc_symbol": "FTL",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:49468558-49470135",
+            "ensembl_id": "ENSG00000087086"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:48965301-48966878",
+            "ensembl_id": "ENSG00000087086"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "FTL",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "15173247",
+      "18854324",
+      "18413574",
+      "22278127",
+      "24209436"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Neurodegeneration with brain iron accumulation 3, OMIM:606159"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GBA1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4177",
+      "gene_name": "glucosylceramidase beta",
+      "omim_gene": [
+        "606463"
+      ],
+      "alias_name": null,
+      "gene_symbol": "GBA",
+      "hgnc_symbol": "GBA",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:155204243-155214490",
+            "ensembl_id": "ENSG00000177628"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:155234452-155244699",
+            "ensembl_id": "ENSG00000177628"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "GBA",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27648471",
+      "27717005",
+      "27632223",
+      "29400127",
+      "27779773"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "{Parkinson disease, late-onset, susceptibility to}, OMIM:168600"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "new-gene-name"
+    ],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GTPCH1",
+        "DYT5a"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4193",
+      "gene_name": "GTP cyclohydrolase 1",
+      "omim_gene": [
+        "600225"
+      ],
+      "alias_name": [
+        "dopa-responsive dystonia"
+      ],
+      "gene_symbol": "GCH1",
+      "hgnc_symbol": "GCH1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:55308726-55369570",
+            "ensembl_id": "ENSG00000131979"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:54842008-54902852",
+            "ensembl_id": "ENSG00000131979"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1988-05-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "GCH1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "http://www.ncbi.nlm.nih.gov/books/NBK1155/"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Hyperphenylalaninemia, BH4-deficient, B, OMIM:233910",
+      "Dystonia, DOPA-responsive, with or without hyperphenylalaninemia, OMIM:128230"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ45472"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4235",
+      "gene_name": "glial fibrillary acidic protein",
+      "omim_gene": [
+        "137780"
+      ],
+      "alias_name": [
+        "intermediate filament protein"
+      ],
+      "gene_symbol": "GFAP",
+      "hgnc_symbol": "GFAP",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:42982376-42994305",
+            "ensembl_id": "ENSG00000131095"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:44903161-44916937",
+            "ensembl_id": "ENSG00000131095"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-12-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "GFAP",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "14557587",
+      "15732098"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "London North GLH",
+      "NHS GMS",
+      "South West GLH"
+    ],
+    "phenotypes": [
+      "Alexander disease, OMIM:203450"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4388",
+      "gene_name": "G protein subunit alpha L",
+      "omim_gene": [
+        "139312"
+      ],
+      "alias_name": null,
+      "gene_symbol": "GNAL",
+      "hgnc_symbol": "GNAL",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "18:11688955-11885684",
+            "ensembl_id": "ENSG00000141404"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "18:11688956-11885685",
+            "ensembl_id": "ENSG00000141404"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-07-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "GNAL",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23449625",
+      "26810727",
+      "23222958",
+      "25847575",
+      "26725140",
+      "27123488",
+      "24408567",
+      "26365774",
+      "25382112",
+      "27093447",
+      "24535567",
+      "23759320",
+      "27222887",
+      "http://www.ncbi.nlm.nih.gov/books/NBK1155/",
+      "24151159",
+      "26506956",
+      "24729450"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "London North GLH",
+      "NHS GMS",
+      "South West GLH"
+    ],
+    "phenotypes": [
+      "Dystonia 25, OMIM:615073"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PCDGF",
+        "PGRN",
+        "CLN11"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4601",
+      "gene_name": "granulin precursor",
+      "omim_gene": [
+        "138945"
+      ],
+      "alias_name": [
+        "progranulin"
+      ],
+      "gene_symbol": "GRN",
+      "hgnc_symbol": "GRN",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:42422614-42430470",
+            "ensembl_id": "ENSG00000030582"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:44345086-44353102",
+            "ensembl_id": "ENSG00000030582"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-11-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "GRN",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20301545",
+      "17923627"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Frontotemporal lobar degeneration with ubiquitin-positive inclusions, OMIM:607485"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4670",
+      "gene_name": "GTP binding protein 2",
+      "omim_gene": [
+        "607434"
+      ],
+      "alias_name": null,
+      "gene_symbol": "GTPBP2",
+      "hgnc_symbol": "GTPBP2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:43573053-43596899",
+            "ensembl_id": "ENSG00000172432"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:43605316-43629162",
+            "ensembl_id": "ENSG00000172432"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-07-31"
+    },
+    "entity_type": "gene",
+    "entity_name": "GTPBP2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Jaberi-Elahi syndrome, OMIM:617988"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:5144",
+      "gene_name": "hippocalcin",
+      "omim_gene": [
+        "142622"
+      ],
+      "alias_name": null,
+      "gene_symbol": "HPCA",
+      "hgnc_symbol": "HPCA",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:33351595-33364042",
+            "ensembl_id": "ENSG00000121905"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:32885994-32898441",
+            "ensembl_id": "ENSG00000121905"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-12-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "HPCA",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "30145809",
+      "25799108"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Dystonia 2, torsion, autosomal recessive, OMIM:224500"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:19918",
+      "gene_name": "myogenesis regulating glycosidase (putative)",
+      "omim_gene": null,
+      "alias_name": null,
+      "gene_symbol": "KIAA1161",
+      "hgnc_symbol": "MYORG",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:34366668-34376851",
+            "ensembl_id": "ENSG00000164976"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:34366670-34376853",
+            "ensembl_id": "ENSG00000164976"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2017-07-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "KIAA1161",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "29910000",
+      "30589467",
+      "30656188",
+      "30649222",
+      "31009047"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Basal ganglia calcification, idiopathic, 7, autosomal recessive, OMIM:618317"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "new-gene-name",
+      "gene-checked"
+    ],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0304",
+        "MLL2",
+        "TRX2",
+        "HRX2",
+        "WBP7",
+        "MLL1B",
+        "MLL4",
+        "CXXC10"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15840",
+      "gene_name": "lysine methyltransferase 2B",
+      "omim_gene": [
+        "606834"
+      ],
+      "alias_name": [
+        "myeloid/lymphoid or mixed-lineage leukemia (trithorax homolog, Drosophila) 4"
+      ],
+      "gene_symbol": "KMT2B",
+      "hgnc_symbol": "KMT2B",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:36208921-36229779",
+            "ensembl_id": "ENSG00000272333"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:35718019-35738878",
+            "ensembl_id": "ENSG00000272333"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2013-05-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "KMT2B",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27992417"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Dystonia 28, childhood-onset, OMIM:617284"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ROCO2",
+        "DKFZp434H2111",
+        "FLJ45829",
+        "RIPK7"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18618",
+      "gene_name": "leucine rich repeat kinase 2",
+      "omim_gene": [
+        "609007"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LRRK2",
+      "hgnc_symbol": "LRRK2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:40590546-40763087",
+            "ensembl_id": "ENSG00000188906"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:40196744-40369285",
+            "ensembl_id": "ENSG00000188906"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-10-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "LRRK2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "28395803",
+      "28395805",
+      "27090875",
+      "25391693",
+      "28395802",
+      "28395804"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "{Parkinson disease 8}, OMIM:607060"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CHS"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1968",
+      "gene_name": "lysosomal trafficking regulator",
+      "omim_gene": [
+        "606897"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LYST",
+      "hgnc_symbol": "LYST",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:235824341-236046940",
+            "ensembl_id": "ENSG00000143669"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:235661041-235883640",
+            "ensembl_id": "ENSG00000143669"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-12-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "LYST",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11857544",
+      "9215680",
+      "8896560",
+      "9215679",
+      "23436631"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Chediak-Higashi syndrome, OMIM:214500"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MTBT1",
+        "tau",
+        "PPND",
+        "FTDP-17",
+        "TAU",
+        "MSTD",
+        "MTBT2",
+        "FLJ31424",
+        "MGC138549",
+        "PPP1R103"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6893",
+      "gene_name": "microtubule associated protein tau",
+      "omim_gene": [
+        "157140"
+      ],
+      "alias_name": [
+        "G protein beta1/gamma2 subunit-interacting factor 1",
+        "microtubule-associated protein tau, isoform 4",
+        "protein phosphatase 1, regulatory subunit 103"
+      ],
+      "gene_symbol": "MAPT",
+      "hgnc_symbol": "MAPT",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:43971748-44105700",
+            "ensembl_id": "ENSG00000186868"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:45894382-46028334",
+            "ensembl_id": "ENSG00000186868"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "MAPT",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "28334843",
+      "20301678"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Supranuclear palsy, progressive, OMIM:601104",
+      "Supranuclear palsy, progressive atypical, OMIM:260540",
+      "{Parkinson disease, susceptibility to}, OMIM:168600",
+      "Dementia, frontotemporal, with or without parkinsonism, OMIM:600274",
+      "Pick disease, OMIM:172700"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "TTF-1",
+        "TTF1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11825",
+      "gene_name": "NK2 homeobox 1",
+      "omim_gene": [
+        "600635"
+      ],
+      "alias_name": null,
+      "gene_symbol": "NKX2-1",
+      "hgnc_symbol": "NKX2-1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:36985602-36990354",
+            "ensembl_id": "ENSG00000136352"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:36516392-36521149",
+            "ensembl_id": "ENSG00000136352"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-07-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "NKX2-1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24714694",
+      "24555207"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "South West GLH"
+    ],
+    "phenotypes": [
+      "Choreoathetosis, hypothyroidism, and neonatal respiratory distress, OMIM:610978",
+      "Chorea, hereditary benign, OMIM:118700"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HSS",
+        "FLJ11729",
+        "PKAN",
+        "HARP"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15894",
+      "gene_name": "pantothenate kinase 2",
+      "omim_gene": [
+        "606157"
+      ],
+      "alias_name": [
+        "Hallervorden-Spatz syndrome"
+      ],
+      "gene_symbol": "PANK2",
+      "hgnc_symbol": "PANK2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:3869486-3907605",
+            "ensembl_id": "ENSG00000125779"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:3888839-3929882",
+            "ensembl_id": "ENSG00000125779"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-09-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "PANK2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Neurodegeneration with brain iron accumulation 1, OMIM:234200"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DJ-1",
+        "DJ1",
+        "GATD2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16369",
+      "gene_name": "Parkinsonism associated deglycase",
+      "omim_gene": [
+        "602533"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PARK7",
+      "hgnc_symbol": "PARK7",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:8014351-8045565",
+            "ensembl_id": "ENSG00000116288"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:7954291-7985505",
+            "ensembl_id": "ENSG00000116288"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-08-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "PARK7",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Parkinson disease 7, autosomal recessive early-onset, OMIM:606324"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SSV"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8800",
+      "gene_name": "platelet derived growth factor subunit B",
+      "omim_gene": [
+        "190040"
+      ],
+      "alias_name": [
+        "oncogene SIS",
+        "becaplermin"
+      ],
+      "gene_symbol": "PDGFB",
+      "hgnc_symbol": "PDGFB",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:39619364-39640756",
+            "ensembl_id": "ENSG00000100311"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:39223359-39244751",
+            "ensembl_id": "ENSG00000100311"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "PDGFB",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23913003",
+      "26129893"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Basal ganglia calcification, idiopathic, 5, OMIM:615483"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "JTK12",
+        "CD140b",
+        "PDGFR1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8804",
+      "gene_name": "platelet derived growth factor receptor beta",
+      "omim_gene": [
+        "173410"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PDGFRB",
+      "hgnc_symbol": "PDGFRB",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:149493400-149535435",
+            "ensembl_id": "ENSG00000113721"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:150113837-150155872",
+            "ensembl_id": "ENSG00000113721"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "PDGFRB",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27984190",
+      "23255827",
+      "26129893",
+      "25292412"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Basal ganglia calcification, idiopathic, 4, OMIM:615007"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:14581",
+      "gene_name": "PTEN induced putative kinase 1",
+      "omim_gene": [
+        "608309"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PINK1",
+      "hgnc_symbol": "PINK1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:20959948-20978004",
+            "ensembl_id": "ENSG00000158828"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:20633455-20651511",
+            "ensembl_id": "ENSG00000158828"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-02-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "PINK1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "16009891",
+      "15955954",
+      "17030667",
+      "20356854"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Parkinson disease 6, early onset, OMIM:605909"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "iPLA2",
+        "PNPLA9",
+        "PARK14",
+        "iPLA2beta",
+        "NBIA2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9039",
+      "gene_name": "phospholipase A2 group VI",
+      "omim_gene": [
+        "603604"
+      ],
+      "alias_name": [
+        "neurodegeneration with brain iron accumulation 2"
+      ],
+      "gene_symbol": "PLA2G6",
+      "hgnc_symbol": "PLA2G6",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:38507502-38601697",
+            "ensembl_id": "ENSG00000184381"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:38111495-38205690",
+            "ensembl_id": "ENSG00000184381"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-09-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "PLA2G6",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18570303",
+      "16783378",
+      "18799783",
+      "20938027",
+      "21700586"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Parkinson disease 14, autosomal recessive, OMIM:612953",
+      "Neurodegeneration with brain iron accumulation 2B, OMIM:610217"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DYT8",
+        "PDC",
+        "DKFZp564N1362",
+        "FPD1",
+        "MR-1",
+        "BRP17",
+        "FKSG19",
+        "TAHCCP2",
+        "KIAA1184",
+        "KIPP1184",
+        "MGC31943",
+        "PKND1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9153",
+      "gene_name": "paroxysmal nonkinesigenic dyskinesia",
+      "omim_gene": [
+        "609023"
+      ],
+      "alias_name": [
+        "myofibrillogenesis regulator 1"
+      ],
+      "gene_symbol": "PNKD",
+      "hgnc_symbol": "PNKD",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:219135115-219211516",
+            "ensembl_id": "ENSG00000127838"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:218270392-218346793",
+            "ensembl_id": "ENSG00000127838"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1996-09-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "PNKD",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "http://www.ncbi.nlm.nih.gov/books/NBK1155/",
+      "15262732",
+      "15496428",
+      "15824259"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Paroxysmal nonkinesigenic dyskinesia 1, OMIM:118800"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "B56D",
+        "B56delta"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9312",
+      "gene_name": "protein phosphatase 2 regulatory subunit B'delta",
+      "omim_gene": [
+        "601646"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PPP2R5D",
+      "hgnc_symbol": "PPP2R5D",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:42952237-42980080",
+            "ensembl_id": "ENSG00000112640"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:42984499-43012342",
+            "ensembl_id": "ENSG00000112640"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1996-05-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "PPP2R5D",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "33338668",
+      "32743835",
+      "30615140"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Mental retardation, autosomal dominant 35 OMIM:616355",
+      "intellectual disability-macrocephaly-hypotonia-behavioral abnormalities syndrome MONDO:0014602"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PDJ",
+        "AR-JP",
+        "parkin"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8607",
+      "gene_name": "parkin RBR E3 ubiquitin protein ligase",
+      "omim_gene": [
+        "602544"
+      ],
+      "alias_name": [
+        "E3 ubiquitin ligase"
+      ],
+      "gene_symbol": "PRKN",
+      "hgnc_symbol": "PRKN",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:161768452-163148803",
+            "ensembl_id": "ENSG00000185345"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:161347420-162727771",
+            "ensembl_id": "ENSG00000185345"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2017-02-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "PRKN",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22956510"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Parkinson disease, juvenile, type 2, OMIM:600116"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PACT",
+        "RAX",
+        "HSD14",
+        "DYT16"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9438",
+      "gene_name": "protein activator of interferon induced protein kinase EIF2AK2",
+      "omim_gene": [
+        "603424"
+      ],
+      "alias_name": [
+        "protein activator of the interferon-induced protein kinase"
+      ],
+      "gene_symbol": "PRKRA",
+      "hgnc_symbol": "PRKRA",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:179296141-179316239",
+            "ensembl_id": "ENSG00000180228"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:178431414-178451512",
+            "ensembl_id": "ENSG00000180228"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-12-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "PRKRA",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18420150",
+      "18243799",
+      "22842711",
+      "24142417",
+      "25142429",
+      "25737287",
+      "25914261",
+      "26990861"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Dystonia 16, OMIM:612067"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CD230",
+        "PRP",
+        "AltPrP"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9449",
+      "gene_name": "prion protein",
+      "omim_gene": [
+        "176640"
+      ],
+      "alias_name": [
+        "Creutzfeldt-Jakob disease",
+        "Gerstmann-Strausler-Scheinker syndrome",
+        "fatal familial insomnia",
+        "p27-30"
+      ],
+      "gene_symbol": "PRNP",
+      "hgnc_symbol": "PRNP",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:4666882-4682236",
+            "ensembl_id": "ENSG00000171867"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:4686236-4701590",
+            "ensembl_id": "ENSG00000171867"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "PRNP",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Cerebral amyloid angiopathy, PRNP-related, OMIM:137440",
+      "Huntington disease-like 1, OMIM:603218",
+      "Gerstmann-Straussler disease, OMIM:137440",
+      "Creutzfeldt-Jakob disease, OMIM:123400"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ25513",
+        "DKFZp547J199",
+        "IFITMD1",
+        "FICCA",
+        "DSPB3",
+        "PKC",
+        "EKD1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:30500",
+      "gene_name": "proline rich transmembrane protein 2",
+      "omim_gene": [
+        "614386"
+      ],
+      "alias_name": [
+        "interferon induced transmembrane protein domain containing 1"
+      ],
+      "gene_symbol": "PRRT2",
+      "hgnc_symbol": "PRRT2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:29823177-29827201",
+            "ensembl_id": "ENSG00000167371"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:29811382-29815892",
+            "ensembl_id": "ENSG00000167371"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-11-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "PRRT2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22744660",
+      "http://www.ncbi.nlm.nih.gov/books/NBK1155/",
+      "22101681",
+      "22120146",
+      "22399141"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Episodic kinesigenic dyskinesia 1, OMIM:128200",
+      "Convulsions, familial infantile, with paroxysmal choreoathetosis, OMIM:602066"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16499",
+      "gene_name": "RAB39B, member RAS oncogene family",
+      "omim_gene": [
+        "300774"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RAB39B",
+      "hgnc_symbol": "RAB39B",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:154487526-154493874",
+            "ensembl_id": "ENSG00000155961"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:155258241-155264589",
+            "ensembl_id": "ENSG00000155961"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-09-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "RAB39B",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27838047",
+      "27459931",
+      "27066548",
+      "26399558",
+      "2639955",
+      "27448726",
+      "27943471",
+      "25434005",
+      "27694831"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Waisman syndrome, OMIM:311510"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "TRIAD3",
+        "UBCE7IP1",
+        "ZIN"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:21698",
+      "gene_name": "ring finger protein 216",
+      "omim_gene": [
+        "609948"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RNF216",
+      "hgnc_symbol": "RNF216",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:5659678-5821370",
+            "ensembl_id": "ENSG00000011275"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:5620047-5781739",
+            "ensembl_id": "ENSG00000011275"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-08-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "RNF216",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Cerebellar ataxia and hypogonadotropic hypogonadism, OMIM:212840"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10808",
+      "gene_name": "sarcoglycan epsilon",
+      "omim_gene": [
+        "604149"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SGCE",
+      "hgnc_symbol": "SGCE",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:94214542-94285521",
+            "ensembl_id": "ENSG00000127990"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:94585230-94656209",
+            "ensembl_id": "ENSG00000127990"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-01-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "SGCE",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "http://www.ncbi.nlm.nih.gov/books/NBK1155/",
+      "12325078",
+      "11528394"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Dystonia-11, myoclonic, OMIM:159900"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, maternally imprinted (paternal allele expressed)",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "THTR2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16266",
+      "gene_name": "solute carrier family 19 member 3",
+      "omim_gene": [
+        "606152"
+      ],
+      "alias_name": [
+        "thiamine transporter 2"
+      ],
+      "gene_symbol": "SLC19A3",
+      "hgnc_symbol": "SLC19A3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:228549926-228582728",
+            "ensembl_id": "ENSG00000135917"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:227685210-227718012",
+            "ensembl_id": "ENSG00000135917"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-07-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLC19A3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Thiamine metabolism dysfunction syndrome 2 (biotin- or thiamine-responsive encephalopathy type 2), OMIM:607483"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PiT-2",
+        "Glvr-2",
+        "Ram-1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10947",
+      "gene_name": "solute carrier family 20 member 2",
+      "omim_gene": [
+        "158378"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SLC20A2",
+      "hgnc_symbol": "SLC20A2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:42273993-42397069",
+            "ensembl_id": "ENSG00000168575"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:42416475-42541926",
+            "ensembl_id": "ENSG00000168575"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-06-18"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLC20A2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Basal ganglia calcification, idiopathic, 1, OMIM:213600"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DYT18",
+        "DYT9"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11005",
+      "gene_name": "solute carrier family 2 member 1",
+      "omim_gene": [
+        "138140"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SLC2A1",
+      "hgnc_symbol": "SLC2A1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:43391052-43424530",
+            "ensembl_id": "ENSG00000117394"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:42925375-42959173",
+            "ensembl_id": "ENSG00000117394"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-11-18"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLC2A1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18451999",
+      "http://www.ncbi.nlm.nih.gov/books/NBK1155/",
+      "19630075",
+      "18577546"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Dystonia 9, OMIM:601042",
+      "GLUT1 deficiency syndrome 1, infantile onset, severe, OMIM:606777",
+      "GLUT1 deficiency syndrome 2, childhood onset, OMIM:612126"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DKFZp547M236",
+        "ZnT-10",
+        "ZRC1",
+        "ZNT8"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25355",
+      "gene_name": "solute carrier family 30 member 10",
+      "omim_gene": [
+        "611146"
+      ],
+      "alias_name": [
+        "zinc transporter 8"
+      ],
+      "gene_symbol": "SLC30A10",
+      "hgnc_symbol": "SLC30A10",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:219858769-220131989",
+            "ensembl_id": "ENSG00000196660"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:219685427-219958647",
+            "ensembl_id": "ENSG00000196660"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-09-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLC30A10",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22341971",
+      "22341972",
+      "22926781",
+      "22934317",
+      "25778823"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Hypermanganesemia with dystonia 1, OMIM:613280"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NACP",
+        "PD1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11138",
+      "gene_name": "synuclein alpha",
+      "omim_gene": [
+        "163890"
+      ],
+      "alias_name": [
+        "non A4 component of amyloid precursor",
+        "alpha-synuclein",
+        "\u00ce\u00b1-synuclein"
+      ],
+      "gene_symbol": "SNCA",
+      "hgnc_symbol": "SNCA",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:90645250-90759466",
+            "ensembl_id": "ENSG00000145335"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:89724099-89838315",
+            "ensembl_id": "ENSG00000145335"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-01-24"
+    },
+    "entity_type": "gene",
+    "entity_name": "SNCA",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "Other - please provide details in the comments",
+    "publications": [],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Dementia, Lewy body, OMIM:127750",
+      "Parkinson disease 4, OMIM:605543",
+      "Parkinson disease 1, OMIM:168601"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ21439"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11226",
+      "gene_name": "SPG11, spatacsin vesicle trafficking associated",
+      "omim_gene": [
+        "610844"
+      ],
+      "alias_name": [
+        "spatacsin"
+      ],
+      "gene_symbol": "SPG11",
+      "hgnc_symbol": "SPG11",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:44854894-44955876",
+            "ensembl_id": "ENSG00000104133"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:44562696-44663678",
+            "ensembl_id": "ENSG00000104133"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-10-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "SPG11",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27820618",
+      "19224311",
+      "21381113"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 11, autosomal recessive, OMIM:604360",
+      "Charcot-Marie-Tooth disease, axonal, type 2X, OMIM:616668",
+      "Amyotrophic lateral sclerosis 5, juvenile, OMIM:602099"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SDR38C1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11257",
+      "gene_name": "sepiapterin reductase",
+      "omim_gene": [
+        "182125"
+      ],
+      "alias_name": [
+        "short chain dehydrogenase/reductase family 38C, member 1",
+        "Sepiapterin reductase (L-erythro-7,8-dihydrobiopterin forming)"
+      ],
+      "gene_symbol": "SPR",
+      "hgnc_symbol": "SPR",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:73114489-73119287",
+            "ensembl_id": "ENSG00000116096"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:72887360-72892158",
+            "ensembl_id": "ENSG00000116096"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-12-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "SPR",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "http://www.ncbi.nlm.nih.gov/books/NBK1155/",
+      "22522443",
+      "15241655"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Dystonia, dopa-responsive, due to sepiapterin reductase deficiency, OMIM:612716"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [
+      "Q1_25_ demote_red",
+      "Q1_25_ expert_review",
+      "Q1_25_ MOI",
+      "watchlist_moi"
+    ],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "INPP5G",
+        "PARK20"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11503",
+      "gene_name": "synaptojanin 1",
+      "omim_gene": [
+        "604297"
+      ],
+      "alias_name": [
+        "phosphoinositide 5-phosphatase",
+        "synaptic inositol 1,4,5-trisphosphate 5-phosphatase 1",
+        "inositol polyphosphate-5-phosphatase G"
+      ],
+      "gene_symbol": "SYNJ1",
+      "hgnc_symbol": "SYNJ1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "21:34001069-34100359",
+            "ensembl_id": "ENSG00000159082"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "21:32628759-32728048",
+            "ensembl_id": "ENSG00000159082"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-10-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "SYNJ1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27435091",
+      "27496670",
+      "26149920",
+      "23804563",
+      "23804577"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Parkinson disease 20, early-onset, OMIM:615530"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NAK"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11584",
+      "gene_name": "TANK binding kinase 1",
+      "omim_gene": [
+        "604834"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TBK1",
+      "hgnc_symbol": "TBK1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:64845660-64895888",
+            "ensembl_id": "ENSG00000183735"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:64451880-64502108",
+            "ensembl_id": "ENSG00000183735"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-06-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "TBK1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "London North GLH"
+    ],
+    "phenotypes": [
+      "Frontotemporal dementia and/or amyotrophic lateral sclerosis 4, OMIM:616439"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ10477",
+        "4833431A01Rik"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20856",
+      "gene_name": "THAP domain containing 1",
+      "omim_gene": [
+        "609520"
+      ],
+      "alias_name": null,
+      "gene_symbol": "THAP1",
+      "hgnc_symbol": "THAP1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:42691817-42698468",
+            "ensembl_id": "ENSG00000131931"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:42836674-42843325",
+            "ensembl_id": "ENSG00000131931"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-07-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "THAP1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "http://www.ncbi.nlm.nih.gov/books/NBK1155/",
+      "21793105"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Dystonia 6, torsion, OMIM:602629"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DDP",
+        "MTS"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11817",
+      "gene_name": "translocase of inner mitochondrial membrane 8A",
+      "omim_gene": [
+        "300356"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TIMM8A",
+      "hgnc_symbol": "TIMM8A",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:100600649-100604184",
+            "ensembl_id": "ENSG00000126953"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:101345661-101349196",
+            "ensembl_id": "ENSG00000126953"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-12-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "TIMM8A",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22736418",
+      "32820032"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "South West GLH"
+    ],
+    "phenotypes": [
+      "Mohr-Tranebjaerg syndrome, OMIM:304700"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DQ2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3098",
+      "gene_name": "torsin family 1 member A",
+      "omim_gene": [
+        "605204"
+      ],
+      "alias_name": [
+        "torsin A"
+      ],
+      "gene_symbol": "TOR1A",
+      "hgnc_symbol": "TOR1A",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:132575223-132586413",
+            "ensembl_id": "ENSG00000136827"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:129812944-129824134",
+            "ensembl_id": "ENSG00000136827"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-11-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "TOR1A",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "16537570",
+      "9288096",
+      "20301665",
+      "http://www.ncbi.nlm.nih.gov/books/NBK1155/",
+      "17503336",
+      "11523564"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Dystonia-1, torsion, OMIM:128100",
+      "Dystonic disorder, MONDO:0003441"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "beta-5"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20774",
+      "gene_name": "tubulin beta 4A class IVa",
+      "omim_gene": [
+        "602662"
+      ],
+      "alias_name": [
+        "class IVa beta-tubulin"
+      ],
+      "gene_symbol": "TUBB4A",
+      "hgnc_symbol": "TUBB4A",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:6494330-6502859",
+            "ensembl_id": "ENSG00000104833"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:6494319-6502848",
+            "ensembl_id": "ENSG00000104833"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2011-10-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "TUBB4A",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27809427",
+      "24526230",
+      "24850488",
+      "23582646"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Dystonia 4, torsion, autosomal dominant, OMIM:128101"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0986"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1908",
+      "gene_name": "vacuolar protein sorting 13 homolog A",
+      "omim_gene": [
+        "605978"
+      ],
+      "alias_name": [
+        "chorein"
+      ],
+      "gene_symbol": "VPS13A",
+      "hgnc_symbol": "VPS13A",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:79792269-80036457",
+            "ensembl_id": "ENSG00000197969"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:77177353-77421541",
+            "ensembl_id": "ENSG00000197969"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-02-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "VPS13A",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11381253",
+      "11381254",
+      "14663054"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Choreoacanthocytosis, OMIM:200150"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:14584",
+      "gene_name": "VPS16, CORVET/HOPS core subunit",
+      "omim_gene": [
+        "608550"
+      ],
+      "alias_name": null,
+      "gene_symbol": "VPS16",
+      "hgnc_symbol": "VPS16",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:2821349-2847378",
+            "ensembl_id": "ENSG00000215305"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:2840703-2866732",
+            "ensembl_id": "ENSG00000215305"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2009-07-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "VPS16",
+    "confidence_level": "3",
+    "penetrance": "Incomplete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "27174565",
+      "32808683",
+      "33305852",
+      "33482438",
+      "33595841",
+      "33998058"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS"
+    ],
+    "phenotypes": [
+      "Dystonia 30, OMIM:619291",
+      "Dystonia Associated with Lysosomal Abnormalities"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ10752",
+        "MEM3",
+        "PARK17"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:13487",
+      "gene_name": "VPS35, retromer complex component",
+      "omim_gene": [
+        "601501"
+      ],
+      "alias_name": null,
+      "gene_symbol": "VPS35",
+      "hgnc_symbol": "VPS35",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:46690054-46723430",
+            "ensembl_id": "ENSG00000069329"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:46656132-46689518",
+            "ensembl_id": "ENSG00000069329"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "VPS35",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23408866",
+      "21763483",
+      "21763482",
+      "26547032",
+      "22991136",
+      "27777137",
+      "22517097",
+      "24854799",
+      "35766879"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Parkinson disease 17, OMIM:614203"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "JM5",
+        "WIPI4",
+        "NBIA5"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:28912",
+      "gene_name": "WD repeat domain 45",
+      "omim_gene": [
+        "300526"
+      ],
+      "alias_name": [
+        "neurodegeneration with brain iron accumulation 5"
+      ],
+      "gene_symbol": "WDR45",
+      "hgnc_symbol": "WDR45",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:48929385-48958108",
+            "ensembl_id": "ENSG00000196998"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:49071470-49101170",
+            "ensembl_id": "ENSG00000196998"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-09-03"
+    },
+    "entity_type": "gene",
+    "entity_name": "WDR45",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23435086",
+      "22892189",
+      "23176820"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Neurodegeneration with brain iron accumulation 5, OMIM:300894"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SYG1",
+        "X3",
+        "SLC53A1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12827",
+      "gene_name": "xenotropic and polytropic retrovirus receptor 1",
+      "omim_gene": [
+        "605237"
+      ],
+      "alias_name": [
+        "solute carrier family 53 (phosphate exporter), member 1"
+      ],
+      "gene_symbol": "XPR1",
+      "hgnc_symbol": "XPR1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:180601140-180859387",
+            "ensembl_id": "ENSG00000143324"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:180632004-180890251",
+            "ensembl_id": "ENSG00000143324"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-02-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "XPR1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25938945"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "London North GLH",
+      "Expert Review Green"
+    ],
+    "phenotypes": [
+      "Basal ganglia calcification, idiopathic, 6, OMIM:616413"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 540,
+      "hash_id": null,
+      "name": "Adult onset dystonia, chorea or related movement disorder",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "5.1",
+      "version_created": "2025-04-30T16:13:38.779375Z",
+      "relevant_disorders": [
+        "Adult onset movement disorder",
+        "R56"
+      ],
+      "stats": {
+        "number_of_genes": 207,
+        "number_of_strs": 11,
+        "number_of_regions": 1
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

@@ -1,0 +1,2242 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1270",
+        "bA444E17.1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:21022",
+      "gene_name": "alanyl-tRNA synthetase 2, mitochondrial",
+      "omim_gene": [
+        "612035"
+      ],
+      "alias_name": [
+        "alanine tRNA ligase 2, mitochondrial"
+      ],
+      "gene_symbol": "AARS2",
+      "hgnc_symbol": "AARS2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:44267391-44281063",
+            "ensembl_id": "ENSG00000124608"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:44299654-44313326",
+            "ensembl_id": "ENSG00000124608"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-02-23"
+    },
+    "entity_type": "gene",
+    "entity_name": "AARS2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24808023"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Leukoencephalopathy, progressive, with ovarian failure\t615889"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GDF9B"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1068",
+      "gene_name": "bone morphogenetic protein 15",
+      "omim_gene": [
+        "300247"
+      ],
+      "alias_name": null,
+      "gene_symbol": "BMP15",
+      "hgnc_symbol": "BMP15",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:50653784-50659607",
+            "ensembl_id": "ENSG00000130385"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:50910784-50916607",
+            "ensembl_id": "ENSG00000130385"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-01-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "BMP15",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "15136966",
+      "19486016"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "premature ovarian failure",
+      "Ovarian dysgenesis 2,300510",
+      "Premature ovarian failure 4300510",
+      "Ovarian Dysgenesis"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SIX6OS1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:19849",
+      "gene_name": "chromosome 14 open reading frame 39",
+      "omim_gene": [
+        "617307"
+      ],
+      "alias_name": null,
+      "gene_symbol": "C14orf39",
+      "hgnc_symbol": "C14orf39",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:60863187-60982261",
+            "ensembl_id": "ENSG00000179008"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:60396469-60515543",
+            "ensembl_id": "ENSG00000179008"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2012-11-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "C14orf39",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "33508233",
+      "27796301",
+      "34718620"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "?Premature ovarian failure 18, OMIM:619203"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2084",
+      "gene_name": "caseinolytic mitochondrial matrix peptidase proteolytic subunit",
+      "omim_gene": [
+        "601119"
+      ],
+      "alias_name": [
+        "ATP-dependent protease ClpAP (E. coli), proteolytic subunit, human"
+      ],
+      "gene_symbol": "CLPP",
+      "hgnc_symbol": "CLPP",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:6361463-6368919",
+            "ensembl_id": "ENSG00000125656"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:6361452-6368908",
+            "ensembl_id": "ENSG00000125656"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-09-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "CLPP",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Perrault syndrome 3\t614129"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "P450C17",
+        "CPT7",
+        "S17AH"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2593",
+      "gene_name": "cytochrome P450 family 17 subfamily A member 1",
+      "omim_gene": [
+        "609300"
+      ],
+      "alias_name": [
+        "Steroid 17-alpha-monooxygenase"
+      ],
+      "gene_symbol": "CYP17A1",
+      "hgnc_symbol": "CYP17A1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:104590288-104597290",
+            "ensembl_id": "ENSG00000148795"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:102830531-102837533",
+            "ensembl_id": "ENSG00000148795"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-02-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "CYP17A1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "17-alpha-hydroxylase, 17,20-lyase deficiency\t202110"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ARO",
+        "P-450AROM",
+        "CPV1",
+        "ARO1",
+        "CYAR",
+        "aromatase"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2594",
+      "gene_name": "cytochrome P450 family 19 subfamily A member 1",
+      "omim_gene": [
+        "107910"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CYP19A1",
+      "hgnc_symbol": "CYP19A1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:51500254-51630807",
+            "ensembl_id": "ENSG00000137869"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:51208057-51338610",
+            "ensembl_id": "ENSG00000137869"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-02-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "CYP19A1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Aromatase deficiency, OMIM:613546"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "EIF2Bepsilon",
+        "EIF-2B"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3261",
+      "gene_name": "eukaryotic translation initiation factor 2B subunit epsilon",
+      "omim_gene": [
+        "603945"
+      ],
+      "alias_name": null,
+      "gene_symbol": "EIF2B5",
+      "hgnc_symbol": "EIF2B5",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:183852826-184402546",
+            "ensembl_id": "ENSG00000145191"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:184135038-184145311",
+            "ensembl_id": "ENSG00000145191"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-10-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "EIF2B5",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "12707859"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Ovarioleukodystrophy 603896"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FAAP250"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:23168",
+      "gene_name": "Fanconi anemia complementation group M",
+      "omim_gene": [
+        "609644"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FANCM",
+      "hgnc_symbol": "FANCM",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:45605143-45670093",
+            "ensembl_id": "ENSG00000187790"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:45135940-45200890",
+            "ensembl_id": "ENSG00000187790"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-09-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "FANCM",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "30075111",
+      "29895858",
+      "28837162"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "?Premature ovarian failure 15, OMIM:618096"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BPES1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1092",
+      "gene_name": "forkhead box L2",
+      "omim_gene": [
+        "605597"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FOXL2",
+      "hgnc_symbol": "FOXL2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:138663066-138665982",
+            "ensembl_id": "ENSG00000183770"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:138944224-138947140",
+            "ensembl_id": "ENSG00000183770"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-02-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "FOXL2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21146150",
+      "20222838",
+      "12149404",
+      "19429596"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "Radboud University Medical Center, Nijmegen",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "BPES, premature ovarian failure",
+      "Premature ovarian failure 3,608996",
+      "Blepharophimosis,epicanthus inversus and ptosis,type 1 and 2,110100"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3964",
+      "gene_name": "follicle stimulating hormone beta subunit",
+      "omim_gene": [
+        "136530"
+      ],
+      "alias_name": [
+        "follitropin, beta chain"
+      ],
+      "gene_symbol": "FSHB",
+      "hgnc_symbol": "FSHB",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:30252563-30256808",
+            "ensembl_id": "ENSG00000131808"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:30231016-30235261",
+            "ensembl_id": "ENSG00000131808"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "FSHB",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Hypogonadotropic hypogonadism 24 without anosmia\t229070"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FSHRO",
+        "LGR1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3969",
+      "gene_name": "follicle stimulating hormone receptor",
+      "omim_gene": [
+        "136435"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FSHR",
+      "hgnc_symbol": "FSHR",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:49189296-49381676",
+            "ensembl_id": "ENSG00000170820"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:48962157-49154537",
+            "ensembl_id": "ENSG00000170820"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-07-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "FSHR",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Ovarian dysgenesis 1\t233300",
+      "Ovarian response to FSH stimulation\t276400"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4135",
+      "gene_name": "galactose-1-phosphate uridylyltransferase",
+      "omim_gene": [
+        "606999"
+      ],
+      "alias_name": null,
+      "gene_symbol": "GALT",
+      "hgnc_symbol": "GALT",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:34638130-34651032",
+            "ensembl_id": "ENSG00000213930"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:34638133-34651035",
+            "ensembl_id": "ENSG00000213930"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "GALT",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "90818"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Galactosemia, 230400"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GGPPS1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4249",
+      "gene_name": "geranylgeranyl diphosphate synthase 1",
+      "omim_gene": [
+        "606982"
+      ],
+      "alias_name": null,
+      "gene_symbol": "GGPS1",
+      "hgnc_symbol": "GGPS1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:235490665-235507847",
+            "ensembl_id": "ENSG00000152904"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:235327350-235344532",
+            "ensembl_id": "ENSG00000152904"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-08-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "GGPS1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "32403198"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Muscular dystrophy, congenital hearing loss, and ovarian insufficiency syndrome, OMIM:619518"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HO3",
+        "HARSR"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4817",
+      "gene_name": "histidyl-tRNA synthetase 2, mitochondrial",
+      "omim_gene": [
+        "600783"
+      ],
+      "alias_name": [
+        "histidine tRNA ligase 2, mitochondrial (putative)"
+      ],
+      "gene_symbol": "HARS2",
+      "hgnc_symbol": "HARS2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:140071011-140078889",
+            "ensembl_id": "ENSG00000112855"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:140691426-140699291",
+            "ensembl_id": "ENSG00000112855"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-02-23"
+    },
+    "entity_type": "gene",
+    "entity_name": "HARS2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21464306",
+      "34406847",
+      "34338890"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Perrault syndrome 2, OMIM:614926"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MER3",
+        "FLJ39011",
+        "FLJ36760"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20193",
+      "gene_name": "HFM1, ATP dependent DNA helicase homolog",
+      "omim_gene": [
+        "615684"
+      ],
+      "alias_name": null,
+      "gene_symbol": "HFM1",
+      "hgnc_symbol": "HFM1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:91726323-91870426",
+            "ensembl_id": "ENSG00000162669"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:91260766-91404869",
+            "ensembl_id": "ENSG00000162669"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-07-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "HFM1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24597873",
+      "26679638"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "Radboud University Medical Center, Nijmegen",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "premature ovarian failure",
+      "Premature ovarian failure 9,615724"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MFE-2",
+        "DBP",
+        "SDR8C1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:5213",
+      "gene_name": "hydroxysteroid 17-beta dehydrogenase 4",
+      "omim_gene": [
+        "601860"
+      ],
+      "alias_name": [
+        "17beta-estradiol dehydrogenase type IV",
+        "peroxisomal multifunctional protein 2",
+        "17-beta-HSD IV",
+        "17-beta-hydroxysteroid dehydrogenase 4",
+        "D-bifunctional protein, peroxisomal",
+        "D-3-hydroxyacyl-CoA dehydratase",
+        "3-alpha,7-alpha,12-alpha-trihydroxy-5-beta-cholest-24-enoyl-CoA hydratase",
+        "beta-keto-reductase",
+        "beta-hydroxyacyl dehydrogenase",
+        "short chain dehydrogenase/reductase family 8C, member 1"
+      ],
+      "gene_symbol": "HSD17B4",
+      "hgnc_symbol": "HSD17B4",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:118788138-118972894",
+            "ensembl_id": "ENSG00000133835"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:119452443-119637199",
+            "ensembl_id": "ENSG00000133835"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-09-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "HSD17B4",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Perrault syndrome 1\t233400"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0028",
+        "LEURS",
+        "MGC26121",
+        "mtLeuRS"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17095",
+      "gene_name": "leucyl-tRNA synthetase 2, mitochondrial",
+      "omim_gene": [
+        "604544"
+      ],
+      "alias_name": [
+        "leucine tRNA ligase 2, mitochondrial"
+      ],
+      "gene_symbol": "LARS2",
+      "hgnc_symbol": "LARS2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:45429998-45590913",
+            "ensembl_id": "ENSG00000011376"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:45388506-45549421",
+            "ensembl_id": "ENSG00000011376"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-09-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "LARS2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23541342"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Perrault syndrome 4, OMIM:615300"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MGC4816",
+        "MGC12866",
+        "MGC119522",
+        "MGC119523",
+        "dJ967N21.5",
+        "REC"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16147",
+      "gene_name": "minichromosome maintenance 8 homologous recombination repair factor",
+      "omim_gene": [
+        "608187"
+      ],
+      "alias_name": [
+        "REC homolog (Drosophila)"
+      ],
+      "gene_symbol": "MCM8",
+      "hgnc_symbol": "MCM8",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:5931298-5975852",
+            "ensembl_id": "ENSG00000125885"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:5950652-5998977",
+            "ensembl_id": "ENSG00000125885"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-07-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "MCM8",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25873734",
+      "25437880",
+      "22771120"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "premature ovarian failure"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MGC35304",
+        "dJ329L24.3",
+        "FLJ20170"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:21484",
+      "gene_name": "minichromosome maintenance 9 homologous recombination repair factor",
+      "omim_gene": [
+        "610098"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MCM9",
+      "hgnc_symbol": "MCM9",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:119134605-119256327",
+            "ensembl_id": "ENSG00000111877"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:118813442-118935162",
+            "ensembl_id": "ENSG00000111877"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-04-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "MCM9",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25480036",
+      "26771056",
+      "2771120"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Ovarian dysgenesis 4, 616185"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7327",
+      "gene_name": "mutS homolog 4",
+      "omim_gene": [
+        "602105"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MSH4",
+      "hgnc_symbol": "MSH4",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:76262567-76378923",
+            "ensembl_id": "ENSG00000057468"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:75796882-75913238",
+            "ensembl_id": "ENSG00000057468"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-08-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "MSH4",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "28541421",
+      "10809667",
+      "33437391",
+      "33448284"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Primary ovarian insufficiency",
+      "primary ovarian failure, MONDO:0005387",
+      "non-obstructive azoospermia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "OG2",
+        "Og2x"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:22448",
+      "gene_name": "NOBOX oogenesis homeobox",
+      "omim_gene": [
+        "610934"
+      ],
+      "alias_name": [
+        "newborn ovary homeobox-encoding gene"
+      ],
+      "gene_symbol": "NOBOX",
+      "hgnc_symbol": "NOBOX",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:144094333-144107320",
+            "ensembl_id": "ENSG00000106410"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:144397240-144410227",
+            "ensembl_id": "ENSG00000106410"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-05-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "NOBOX",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25514101"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Premature ovarian failure 5,611548",
+      "Premature Ovarian Failure"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FTZ1",
+        "SF-1",
+        "ELP",
+        "AD4BP",
+        "hSF-1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7983",
+      "gene_name": "nuclear receptor subfamily 5 group A member 1",
+      "omim_gene": [
+        "184757"
+      ],
+      "alias_name": [
+        "steroidogenic factor 1"
+      ],
+      "gene_symbol": "NR5A1",
+      "hgnc_symbol": "NR5A1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:127243516-127269709",
+            "ensembl_id": "ENSG00000136931"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:124481236-124507430",
+            "ensembl_id": "ENSG00000136931"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-06-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "NR5A1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "19246354",
+      "24067197",
+      "23918653",
+      "22951804"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "Radboud University Medical Center, Nijmegen",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "premature ovarian failure, spermatogenic failure, adenocotical insufficiecny, 46 XY sex reversal",
+      "46XY sex reversal 3,612965",
+      "Premature ovarian failure 7,612964",
+      "Spermatogenic failure 8,613957"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CDGS",
+        "CDG1a",
+        "PMI",
+        "PMI1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9115",
+      "gene_name": "phosphomannomutase 2",
+      "omim_gene": [
+        "601785"
+      ],
+      "alias_name": [
+        "phosphomannose isomerase 1",
+        "mannose-6-phosphate isomerase"
+      ],
+      "gene_symbol": "PMM2",
+      "hgnc_symbol": "PMM2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:8882680-8943188",
+            "ensembl_id": "ENSG00000140650"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:8788823-8849331",
+            "ensembl_id": "ENSG00000140650"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-05-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "PMM2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "7670249"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Congenital disorder of glycosylation, type Ia\t212065"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "POLG1",
+        "POLGA"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9179",
+      "gene_name": "DNA polymerase gamma, catalytic subunit",
+      "omim_gene": [
+        "174763"
+      ],
+      "alias_name": null,
+      "gene_symbol": "POLG",
+      "hgnc_symbol": "POLG",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:89859534-89878092",
+            "ensembl_id": "ENSG00000140521"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:89305198-89334861",
+            "ensembl_id": "ENSG00000140521"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-02-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "POLG",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20301791"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Progressive external ophthalmoplegia, autosomal dominant 1\t157640",
+      "Progressive external ophthalmoplegia, autosomal recessive 1\t258450"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NOHLH",
+        "TEB2",
+        "bA100C15.3",
+        "bHLHe80",
+        "SPATA27"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:27845",
+      "gene_name": "spermatogenesis and oogenesis specific basic helix-loop-helix 1",
+      "omim_gene": [
+        "610224"
+      ],
+      "alias_name": [
+        "spermatogenesis associated 27"
+      ],
+      "gene_symbol": "SOHLH1",
+      "hgnc_symbol": "SOHLH1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:138585253-138591374",
+            "ensembl_id": "ENSG00000165643"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:135693407-135699528",
+            "ensembl_id": "ENSG00000165643"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-03-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "SOHLH1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25774885",
+      "25527234"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Primary ovarian insufficiency"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11356",
+      "gene_name": "stromal antigen 3",
+      "omim_gene": [
+        "608489"
+      ],
+      "alias_name": null,
+      "gene_symbol": "STAG3",
+      "hgnc_symbol": "STAG3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:99775186-99819111",
+            "ensembl_id": "ENSG00000066923"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:100177563-100221488",
+            "ensembl_id": "ENSG00000066923"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-04-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "STAG3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24597867",
+      "26059840"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "premature ovarian failure"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "bA108K14.6",
+        "CT76"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:28852",
+      "gene_name": "synaptonemal complex central element protein 1",
+      "omim_gene": [
+        "611486"
+      ],
+      "alias_name": [
+        "cancer/testis antigen 76"
+      ],
+      "gene_symbol": "SYCE1",
+      "hgnc_symbol": "SYCE1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:135367404-135382876",
+            "ensembl_id": "ENSG00000171772"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:133553901-133569835",
+            "ensembl_id": "ENSG00000171772"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-09-27"
+    },
+    "entity_type": "gene",
+    "entity_name": "SYCE1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25062452",
+      "34718620",
+      "32917591"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "?Premature ovarian failure 12, OMIM:616947"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PEO",
+        "PEO1",
+        "TWINKLE",
+        "FLJ21832",
+        "TWINL"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1160",
+      "gene_name": "twinkle mtDNA helicase",
+      "omim_gene": [
+        "606075"
+      ],
+      "alias_name": [
+        "T7 helicase-related protein with intramitochondrial nucleoid localization"
+      ],
+      "gene_symbol": "TWNK",
+      "hgnc_symbol": "TWNK",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:102747124-102754158",
+            "ensembl_id": "ENSG00000107815"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:100987367-100994401",
+            "ensembl_id": "ENSG00000107815"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2016-10-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "TWNK",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25355836"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Perrault syndrome 5, OMIM:616138"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 155,
+      "hash_id": "575ed2398f62034208b69ee1",
+      "name": "Primary ovarian insufficiency",
+      "disease_group": "Endocrine disorders",
+      "disease_sub_group": "Gonadal and sex development disorders",
+      "status": "public",
+      "version": "1.69",
+      "version_created": "2024-11-06T13:00:45.167898Z",
+      "relevant_disorders": [
+        "Early onset familial premature ovarian insufficiency",
+        "Early onset familial premature ovarian failure"
+      ],
+      "stats": {
+        "number_of_genes": 70,
+        "number_of_strs": 1,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

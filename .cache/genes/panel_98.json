@@ -1,0 +1,1329 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "RAC",
+        "PKB",
+        "PRKBA",
+        "AKT"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:391",
+      "gene_name": "AKT serine/threonine kinase 1",
+      "omim_gene": [
+        "164730"
+      ],
+      "alias_name": null,
+      "gene_symbol": "AKT1",
+      "hgnc_symbol": "AKT1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:105235686-105262088",
+            "ensembl_id": "ENSG00000142208"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:104769349-104795751",
+            "ensembl_id": "ENSG00000142208"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "AKT1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "33030203"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Proteus syndrome, 176920",
+      "Proteus syndrome, somatic,176920",
+      "Macrocephaly and Overgrowth Syndromes",
+      "Proteus syndrome",
+      "Segmental Overgrowth Syndrome"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [
+      "mosaicism"
+    ],
+    "panel": {
+      "id": 98,
+      "hash_id": "5763f2348f620350a1996043",
+      "name": "Segmental overgrowth disorders - Deep sequencing",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:28:08.355338Z",
+      "relevant_disorders": [
+        "Regional overgrowth disorders",
+        "Segmental overgrowth disorders",
+        "R110"
+      ],
+      "stats": {
+        "number_of_genes": 20,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:392",
+      "gene_name": "AKT serine/threonine kinase 2",
+      "omim_gene": [
+        "164731"
+      ],
+      "alias_name": null,
+      "gene_symbol": "AKT2",
+      "hgnc_symbol": "AKT2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:40736224-40791443",
+            "ensembl_id": "ENSG00000105221"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:40230317-40285536",
+            "ensembl_id": "ENSG00000105221"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-11-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "AKT2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "21979934",
+      "24285683",
+      "28502730",
+      "34673243"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "Other",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Hypoinsulinemic hypoglycemia with hemihypertrophy, OMIM:240900",
+      "Hypoinsulinemic hypoglycemia and body hemihypertrophy, MONDO:0009416"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [
+      "recurrent-variant"
+    ],
+    "panel": {
+      "id": 98,
+      "hash_id": "5763f2348f620350a1996043",
+      "name": "Segmental overgrowth disorders - Deep sequencing",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:28:08.355338Z",
+      "relevant_disorders": [
+        "Regional overgrowth disorders",
+        "Segmental overgrowth disorders",
+        "R110"
+      ],
+      "stats": {
+        "number_of_genes": 20,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PKBG",
+        "RAC-gamma",
+        "PRKBG"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:393",
+      "gene_name": "AKT serine/threonine kinase 3",
+      "omim_gene": [
+        "611223"
+      ],
+      "alias_name": [
+        "protein kinase B, gamma"
+      ],
+      "gene_symbol": "AKT3",
+      "hgnc_symbol": "AKT3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:243651535-244014381",
+            "ensembl_id": "ENSG00000117020"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:243488233-243851079",
+            "ensembl_id": "ENSG00000117020"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-11-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "AKT3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN",
+      "Emory Genetics Laboratory",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Megalencephaly-polymicrogyria-polydactyly-hydrocephalus syndrome 2, OMIM:615937",
+      "Macrocephaly and Overgrowth Syndromes"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [
+      "mosaicism"
+    ],
+    "panel": {
+      "id": 98,
+      "hash_id": "5763f2348f620350a1996043",
+      "name": "Segmental overgrowth disorders - Deep sequencing",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:28:08.355338Z",
+      "relevant_disorders": [
+        "Regional overgrowth disorders",
+        "Segmental overgrowth disorders",
+        "R110"
+      ],
+      "stats": {
+        "number_of_genes": 20,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:646",
+      "gene_name": "A-Raf proto-oncogene, serine/threonine kinase",
+      "omim_gene": [
+        "311010"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ARAF",
+      "hgnc_symbol": "ARAF",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:47420516-47431307",
+            "ensembl_id": "ENSG00000078061"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:47561100-47571920",
+            "ensembl_id": "ENSG00000078061"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-01-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "ARAF",
+    "confidence_level": "3",
+    "penetrance": "unknown",
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "31263281"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "central conducting lymphatic anomaly"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [
+      "gene-checked"
+    ],
+    "panel": {
+      "id": 98,
+      "hash_id": "5763f2348f620350a1996043",
+      "name": "Segmental overgrowth disorders - Deep sequencing",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:28:08.355338Z",
+      "relevant_disorders": [
+        "Regional overgrowth disorders",
+        "Segmental overgrowth disorders",
+        "R110"
+      ],
+      "stats": {
+        "number_of_genes": 20,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1583",
+      "gene_name": "cyclin D2",
+      "omim_gene": [
+        "123833"
+      ],
+      "alias_name": [
+        "G1/S-specific cyclin D2"
+      ],
+      "gene_symbol": "CCND2",
+      "hgnc_symbol": "CCND2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:4382938-4414516",
+            "ensembl_id": "ENSG00000118971"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:4273772-4305350",
+            "ensembl_id": "ENSG00000118971"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-12-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "CCND2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Megalencephaly-polymicrogyria-polydactyly-hydrocephalus syndrome 3, 615938",
+      "MPPH3",
+      "Megalencephaly-Polymicrogyria-Polydactyly-Hydrocephalus syndrome 3"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 98,
+      "hash_id": "5763f2348f620350a1996043",
+      "name": "Segmental overgrowth disorders - Deep sequencing",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:28:08.355338Z",
+      "relevant_disorders": [
+        "Regional overgrowth disorders",
+        "Segmental overgrowth disorders",
+        "R110"
+      ],
+      "stats": {
+        "number_of_genes": 20,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "P57",
+        "KIP2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1786",
+      "gene_name": "cyclin dependent kinase inhibitor 1C",
+      "omim_gene": [
+        "600856"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CDKN1C",
+      "hgnc_symbol": "CDKN1C",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:2904443-2907111",
+            "ensembl_id": "ENSG00000129757"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:2883213-2885881",
+            "ensembl_id": "ENSG00000129757"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-09-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "CDKN1C",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Beckwith-Wiedemann syndrome, 130650",
+      "BWS",
+      "Macrocephaly and Overgrowth Syndromes",
+      "Beckwith-Wiedemann Syndrome",
+      "Hemiohyperplasia, Isolated, 235000",
+      "IH"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, paternally imprinted (maternal allele expressed)",
+    "tags": [],
+    "panel": {
+      "id": 98,
+      "hash_id": "5763f2348f620350a1996043",
+      "name": "Segmental overgrowth disorders - Deep sequencing",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:28:08.355338Z",
+      "relevant_disorders": [
+        "Regional overgrowth disorders",
+        "Segmental overgrowth disorders",
+        "R110"
+      ],
+      "stats": {
+        "number_of_genes": 20,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CX37"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4278",
+      "gene_name": "gap junction protein alpha 4",
+      "omim_gene": [
+        "121012"
+      ],
+      "alias_name": [
+        "connexin 37"
+      ],
+      "gene_symbol": "GJA4",
+      "hgnc_symbol": "GJA4",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:35258599-35261348",
+            "ensembl_id": "ENSG00000187513"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:34792998-34795747",
+            "ensembl_id": "ENSG00000187513"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-07-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "GJA4",
+    "confidence_level": "3",
+    "penetrance": "unknown",
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "33912852",
+      "35642047",
+      "35902510",
+      "36209871",
+      "37072338"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Cutaneous and hepatic vascular lesions (no OMIM phenotype)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [
+      "gene-checked",
+      "recurrent-variant"
+    ],
+    "panel": {
+      "id": 98,
+      "hash_id": "5763f2348f620350a1996043",
+      "name": "Segmental overgrowth disorders - Deep sequencing",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:28:08.355338Z",
+      "relevant_disorders": [
+        "Regional overgrowth disorders",
+        "Segmental overgrowth disorders",
+        "R110"
+      ],
+      "stats": {
+        "number_of_genes": 20,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": null,
+      "hgnc_id": "HGNC:20449",
+      "gene_name": "peptidyl arginine deiminase 6",
+      "omim_gene": [
+        "610363"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PADI6",
+      "hgnc_symbol": "PADI6",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:17698691-17728195",
+            "ensembl_id": "ENSG00000256049"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:17372196-17401699",
+            "ensembl_id": "ENSG00000276747"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-05-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "PADI6",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "32928291",
+      "33221824"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Preimplantation embryonic lethality 2 OMIM:617234",
+      "Beckwith-Wiedemann syndrome"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, paternally imprinted (maternal allele expressed)",
+    "tags": [
+      "Q2_25_ demote_red",
+      "Q2_25_expert_review"
+    ],
+    "panel": {
+      "id": 98,
+      "hash_id": "5763f2348f620350a1996043",
+      "name": "Segmental overgrowth disorders - Deep sequencing",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:28:08.355338Z",
+      "relevant_disorders": [
+        "Regional overgrowth disorders",
+        "Segmental overgrowth disorders",
+        "R110"
+      ],
+      "stats": {
+        "number_of_genes": 20,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PI3K"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8975",
+      "gene_name": "phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha",
+      "omim_gene": [
+        "171834"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PIK3CA",
+      "hgnc_symbol": "PIK3CA",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:178865902-178957881",
+            "ensembl_id": "ENSG00000121879"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:179148114-179240093",
+            "ensembl_id": "ENSG00000121879"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-07-15"
+    },
+    "entity_type": "gene",
+    "entity_name": "PIK3CA",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "UKGTN",
+      "Emory Genetics Laboratory",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Megalencephaly-capillary malformation-polymicrogyria syndrome, 602501",
+      "MCAP",
+      "congenital lipomatous overgrowth, vascular malformations, and epidermal nevi, 612918",
+      "CLOVE syndrome",
+      "Macrocephaly and Overgrowth Syndromes",
+      "Megalencephaly-Capillary malformation syndrome",
+      "Congenital Lipomatous Overgrowth Vascular Malformations, Epidermal Nevi and Scoliosis/Skeletal/Spinal anomalies syndrome",
+      "CLOVES syndrome",
+      "Congenital Lipomatous Overgrowth, Vascular Malformations, and Epidermal Nevi",
+      "Megalencephaly-Capillary Malformation- Polymicrogyria Syndrome",
+      "CLOVES",
+      "Megalencephaly-capillary malformation-polymicrogyria syndrome, somatic",
+      "macrocephaly-capillary malformation (MCM) syndrome"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [
+      "mosaicism"
+    ],
+    "panel": {
+      "id": 98,
+      "hash_id": "5763f2348f620350a1996043",
+      "name": "Segmental overgrowth disorders - Deep sequencing",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:28:08.355338Z",
+      "relevant_disorders": [
+        "Regional overgrowth disorders",
+        "Segmental overgrowth disorders",
+        "R110"
+      ],
+      "stats": {
+        "number_of_genes": 20,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GRB1",
+        "p85-ALPHA",
+        "p85"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8979",
+      "gene_name": "phosphoinositide-3-kinase regulatory subunit 1",
+      "omim_gene": [
+        "171833"
+      ],
+      "alias_name": [
+        "phosphoinositide-3-kinase regulatory subunit alpha"
+      ],
+      "gene_symbol": "PIK3R1",
+      "hgnc_symbol": "PIK3R1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:67511548-67597649",
+            "ensembl_id": "ENSG00000145675"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:68215720-68301821",
+            "ensembl_id": "ENSG00000145675"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-12-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "PIK3R1",
+    "confidence_level": "3",
+    "penetrance": "unknown",
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "29174369",
+      "34040190",
+      "35964931"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Vascular malformation and overgrowth"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 98,
+      "hash_id": "5763f2348f620350a1996043",
+      "name": "Segmental overgrowth disorders - Deep sequencing",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:28:08.355338Z",
+      "relevant_disorders": [
+        "Regional overgrowth disorders",
+        "Segmental overgrowth disorders",
+        "R110"
+      ],
+      "stats": {
+        "number_of_genes": 20,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "P85B",
+        "p85"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8980",
+      "gene_name": "phosphoinositide-3-kinase regulatory subunit 2",
+      "omim_gene": [
+        "603157"
+      ],
+      "alias_name": [
+        "phosphoinositide-3-kinase regulatory subunit beta"
+      ],
+      "gene_symbol": "PIK3R2",
+      "hgnc_symbol": "PIK3R2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:18263928-18281350",
+            "ensembl_id": "ENSG00000105647"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:18153118-18170540",
+            "ensembl_id": "ENSG00000105647"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-12-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "PIK3R2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Megalencephaly-polymicrogyria-polydactyly-hydrocephalus syndrome 1, OMIM:603387"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 98,
+      "hash_id": "5763f2348f620350a1996043",
+      "name": "Segmental overgrowth disorders - Deep sequencing",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:28:08.355338Z",
+      "relevant_disorders": [
+        "Regional overgrowth disorders",
+        "Segmental overgrowth disorders",
+        "R110"
+      ],
+      "stats": {
+        "number_of_genes": 20,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MMAC1",
+        "TEP1",
+        "PTEN1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9588",
+      "gene_name": "phosphatase and tensin homolog",
+      "omim_gene": [
+        "601728"
+      ],
+      "alias_name": [
+        "mutated in multiple advanced cancers 1"
+      ],
+      "gene_symbol": "PTEN",
+      "hgnc_symbol": "PTEN",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:89622870-89731687",
+            "ensembl_id": "ENSG00000171862"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:87863113-87971930",
+            "ensembl_id": "ENSG00000171862"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-04-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "PTEN",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "UKGTN",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Bannayan-Riley-Ruvalcaba syndrome, 153480",
+      "BRRS",
+      "Bannayan-Riley-Ruvalcaba syndrome,153480",
+      "PHTS",
+      "PTEN Hamartoma Tumor Syndrome",
+      "Macrocephaly and Overgrowth Syndromes",
+      "megalencephaly",
+      "macrocephaly",
+      "Bannayan Riley Ruvalcalba Syndrome",
+      "Bannayan-Riley-Ruvalcaba Syndrome",
+      "Cowden syndrome",
+      "Proteus-like syndrome",
+      "hemihypertrophy"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 98,
+      "hash_id": "5763f2348f620350a1996043",
+      "name": "Segmental overgrowth disorders - Deep sequencing",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:28:08.355338Z",
+      "relevant_disorders": [
+        "Regional overgrowth disorders",
+        "Segmental overgrowth disorders",
+        "R110"
+      ],
+      "stats": {
+        "number_of_genes": 20,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GAP",
+        "CM-AVM",
+        "p120GAP",
+        "p120RASGAP",
+        "p120"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9871",
+      "gene_name": "RAS p21 protein activator 1",
+      "omim_gene": [
+        "139150"
+      ],
+      "alias_name": [
+        "capillary malformation-arteriovenous malformation",
+        "p120 RAS GTPase activating protein"
+      ],
+      "gene_symbol": "RASA1",
+      "hgnc_symbol": "RASA1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:86563705-86687748",
+            "ensembl_id": "ENSG00000145715"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:87267888-87391931",
+            "ensembl_id": "ENSG00000145715"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-06-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "RASA1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Parkes Weber syndrome, 608355",
+      "PKWS",
+      "Parkes Weber Syndrome"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 98,
+      "hash_id": "5763f2348f620350a1996043",
+      "name": "Segmental overgrowth disorders - Deep sequencing",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:28:08.355338Z",
+      "relevant_disorders": [
+        "Regional overgrowth disorders",
+        "Segmental overgrowth disorders",
+        "R110"
+      ],
+      "stats": {
+        "number_of_genes": 20,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "JJAZ1",
+        "KIAA0160",
+        "CHET9"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17101",
+      "gene_name": "SUZ12 polycomb repressive complex 2 subunit",
+      "omim_gene": [
+        "606245"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SUZ12",
+      "hgnc_symbol": "SUZ12",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:30264037-30328064",
+            "ensembl_id": "ENSG00000178691"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:31937018-32001045",
+            "ensembl_id": "ENSG00000178691"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-12-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "SUZ12",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "28229514",
+      "30019515",
+      "31736240",
+      "15385962",
+      "19535498",
+      "31724824"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Imagawa-Matsumoto syndrome 618786"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 98,
+      "hash_id": "5763f2348f620350a1996043",
+      "name": "Segmental overgrowth disorders - Deep sequencing",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:28:08.355338Z",
+      "relevant_disorders": [
+        "Regional overgrowth disorders",
+        "Segmental overgrowth disorders",
+        "R110"
+      ],
+      "stats": {
+        "number_of_genes": 20,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        },
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": []
+  }
+]

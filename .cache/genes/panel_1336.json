@@ -1,0 +1,80 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "GBA1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4177",
+      "gene_name": "glucosylceramidase beta",
+      "omim_gene": [
+        "606463"
+      ],
+      "alias_name": null,
+      "gene_symbol": "GBA",
+      "hgnc_symbol": "GBA",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:155204243-155214490",
+            "ensembl_id": "ENSG00000177628"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:155234452-155244699",
+            "ensembl_id": "ENSG00000177628"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "GBA",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS"
+    ],
+    "phenotypes": [],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "new-gene-name"
+    ],
+    "panel": {
+      "id": 1336,
+      "hash_id": null,
+      "name": "Gaucher disease",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.1",
+      "version_created": "2023-09-14T13:17:04.167447Z",
+      "relevant_disorders": [
+        "R272"
+      ],
+      "stats": {
+        "number_of_genes": 1,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

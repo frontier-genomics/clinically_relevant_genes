@@ -1,0 +1,168 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "parafibromin",
+        "FIHP"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16783",
+      "gene_name": "cell division cycle 73",
+      "omim_gene": [
+        "607393"
+      ],
+      "alias_name": [
+        "Paf1/RNA polymerase II complex component"
+      ],
+      "gene_symbol": "CDC73",
+      "hgnc_symbol": "CDC73",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:193091147-193223031",
+            "ensembl_id": "ENSG00000134371"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:193122017-193253901",
+            "ensembl_id": "ENSG00000134371"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-07-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "CDC73",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing",
+      "Expert list",
+      "UKGTN",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Hyperparathyroidism, familial primary, 145000",
+      "Hyperparathyroidism-jaw tumor syndrome, 145001",
+      "Parathyroid adenoma with cystic changes, 145001",
+      "Parathyroid carcinoma, 608266",
+      "Parathyroid Carcinoma",
+      "Pituitary Cancer, Parathyroid and Hypercalcemia",
+      "Parathyroid Cancer"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 86,
+      "hash_id": "55d3196022c1fc313273e328",
+      "name": "Parathyroid Cancer",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Breast and endocrine",
+      "status": "public",
+      "version": "1.4",
+      "version_created": "2021-07-28T13:53:20.323052Z",
+      "relevant_disorders": [
+        "Parathyroid cancer"
+      ],
+      "stats": {
+        "number_of_genes": 7,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7010",
+      "gene_name": "menin 1",
+      "omim_gene": [
+        "613733"
+      ],
+      "alias_name": [
+        "menin"
+      ],
+      "gene_symbol": "MEN1",
+      "hgnc_symbol": "MEN1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:64570982-64578766",
+            "ensembl_id": "ENSG00000133895"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:64803510-64811294",
+            "ensembl_id": "ENSG00000133895"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "MEN1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Multiple endocrine neoplasia 1, 131100",
+      "Carcinoid tumor of lung",
+      "Parathyroid adenoma, somatic",
+      "Lipoma, somatic",
+      "Angiofibroma, somatic",
+      "Adrenal adenoma, somatic",
+      "Pituitary Cancer, Parathyroid and Hypercalcemia"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 86,
+      "hash_id": "55d3196022c1fc313273e328",
+      "name": "Parathyroid Cancer",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Breast and endocrine",
+      "status": "public",
+      "version": "1.4",
+      "version_created": "2021-07-28T13:53:20.323052Z",
+      "relevant_disorders": [
+        "Parathyroid cancer"
+      ],
+      "stats": {
+        "number_of_genes": 7,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

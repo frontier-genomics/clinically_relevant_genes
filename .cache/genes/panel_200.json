@@ -1,0 +1,2054 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "ABC-C",
+        "EST111653",
+        "LBM180"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:33",
+      "gene_name": "ATP binding cassette subfamily A member 3",
+      "omim_gene": [
+        "601615"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ABCA3",
+      "hgnc_symbol": "ABCA3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:2325882-2390747",
+            "ensembl_id": "ENSG00000167972"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:2275881-2340746",
+            "ensembl_id": "ENSG00000167972"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1996-08-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "ABCA3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24730976",
+      "15044640",
+      "26780485",
+      "25553246"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Emory Genetics Laboratory",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Surfactant metabolism dysfunction, pulmonary, 3, 610921"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "non-coding-known-pathogenic"
+    ],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "Ptop",
+        "Pip1",
+        "Tpp1",
+        "Tint1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25070",
+      "gene_name": "ACD, shelterin complex subunit and telomerase recruitment factor",
+      "omim_gene": [
+        "609377"
+      ],
+      "alias_name": [
+        "TIN2 interacting protein 1",
+        "POT1 and TIN2 organizing protein"
+      ],
+      "gene_symbol": "ACD",
+      "hgnc_symbol": "ACD",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:67691415-67694713",
+            "ensembl_id": "ENSG00000102977"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:67657512-67660815",
+            "ensembl_id": "ENSG00000102977"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-01-04"
+    },
+    "entity_type": "gene",
+    "entity_name": "ACD",
+    "confidence_level": "3",
+    "penetrance": "unknown",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "31515401",
+      "30995915",
+      "33446513"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "?Dyskeratosis congenita, autosomal dominant 6, OMIM:616553",
+      "?Dyskeratosis congenita, autosomal recessive 7, OMIM:616553"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [
+      "watchlist_moi"
+    ],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ADTB3A",
+        "HPS2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:566",
+      "gene_name": "adaptor related protein complex 3 beta 1 subunit",
+      "omim_gene": [
+        "603401"
+      ],
+      "alias_name": null,
+      "gene_symbol": "AP3B1",
+      "hgnc_symbol": "AP3B1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:77296349-77590579",
+            "ensembl_id": "ENSG00000132842"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:78000525-78294755",
+            "ensembl_id": "ENSG00000132842"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-09-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "AP3B1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "10024875",
+      "20301464"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Pulmonary Fibrosis and Hermansky-Pudlak Syndrome",
+      "Hermansky-Pudlak syndrome 2, 608233",
+      "Pulmonary Disease",
+      "Pulmonary fibrosis"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "AC",
+        "PHP32",
+        "FLJ21558",
+        "ACDase"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:735",
+      "gene_name": "N-acylsphingosine amidohydrolase 1",
+      "omim_gene": [
+        "613468"
+      ],
+      "alias_name": [
+        "acylsphingosine deacylase",
+        "acid ceramidase"
+      ],
+      "gene_symbol": "ASAH1",
+      "hgnc_symbol": "ASAH1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:17913934-17942494",
+            "ensembl_id": "ENSG00000104763"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:18055992-18084998",
+            "ensembl_id": "ENSG00000104763"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-09-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "ASAH1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "15331184"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Farber lipogranulomatosis, 228000"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CD116",
+        "alphaGMR"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2435",
+      "gene_name": "colony stimulating factor 2 receptor alpha subunit",
+      "omim_gene": [
+        "306250",
+        "425000"
+      ],
+      "alias_name": [
+        "alpha-GM-CSF receptor"
+      ],
+      "gene_symbol": "CSF2RA",
+      "hgnc_symbol": "CSF2RA",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:1387693-1429274",
+            "ensembl_id": "ENSG00000198223"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:1268800-1310381",
+            "ensembl_id": "ENSG00000198223"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1990-07-03"
+    },
+    "entity_type": "gene",
+    "entity_name": "CSF2RA",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25425184"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Surfactant metabolism dysfunction, pulmonary, 4, 300770",
+      "Pulmonary alveolar proteinosis"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "Pseudoautosomal region 1"
+    ],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "IL5RB",
+        "CD131",
+        "betaGMR"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2436",
+      "gene_name": "colony stimulating factor 2 receptor beta common subunit",
+      "omim_gene": [
+        "138981"
+      ],
+      "alias_name": [
+        "beta common cytokine receptor",
+        "beta-GM-CSF receptor"
+      ],
+      "gene_symbol": "CSF2RB",
+      "hgnc_symbol": "CSF2RB",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:37309670-37336491",
+            "ensembl_id": "ENSG00000100368"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:36913628-36940449",
+            "ensembl_id": "ENSG00000100368"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-08-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "CSF2RB",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21075760",
+      "15331184"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Surfactant metabolism dysfunction, pulmonary, 5, 614370",
+      "Pulmonary alveolar proteinosis"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "XAP101",
+        "dyskerin",
+        "NAP57",
+        "NOLA4",
+        "Cbf5"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2890",
+      "gene_name": "dyskerin pseudouridine synthase 1",
+      "omim_gene": [
+        "300126"
+      ],
+      "alias_name": [
+        "H/ACA ribonucleoprotein complex subunit 4"
+      ],
+      "gene_symbol": "DKC1",
+      "hgnc_symbol": "DKC1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:153991031-154005964",
+            "ensembl_id": "ENSG00000130826"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:154762742-154777689",
+            "ensembl_id": "ENSG00000130826"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "DKC1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "9590285"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Dyskeratosis congenita, X-linked, 305000",
+      "Dyskeratosis congenita associated with pulmonary fibrosis"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CANP"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:24200",
+      "gene_name": "family with sequence similarity 111 member B",
+      "omim_gene": [
+        "615584"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FAM111B",
+      "hgnc_symbol": "FAM111B",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:58874658-58894883",
+            "ensembl_id": "ENSG00000189057"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:59107185-59127410",
+            "ensembl_id": "ENSG00000189057"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-02-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "FAM111B",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26495788"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Poikiloderma, hereditary fibrosing, with tendon contractures, myopathy, and pulmonary fibrosis\t615704"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CML33"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3592",
+      "gene_name": "phenylalanyl-tRNA synthetase alpha subunit",
+      "omim_gene": [
+        "602918"
+      ],
+      "alias_name": [
+        "phenylalanine tRNA ligase 1, alpha, cytoplasmic"
+      ],
+      "gene_symbol": "FARSA",
+      "hgnc_symbol": "FARSA",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:13033293-13044851",
+            "ensembl_id": "ENSG00000179115"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:12922479-12934037",
+            "ensembl_id": "ENSG00000179115"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-02-23"
+    },
+    "entity_type": "gene",
+    "entity_name": "FARSA",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "31355908",
+      "33598926"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "?Rajab interstitial lung disease with brain calcifications 2, OMIM:619013"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PheHB",
+        "FRSB"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17800",
+      "gene_name": "phenylalanyl-tRNA synthetase beta subunit",
+      "omim_gene": [
+        "609690"
+      ],
+      "alias_name": [
+        "phenylalanine tRNA ligase 1, beta, cytoplasmic"
+      ],
+      "gene_symbol": "FARSB",
+      "hgnc_symbol": "FARSB",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:223435255-223521056",
+            "ensembl_id": "ENSG00000116120"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:222570536-222656337",
+            "ensembl_id": "ENSG00000116120"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-02-23"
+    },
+    "entity_type": "gene",
+    "entity_name": "FARSB",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "29573043",
+      "29979980",
+      "30014610"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Rajab interstitial lung disease with brain calcifications, 613658"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GBA1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4177",
+      "gene_name": "glucosylceramidase beta",
+      "omim_gene": [
+        "606463"
+      ],
+      "alias_name": null,
+      "gene_symbol": "GBA",
+      "hgnc_symbol": "GBA",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:155204243-155214490",
+            "ensembl_id": "ENSG00000177628"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:155234452-155244699",
+            "ensembl_id": "ENSG00000177628"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "GBA",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "15331184"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Gaucher disease, type I, 230800",
+      "Gaucher disease with associated Pulmonary Fibrosis"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "new-gene-name"
+    ],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BLOC3S1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:5163",
+      "gene_name": "HPS1, biogenesis of lysosomal organelles complex 3 subunit 1",
+      "omim_gene": [
+        "604982"
+      ],
+      "alias_name": null,
+      "gene_symbol": "HPS1",
+      "hgnc_symbol": "HPS1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:100175955-100206684",
+            "ensembl_id": "ENSG00000107521"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:98416198-98446947",
+            "ensembl_id": "ENSG00000107521"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-05-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "HPS1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "8896559",
+      "20301464"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Hermansky-Pudlak syndrome 1, 203300",
+      "Pulmonary Fibrosis and Hermansky-Pudlak Syndrome",
+      "Pulmonary Disease",
+      "Hermansky-Pudlak Syndrome type 1 associated with pulmonary fibrosis"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1667",
+        "LE",
+        "BLOC3S2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15844",
+      "gene_name": "HPS4, biogenesis of lysosomal organelles complex 3 subunit 2",
+      "omim_gene": [
+        "606682"
+      ],
+      "alias_name": null,
+      "gene_symbol": "HPS4",
+      "hgnc_symbol": "HPS4",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "22:26839389-26879803",
+            "ensembl_id": "ENSG00000100099"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "22:26443423-26483837",
+            "ensembl_id": "ENSG00000100099"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "HPS4",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11836498",
+      "20301464"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory"
+    ],
+    "phenotypes": [
+      "Hermansky-Pudlak syndrome, 4, 614073",
+      "Pulmonary Fibrosis and Hermansky-Pudlak Syndrome",
+      "Pulmonary Disease",
+      "Hermansky-Pudlak Syndrome type 4, associated with pulmonary fibrosis"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CD49c",
+        "VLA3a",
+        "VCA-2",
+        "GAP-B3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6139",
+      "gene_name": "integrin subunit alpha 3",
+      "omim_gene": [
+        "605025"
+      ],
+      "alias_name": [
+        "alpha 3 subunit of VLA-3 receptor",
+        "antigen CD49C"
+      ],
+      "gene_symbol": "ITGA3",
+      "hgnc_symbol": "ITGA3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:48133332-48167845",
+            "ensembl_id": "ENSG00000005884"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:50055968-50090481",
+            "ensembl_id": "ENSG00000005884"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-02-27"
+    },
+    "entity_type": "gene",
+    "entity_name": "ITGA3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22512483"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Interstitial lung disease, nephrotic syndrome, and epidermolysis bullosa, congenital, 614748"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "TTF-1",
+        "TTF1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11825",
+      "gene_name": "NK2 homeobox 1",
+      "omim_gene": [
+        "600635"
+      ],
+      "alias_name": null,
+      "gene_symbol": "NKX2-1",
+      "hgnc_symbol": "NKX2-1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:36985602-36990354",
+            "ensembl_id": "ENSG00000136352"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:36516392-36521149",
+            "ensembl_id": "ENSG00000136352"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-07-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "NKX2-1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "9565498",
+      "19336474",
+      "23430038"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Choreoathetosis, hypothyroidism, and neonatal respiratory distress,   610978",
+      "Associated with pulmonary fibrosis, but strong recurrent infection signal"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DAN"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8609",
+      "gene_name": "poly(A)-specific ribonuclease",
+      "omim_gene": [
+        "604212"
+      ],
+      "alias_name": [
+        "deadenylation nuclease"
+      ],
+      "gene_symbol": "PARN",
+      "hgnc_symbol": "PARN",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:14529558-14726585",
+            "ensembl_id": "ENSG00000140694"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:14435701-14632728",
+            "ensembl_id": "ENSG00000140694"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-07-23"
+    },
+    "entity_type": "gene",
+    "entity_name": "PARN",
+    "confidence_level": "3",
+    "penetrance": "Incomplete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25848748",
+      "26116823"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Pulmonary fibrosis and/or bone marrow failure, telomere-related, 4, OMIM:616371"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "bK3184A7.3",
+        "NHL",
+        "DKFZP434C013",
+        "KIAA1088",
+        "RTEL"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15888",
+      "gene_name": "regulator of telomere elongation helicase 1",
+      "omim_gene": [
+        "608833"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RTEL1",
+      "hgnc_symbol": "RTEL1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:62289163-62328416",
+            "ensembl_id": "ENSG00000258366"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:63657810-63696253",
+            "ensembl_id": "ENSG00000258366"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-10-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "RTEL1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25848748"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Pulmonary fibrosis and/or bone marrow failure, telomere-related, 3, 616373"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SP-A2",
+        "COLEC5"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10799",
+      "gene_name": "surfactant protein A2",
+      "omim_gene": [
+        "178642"
+      ],
+      "alias_name": [
+        "surfactant, pulmonary-associated protein A2A"
+      ],
+      "gene_symbol": "SFTPA2",
+      "hgnc_symbol": "SFTPA2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:81315608-81320153",
+            "ensembl_id": "ENSG00000185303"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:79555852-79560402",
+            "ensembl_id": "ENSG00000185303"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-04-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "SFTPA2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20301408",
+      "19100526",
+      "26568241"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Pulmonary fibrosis, idiopathic, 178500"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SP-B"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10801",
+      "gene_name": "surfactant protein B",
+      "omim_gene": [
+        "178640"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SFTPB",
+      "hgnc_symbol": "SFTPB",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:85884437-85895864",
+            "ensembl_id": "ENSG00000168878"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:85657314-85668741",
+            "ensembl_id": "ENSG00000168878"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1988-07-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "SFTPB",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "8163685",
+      "15331184"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Emory Genetics Laboratory",
+      "UKGTN",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Surfactant metabolism dysfunction, pulmonary, 1, 265120"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SP-C",
+        "PSP-C",
+        "SMDP2",
+        "BRICD6"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10802",
+      "gene_name": "surfactant protein C",
+      "omim_gene": [
+        "178620"
+      ],
+      "alias_name": [
+        "BRICHOS domain containing 6"
+      ],
+      "gene_symbol": "SFTPC",
+      "hgnc_symbol": "SFTPC",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:22014426-22021992",
+            "ensembl_id": "ENSG00000168484"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:22156913-22164479",
+            "ensembl_id": "ENSG00000168484"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1988-05-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "SFTPC",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20301408",
+      "11207353"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Emory Genetics Laboratory",
+      "UKGTN",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Surfactant metabolism dysfunction, pulmonary, 2, 610913",
+      "Interstitial Lung Disease",
+      "Pulmonary alveolar proteinosis"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NAPI-3B"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11020",
+      "gene_name": "solute carrier family 34 member 2",
+      "omim_gene": [
+        "604217"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SLC34A2",
+      "hgnc_symbol": "SLC34A2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:25656923-25680370",
+            "ensembl_id": "ENSG00000157765"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:25655301-25678748",
+            "ensembl_id": "ENSG00000157765"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-07-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLC34A2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "16960801",
+      "15331184"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Pulmonary alveolar microlithiasis, 265100"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "y+LAT-1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11065",
+      "gene_name": "solute carrier family 7 member 7",
+      "omim_gene": [
+        "603593"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SLC7A7",
+      "hgnc_symbol": "SLC7A7",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:23242431-23299029",
+            "ensembl_id": "ENSG00000155465"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:22773222-22829820",
+            "ensembl_id": "ENSG00000155465"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-01-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLC7A7",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "15331184",
+      "25335805"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Lysinuric protein intolerance, 222700"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ASM"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11120",
+      "gene_name": "sphingomyelin phosphodiesterase 1",
+      "omim_gene": [
+        "607608"
+      ],
+      "alias_name": [
+        "acid sphingomyelinase"
+      ],
+      "gene_symbol": "SMPD1",
+      "hgnc_symbol": "SMPD1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:6411655-6416228",
+            "ensembl_id": "ENSG00000166311"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:6390431-6394998",
+            "ensembl_id": "ENSG00000166311"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "SMPD1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "15331184",
+      "16623786"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Emory Genetics Laboratory",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Niemann-Pick disease, type A   257200",
+      "Niemann-Pick disease, type B   607616"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "TR",
+        "hTR",
+        "TRC3",
+        "SCARNA19"
+      ],
+      "biotype": "lincRNA",
+      "hgnc_id": "HGNC:11727",
+      "gene_name": "telomerase RNA component",
+      "omim_gene": [
+        "602322"
+      ],
+      "alias_name": [
+        "small Cajal body-specific RNA 19"
+      ],
+      "gene_symbol": "TERC",
+      "hgnc_symbol": "TERC",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:169482308-169482848",
+            "ensembl_id": "ENSG00000270141"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:169764520-169765060",
+            "ensembl_id": "ENSG00000270141"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-07-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "TERC",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20301408",
+      "17392301"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "{Pulmonary fibrosis, idiopathic, susceptibility to}, 614743"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [
+      "locus-type-rna-long-non-coding"
+    ],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "TRT",
+        "TP2",
+        "TCS1",
+        "hEST2",
+        "EST2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11730",
+      "gene_name": "telomerase reverse transcriptase",
+      "omim_gene": [
+        "187270"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TERT",
+      "hgnc_symbol": "TERT",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:1253262-1295184",
+            "ensembl_id": "ENSG00000164362"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:1253147-1295069",
+            "ensembl_id": "ENSG00000164362"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-01-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "TERT",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "20301408",
+      "17392301"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing",
+      "Emory Genetics Laboratory",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Pulmonary fibrosis and/or bone marrow failure, telomere-related, 1, OMIM:614742"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "TIN2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11824",
+      "gene_name": "TERF1 interacting nuclear factor 2",
+      "omim_gene": [
+        "604319"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TINF2",
+      "hgnc_symbol": "TINF2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:24708849-24711880",
+            "ensembl_id": "ENSG00000092330"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:24239643-24242674",
+            "ensembl_id": "ENSG00000092330"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-11-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "TINF2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "18252230"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Literature",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Dyskeratosis congenita, autosomal dominant, 3, 613990",
+      "Associated with dyskeratosis congenita and Fibrosis"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 200,
+      "hash_id": "563259de22c1fc58285b2840",
+      "name": "Familial pulmonary fibrosis",
+      "disease_group": "Respiratory disorders",
+      "disease_sub_group": "Interstitial lung disorders",
+      "status": "public",
+      "version": "1.31",
+      "version_created": "2024-04-09T15:06:27.920411Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 75,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

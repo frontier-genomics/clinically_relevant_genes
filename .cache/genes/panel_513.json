@@ -1,0 +1,728 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "ALADH",
+        "PBGS"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:395",
+      "gene_name": "aminolevulinate dehydratase",
+      "omim_gene": [
+        "125270"
+      ],
+      "alias_name": [
+        "porphobilinogen synthase"
+      ],
+      "gene_symbol": "ALAD",
+      "hgnc_symbol": "ALAD",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:116148597-116163613",
+            "ensembl_id": "ENSG00000148218"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:113386317-113401333",
+            "ensembl_id": "ENSG00000148218"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "ALAD",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27604308",
+      "15303011"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "NHS GMS"
+    ],
+    "phenotypes": [
+      "Porphyria, acute hepatic OMIM:612740",
+      "porphyria due to ALA dehydratase deficiency MONDO:0013000"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 513,
+      "hash_id": null,
+      "name": "Non-acute porphyrias",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.26",
+      "version_created": "2025-04-24T11:29:16.481792Z",
+      "relevant_disorders": [
+        "R168"
+      ],
+      "stats": {
+        "number_of_genes": 9,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:397",
+      "gene_name": "5'-aminolevulinate synthase 2",
+      "omim_gene": [
+        "301300"
+      ],
+      "alias_name": [
+        "sideroblastic/hypochromic anemia"
+      ],
+      "gene_symbol": "ALAS2",
+      "hgnc_symbol": "ALAS2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:55035488-55057497",
+            "ensembl_id": "ENSG00000158578"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:55009055-55031064",
+            "ensembl_id": "ENSG00000158578"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-05-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "ALAS2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "Loss-of-function variants (as defined in pop up message) DO NOT cause this phenotype - please provide details in the comments",
+    "publications": [
+      "18760763",
+      "23263862"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "NHS GMS"
+    ],
+    "phenotypes": [
+      "Protoporphyria, erythropoietic, X-linked, OMIM:300752"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 513,
+      "hash_id": null,
+      "name": "Non-acute porphyrias",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.26",
+      "version_created": "2025-04-24T11:29:16.481792Z",
+      "relevant_disorders": [
+        "R168"
+      ],
+      "stats": {
+        "number_of_genes": 9,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CPX",
+        "HCP"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2321",
+      "gene_name": "coproporphyrinogen oxidase",
+      "omim_gene": [
+        "612732"
+      ],
+      "alias_name": [
+        "coproporphyria"
+      ],
+      "gene_symbol": "CPOX",
+      "hgnc_symbol": "CPOX",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:98239976-98312567",
+            "ensembl_id": "ENSG00000080819"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:98521132-98593723",
+            "ensembl_id": "ENSG00000080819"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-01-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "CPOX",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27604308",
+      "12227458",
+      "8159699",
+      "7987309",
+      "8990017"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "NHS GMS"
+    ],
+    "phenotypes": [
+      "Harderoporphyria OMIM:618892",
+      "harderoporphyria MONDO:0030048",
+      "Coproporphyria OMIM:121300",
+      "hereditary coproporphyria MONDO:0007369"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 513,
+      "hash_id": null,
+      "name": "Non-acute porphyrias",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.26",
+      "version_created": "2025-04-24T11:29:16.481792Z",
+      "relevant_disorders": [
+        "R168"
+      ],
+      "stats": {
+        "number_of_genes": 9,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3647",
+      "gene_name": "ferrochelatase",
+      "omim_gene": [
+        "612386"
+      ],
+      "alias_name": [
+        "protoporphyria"
+      ],
+      "gene_symbol": "FECH",
+      "hgnc_symbol": "FECH",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "18:55215515-55254004",
+            "ensembl_id": "ENSG00000066926"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "18:57548283-57586772",
+            "ensembl_id": "ENSG00000066926"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1990-05-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "FECH",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "NHS GMS"
+    ],
+    "phenotypes": [
+      "Protoporphyria, erythropoietic,1 OMIM:177000",
+      "protoporphyria, erythropoietic, 1 MONDO:0008319"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 513,
+      "hash_id": null,
+      "name": "Non-acute porphyrias",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.26",
+      "version_created": "2025-04-24T11:29:16.481792Z",
+      "relevant_disorders": [
+        "R168"
+      ],
+      "stats": {
+        "number_of_genes": 9,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4982",
+      "gene_name": "hydroxymethylbilane synthase",
+      "omim_gene": [
+        "609806"
+      ],
+      "alias_name": null,
+      "gene_symbol": "HMBS",
+      "hgnc_symbol": "HMBS",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:118955576-118964259",
+            "ensembl_id": "ENSG00000256269"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:119084866-119093549",
+            "ensembl_id": "ENSG00000256269"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "HMBS",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27604308",
+      "2511016",
+      "1714233",
+      "37540847",
+      "14262853",
+      "1577472",
+      "15534187",
+      "14970743",
+      "27558376",
+      "31153822",
+      "34089223"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "NHS GMS"
+    ],
+    "phenotypes": [
+      "Porphyria, acute intermittent OMIM:176000",
+      "acute intermittent porphyria MONDO:0008294",
+      "Leukoencephalopathy, porphyria-related OMIM:620711",
+      "leukoencephalopathy, porphyria-related, MONDO:0958226",
+      "Encephalopathy, porphyria-related, OMIM:620704",
+      "encephalopathy, porphyria-related, MONDO:0958224"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [
+      "Q2_25_ demote_red",
+      "Q2_25_ MOI",
+      "Q2_25_expert_review"
+    ],
+    "panel": {
+      "id": 513,
+      "hash_id": null,
+      "name": "Non-acute porphyrias",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.26",
+      "version_created": "2025-04-24T11:29:16.481792Z",
+      "relevant_disorders": [
+        "R168"
+      ],
+      "stats": {
+        "number_of_genes": 9,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PPO"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9280",
+      "gene_name": "protoporphyrinogen oxidase",
+      "omim_gene": [
+        "600923"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PPOX",
+      "hgnc_symbol": "PPOX",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:161136200-161147803",
+            "ensembl_id": "ENSG00000143224"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:161166410-161178013",
+            "ensembl_id": "ENSG00000143224"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1988-08-31"
+    },
+    "entity_type": "gene",
+    "entity_name": "PPOX",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27604308",
+      "19460837",
+      "9811936"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "NHS GMS"
+    ],
+    "phenotypes": [
+      "Porphyria variegata OMIM:176200",
+      "variegate porphyria MONDO:0008297"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 513,
+      "hash_id": null,
+      "name": "Non-acute porphyrias",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.26",
+      "version_created": "2025-04-24T11:29:16.481792Z",
+      "relevant_disorders": [
+        "R168"
+      ],
+      "stats": {
+        "number_of_genes": 9,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12591",
+      "gene_name": "uroporphyrinogen decarboxylase",
+      "omim_gene": [
+        "613521"
+      ],
+      "alias_name": null,
+      "gene_symbol": "UROD",
+      "hgnc_symbol": "UROD",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:45477819-45481247",
+            "ensembl_id": "ENSG00000126088"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:45012147-45015575",
+            "ensembl_id": "ENSG00000126088"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "UROD",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27604308",
+      "9792863"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "NHS GMS"
+    ],
+    "phenotypes": [
+      "Porphyria cutanea tarda OMIM:176100",
+      "Porphyria, hepatoerythropoietic OMIM:176100",
+      "familial porphyria cutanea tarda MONDO:0008296"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 513,
+      "hash_id": null,
+      "name": "Non-acute porphyrias",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.26",
+      "version_created": "2025-04-24T11:29:16.481792Z",
+      "relevant_disorders": [
+        "R168"
+      ],
+      "stats": {
+        "number_of_genes": 9,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12592",
+      "gene_name": "uroporphyrinogen III synthase",
+      "omim_gene": [
+        "606938"
+      ],
+      "alias_name": [
+        "congenital erythropoietic porphyria"
+      ],
+      "gene_symbol": "UROS",
+      "hgnc_symbol": "UROS",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:127477146-127511817",
+            "ensembl_id": "ENSG00000188690"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:125784980-125823248",
+            "ensembl_id": "ENSG00000188690"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-09-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "UROS",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27604308",
+      "8829650"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "NHS GMS"
+    ],
+    "phenotypes": [
+      "Porphyria, congenital erythropoietic OMIM:263700",
+      "cutaneous porphyria MONDO:0009902"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 513,
+      "hash_id": null,
+      "name": "Non-acute porphyrias",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "1.26",
+      "version_created": "2025-04-24T11:29:16.481792Z",
+      "relevant_disorders": [
+        "R168"
+      ],
+      "stats": {
+        "number_of_genes": 9,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS Rare Disease",
+          "slug": "gms-rare-disease",
+          "description": "This panel type is used for GMS panels that are not virtual (i.e. could be a wet lab test)"
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

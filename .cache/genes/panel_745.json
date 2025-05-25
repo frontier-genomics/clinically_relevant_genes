@@ -1,0 +1,89 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1416",
+        "FLJ20357",
+        "FLJ20361"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20626",
+      "gene_name": "chromodomain helicase DNA binding protein 7",
+      "omim_gene": [
+        "608892"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CHD7",
+      "hgnc_symbol": "CHD7",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:61591337-61779465",
+            "ensembl_id": "ENSG00000171316"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:60678778-60868028",
+            "ensembl_id": "ENSG00000171316"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "CHD7",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "29159871",
+      "22461308",
+      "29531775",
+      "21378379",
+      "15300250",
+      "25689927",
+      "26563674",
+      "26544072",
+      "26544072",
+      "26563674",
+      "18976358",
+      "19403480",
+      "19187738",
+      "18505430",
+      "20052490"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "CHARGE syndrome",
+      "MONDO:0008965",
+      "CHARGE syndrome 214800"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [
+      "refuted"
+    ],
+    "panel": {
+      "id": 745,
+      "hash_id": null,
+      "name": "CHARGE syndrome",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "0.11",
+      "version_created": "2019-09-25T14:37:28.081493Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 1,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": []
+    },
+    "transcript": null
+  }
+]

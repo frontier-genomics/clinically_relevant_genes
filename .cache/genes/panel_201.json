@@ -1,0 +1,474 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "HNPCC",
+        "FCC2",
+        "HNPCC2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7127",
+      "gene_name": "mutL homolog 1",
+      "omim_gene": [
+        "120436"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MLH1",
+      "hgnc_symbol": "MLH1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:37034823-37107380",
+            "ensembl_id": "ENSG00000076242"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:36993332-37050918",
+            "ensembl_id": "ENSG00000076242"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-11-24"
+    },
+    "entity_type": "gene",
+    "entity_name": "MLH1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Colorectal cancer, hereditary nonpolyposis, type 2, 609310",
+      "Mismatch repair cancer syndrome, 276300",
+      "Muir-Torre syndrome, 158320",
+      "Muir-Torre Syndrome"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 201,
+      "hash_id": "55d1c77722c1fc237ed709f8",
+      "name": "Genodermatoses with malignancies",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Skin",
+      "status": "public",
+      "version": "1.10",
+      "version_created": "2023-08-22T15:31:32.146332Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HNPCC",
+        "HNPCC1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7325",
+      "gene_name": "mutS homolog 2",
+      "omim_gene": [
+        "609309"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MSH2",
+      "hgnc_symbol": "MSH2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:47630108-47789450",
+            "ensembl_id": "ENSG00000095002"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:47402969-47562311",
+            "ensembl_id": "ENSG00000095002"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-07-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "MSH2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Colorectal cancer, hereditary nonpolyposis, type 1, 120435",
+      "Muir-Torre syndrome, 158320",
+      "Mismatch repair cancer syndrome, 276300",
+      "Muir-Torre Syndrome"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 201,
+      "hash_id": "55d1c77722c1fc237ed709f8",
+      "name": "Genodermatoses with malignancies",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Skin",
+      "status": "public",
+      "version": "1.10",
+      "version_created": "2023-08-22T15:31:32.146332Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7329",
+      "gene_name": "mutS homolog 6",
+      "omim_gene": [
+        "600678"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MSH6",
+      "hgnc_symbol": "MSH6",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:47922669-48037240",
+            "ensembl_id": "ENSG00000116062"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:47695530-47810101",
+            "ensembl_id": "ENSG00000116062"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-08-29"
+    },
+    "entity_type": "gene",
+    "entity_name": "MSH6",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing"
+    ],
+    "phenotypes": [
+      "Muir-Torre syndrome"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 201,
+      "hash_id": "55d1c77722c1fc237ed709f8",
+      "name": "Genodermatoses with malignancies",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Skin",
+      "status": "public",
+      "version": "1.10",
+      "version_created": "2023-08-22T15:31:32.146332Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BCNS"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9585",
+      "gene_name": "patched 1",
+      "omim_gene": [
+        "601309"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PTCH1",
+      "hgnc_symbol": "PTCH1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:98205262-98279339",
+            "ensembl_id": "ENSG00000185920"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:95442980-95517057",
+            "ensembl_id": "ENSG00000185920"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-09-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "PTCH1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing",
+      "Expert",
+      "UKGTN",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Basal cell nevus syndrome 1, OMIM:109400",
+      "Basal cell carcinoma, somatic, OMIM:605462",
+      "Gorlin syndrome"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 201,
+      "hash_id": "55d1c77722c1fc237ed709f8",
+      "name": "Genodermatoses with malignancies",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Skin",
+      "status": "public",
+      "version": "1.10",
+      "version_created": "2023-08-22T15:31:32.146332Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MMAC1",
+        "TEP1",
+        "PTEN1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9588",
+      "gene_name": "phosphatase and tensin homolog",
+      "omim_gene": [
+        "601728"
+      ],
+      "alias_name": [
+        "mutated in multiple advanced cancers 1"
+      ],
+      "gene_symbol": "PTEN",
+      "hgnc_symbol": "PTEN",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:89622870-89731687",
+            "ensembl_id": "ENSG00000171862"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:87863113-87971930",
+            "ensembl_id": "ENSG00000171862"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-04-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "PTEN",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing",
+      "Expert list",
+      "UKGTN",
+      "Emory Genetics Laboratory",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Cowden syndrome 1, 158350",
+      "Lhermitte-Duclos syndrome, 158350",
+      "Bannayan-Riley-Ruvalcaba syndrome, 153480",
+      "{Meningioma}, 607174",
+      "{Glioma susceptibility 2}, 613028",
+      "Macrocephaly/autism syndrome, 605309",
+      "PTEN hamartoma tumor syndrome",
+      "VATER association with macrocephaly and ventriculomegaly, 276950",
+      "{Prostate cancer, somatic}, 176807",
+      "Thyroid carcinoma, follicular, somatic, 188470",
+      "Malignant melanoma, somatic, 155600",
+      "Endometrial carcinoma, somatic, 608089",
+      "Squamous cell carcinoma, head and neck, somatic, 275355",
+      "Cowden Syndrome",
+      "Cowden Disease"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 201,
+      "hash_id": "55d1c77722c1fc237ed709f8",
+      "name": "Genodermatoses with malignancies",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Skin",
+      "status": "public",
+      "version": "1.10",
+      "version_created": "2023-08-22T15:31:32.146332Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SUFUH",
+        "SUFUXL",
+        "PRO1280"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16466",
+      "gene_name": "SUFU negative regulator of hedgehog signaling",
+      "omim_gene": [
+        "607035"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SUFU",
+      "hgnc_symbol": "SUFU",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:104263744-104393292",
+            "ensembl_id": "ENSG00000107882"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:102503987-102633535",
+            "ensembl_id": "ENSG00000107882"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-08-28"
+    },
+    "entity_type": "gene",
+    "entity_name": "SUFU",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "PMID: 25403219"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Basal cell nevus syndrome, OMIM:109400",
+      "{Medulloblastoma}, OMIM:155255",
+      "{Meningioma, familial, susceptibility to}, OMIM:607174"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 201,
+      "hash_id": "55d1c77722c1fc237ed709f8",
+      "name": "Genodermatoses with malignancies",
+      "disease_group": "Tumour syndromes",
+      "disease_sub_group": "Skin",
+      "status": "public",
+      "version": "1.10",
+      "version_created": "2023-08-22T15:31:32.146332Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 13,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

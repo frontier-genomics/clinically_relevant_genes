@@ -1,0 +1,5410 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "AMN",
+        "ALDP",
+        "adrenoleukodystrophy"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:61",
+      "gene_name": "ATP binding cassette subfamily D member 1",
+      "omim_gene": [
+        "300371"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ABCD1",
+      "hgnc_symbol": "ABCD1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:152990323-153010216",
+            "ensembl_id": "ENSG00000101986"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:153724868-153744762",
+            "ensembl_id": "ENSG00000101986"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "ABCD1",
+    "confidence_level": "3",
+    "penetrance": "unknown",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "11810273",
+      "27084228",
+      "11739809",
+      "26049658",
+      "23664929"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Hereditary spastic paraplegia",
+      "adrenal failure",
+      "VLCFA accumulation",
+      "spastic paraparesis",
+      "Adrenoleukodystrophy, 300100"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NG26",
+        "D6S82E"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:13921",
+      "gene_name": "abhydrolase domain containing 16A",
+      "omim_gene": [
+        "142620"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ABHD16A",
+      "hgnc_symbol": "ABHD16A",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:31654726-31671221",
+            "ensembl_id": "ENSG00000204427"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:31686949-31703444",
+            "ensembl_id": "ENSG00000204427"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2010-12-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "ABHD16A",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "34587489"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia",
+      "Intellectual disability"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ADAR1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:225",
+      "gene_name": "adenosine deaminase, RNA specific",
+      "omim_gene": [
+        "146920"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ADAR",
+      "hgnc_symbol": "ADAR",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:154554538-154600475",
+            "ensembl_id": "ENSG00000160710"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:154582062-154627999",
+            "ensembl_id": "ENSG00000160710"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-12-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "ADAR",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25243380"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Aicardi-Goutieres syndrome 6, OMIM:615010"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SPAX5"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:315",
+      "gene_name": "AFG3 like matrix AAA peptidase subunit 2",
+      "omim_gene": [
+        "604581"
+      ],
+      "alias_name": null,
+      "gene_symbol": "AFG3L2",
+      "hgnc_symbol": "AFG3L2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "18:12328943-12377313",
+            "ensembl_id": "ENSG00000141385"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "18:12328944-12377314",
+            "ensembl_id": "ENSG00000141385"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-07-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "AFG3L2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Spastic ataxia 5, autosomal recessive OMIM:614487",
+      "spastic ataxia 5 MONDO:0013776",
+      "Spinocerebellar ataxia 28 OMIM:610246",
+      "spinocerebellar ataxia type 28 MONDO:0012450"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "EMAPII",
+        "EMAP-2",
+        "p43"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10648",
+      "gene_name": "aminoacyl tRNA synthetase complex interacting multifunctional protein 1",
+      "omim_gene": [
+        "603605"
+      ],
+      "alias_name": [
+        "EMAP II",
+        "ARS-interacting multifunctional protein 1"
+      ],
+      "gene_symbol": "AIMP1",
+      "hgnc_symbol": "AIMP1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:107236701-107270383",
+            "ensembl_id": "ENSG00000164022"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:106315544-106349226",
+            "ensembl_id": "ENSG00000164022"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2009-05-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "AIMP1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21092922"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Leukodystrophy, hypomyelinating, 3, OMIM:260600"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "P5CS"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9722",
+      "gene_name": "aldehyde dehydrogenase 18 family member A1",
+      "omim_gene": [
+        "138250"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ALDH18A1",
+      "hgnc_symbol": "ALDH18A1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:97365696-97416463",
+            "ensembl_id": "ENSG00000059573"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:95605929-95656706",
+            "ensembl_id": "ENSG00000059573"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-08-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "ALDH18A1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 9A, autosomal dominant",
+      "Spastic paraplegia 9B, autosomal recessive CUTIS LAXA, AUTOSOMAL DOMINANT 3",
+      "ADCL3 AUTOSOMAL RECESSIVE MENTAL RETARDATION-JOINT HYPERMOBILITY-SKIN LAXITY WITH OR WITHOUT METABOLIC ABNORMALITIES (MRJHSL) SPASTIC PARAPLEGIA 9, AUTOSOMAL DOMINANT",
+      "SPG9"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:443",
+      "gene_name": "ALS2, alsin Rho guanine nucleotide exchange factor",
+      "omim_gene": [
+        "606352"
+      ],
+      "alias_name": [
+        "alsin"
+      ],
+      "gene_symbol": "ALS2",
+      "hgnc_symbol": "ALS2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:202565277-202645912",
+            "ensembl_id": "ENSG00000003393"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:201700554-201781189",
+            "ensembl_id": "ENSG00000003393"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-11-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "ALS2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "12145748"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Amyotrophic lateral sclerosis 2, juvenile, OMIM:205100",
+      "Primary lateral sclerosis, juvenile, OMIM:606353",
+      "Spastic paralysis, infantile onset ascending, OMIM:607225"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "BETA-4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:572",
+      "gene_name": "adaptor related protein complex 4 beta 1 subunit",
+      "omim_gene": [
+        "607245"
+      ],
+      "alias_name": [
+        "beta 4 subunit of AP-4",
+        "AP-4 complex subunit beta-1"
+      ],
+      "gene_symbol": "AP4B1",
+      "hgnc_symbol": "AP4B1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:114437370-114447823",
+            "ensembl_id": "ENSG00000134262"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:113894748-113905201",
+            "ensembl_id": "ENSG00000134262"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-09-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "AP4B1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Abou Jamra et al. (2011) i"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 47, autosomal recessive, OMIM:614066",
+      "Hereditary spastic paraplegia 47, MONDO:0013551"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "AP-4-EPSILON",
+        "SPG51"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:573",
+      "gene_name": "adaptor related protein complex 4 epsilon 1 subunit",
+      "omim_gene": [
+        "607244"
+      ],
+      "alias_name": null,
+      "gene_symbol": "AP4E1",
+      "hgnc_symbol": "AP4E1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:51200869-51298097",
+            "ensembl_id": "ENSG00000081014"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:50908672-51005900",
+            "ensembl_id": "ENSG00000081014"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-09-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "AP4E1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Moreno-De-Luca et al. (2011)"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 51, autosomal recessive, OMIM:613744",
+      "Hereditary spastic paraplegia 51, MONDO:0013401"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MU-ARP2",
+        "MU-4",
+        "SPG50"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:574",
+      "gene_name": "adaptor related protein complex 4 mu 1 subunit",
+      "omim_gene": [
+        "602296"
+      ],
+      "alias_name": [
+        "mu-adaptin-related protein-2",
+        "mu subunit of AP-4",
+        "AP-4 adapter complex mu subunit",
+        "adaptor-related protein complex AP-4 mu4 subunit"
+      ],
+      "gene_symbol": "AP4M1",
+      "hgnc_symbol": "AP4M1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:99699172-99707968",
+            "ensembl_id": "ENSG00000221838"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:100101549-100110345",
+            "ensembl_id": "ENSG00000221838"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-09-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "AP4M1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Verkerk et al. (2009)"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 50, autosomal recessive"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CLA20",
+        "AP47B",
+        "SPG52"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:575",
+      "gene_name": "adaptor related protein complex 4 sigma 1 subunit",
+      "omim_gene": [
+        "607243"
+      ],
+      "alias_name": null,
+      "gene_symbol": "AP4S1",
+      "hgnc_symbol": "AP4S1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:31494312-31562818",
+            "ensembl_id": "ENSG00000100478"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:31025106-31096450",
+            "ensembl_id": "ENSG00000100478"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-09-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "AP4S1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Abou Jamra et al. (2011)"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 52, autosomal recessive",
+      "developmental delay",
+      "seizures"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:663",
+      "gene_name": "arginase 1",
+      "omim_gene": [
+        "608313"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ARG1",
+      "hgnc_symbol": "ARG1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:131894284-131905472",
+            "ensembl_id": "ENSG00000118520"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:131573144-131584332",
+            "ensembl_id": "ENSG00000118520"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "ARG1",
+    "confidence_level": "3",
+    "penetrance": "unknown",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "26310552",
+      "23859858",
+      "2365823",
+      "1463019"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Argininemia, OMIM:207800"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FSP1",
+        "AD-FSP"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11231",
+      "gene_name": "atlastin GTPase 1",
+      "omim_gene": [
+        "606439"
+      ],
+      "alias_name": [
+        "atlastin"
+      ],
+      "gene_symbol": "ATL1",
+      "hgnc_symbol": "ATL1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:50999227-51099786",
+            "ensembl_id": "ENSG00000198513"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:50532509-50633068",
+            "ensembl_id": "ENSG00000198513"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2008-09-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "ATL1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "11685207",
+      "35925862"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing",
+      "Expert list",
+      "UKGTN",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 3A, autosomal dominant,",
+      "Spastic Paraplegia, Dominant",
+      "Spastic paraplegia 3A, autosomal dominant"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HSA9947",
+        "CLN12"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:30213",
+      "gene_name": "ATPase 13A2",
+      "omim_gene": [
+        "610513"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ATP13A2",
+      "hgnc_symbol": "ATP13A2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:17312453-17338423",
+            "ensembl_id": "ENSG00000159363"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:16985958-17011928",
+            "ensembl_id": "ENSG00000159363"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-01-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "ATP13A2",
+    "confidence_level": "3",
+    "penetrance": "unknown",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "28137957",
+      "27217339"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Adult-onset lower-limb predominant spastic paraparesis",
+      "Spastic paraplegia 78, autosomal recessive, 617225",
+      "complicated hereditary spastic paraplegia"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "beta1-4GalNAc-T"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:4117",
+      "gene_name": "beta-1,4-N-acetyl-galactosaminyltransferase 1",
+      "omim_gene": [
+        "601873"
+      ],
+      "alias_name": [
+        "GD2 synthase, GM2 synthase"
+      ],
+      "gene_symbol": "B4GALNT1",
+      "hgnc_symbol": "B4GALNT1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:58017193-58027138",
+            "ensembl_id": "ENSG00000135454"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:57623410-57633355",
+            "ensembl_id": "ENSG00000135454"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-01-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "B4GALNT1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Boukhris et al. (2013)"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 26, autosomal recessive"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:15832",
+      "gene_name": "BSCL2, seipin lipid droplet biogenesis associated",
+      "omim_gene": [
+        "606158"
+      ],
+      "alias_name": null,
+      "gene_symbol": "BSCL2",
+      "hgnc_symbol": "BSCL2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:62457747-62477317",
+            "ensembl_id": "ENSG00000168000"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:62690275-62709845",
+            "ensembl_id": "ENSG00000168000"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-07-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "BSCL2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Windpassinger et al. (2004)"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Silver spastic paraplegia syndrome, OMIM:270685"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ38663",
+        "SPG55"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:26784",
+      "gene_name": "chromosome 12 open reading frame 65",
+      "omim_gene": [
+        "613541"
+      ],
+      "alias_name": null,
+      "gene_symbol": "C12orf65",
+      "hgnc_symbol": "C12orf65",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:123717463-123742506",
+            "ensembl_id": "ENSG00000130921"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:123232916-123257959",
+            "ensembl_id": "ENSG00000130921"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-02-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "C12orf65",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Shimazaki et al. (2012)"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 55, autosomal recessive, OMIM:615035"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [
+      "new-gene-name"
+    ],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MGC10922",
+        "DKFZP762D096",
+        "NBIA4",
+        "MPAN"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25443",
+      "gene_name": "chromosome 19 open reading frame 12",
+      "omim_gene": [
+        "614297"
+      ],
+      "alias_name": [
+        "neurodegeneration with brain iron accumulation 4",
+        "membrane protein-associated neurodegeneration"
+      ],
+      "gene_symbol": "C19orf12",
+      "hgnc_symbol": "C19orf12",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:30191721-30206364",
+            "ensembl_id": "ENSG00000131943"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:29698886-29715789",
+            "ensembl_id": "ENSG00000131943"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-02-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "C19orf12",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23269600",
+      "21981780",
+      "29295770",
+      "31087512"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "?Spastic paraplegia 43, autosomal recessive, OMIM:615043",
+      "Neurodegeneration with brain iron accumulation 4, OMIM: 614298"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "muCANP",
+        "muCL",
+        "CANP",
+        "CANPL1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1476",
+      "gene_name": "calpain 1",
+      "omim_gene": [
+        "114220"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CAPN1",
+      "hgnc_symbol": "CAPN1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:64948037-64979477",
+            "ensembl_id": "ENSG00000014216"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:65180566-65212006",
+            "ensembl_id": "ENSG00000014216"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-06-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "CAPN1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 76 autosomal recessive\t616907"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CTX",
+        "CP27"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2605",
+      "gene_name": "cytochrome P450 family 27 subfamily A member 1",
+      "omim_gene": [
+        "606530"
+      ],
+      "alias_name": [
+        "cerebrotendinous xanthomatosis"
+      ],
+      "gene_symbol": "CYP27A1",
+      "hgnc_symbol": "CYP27A1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:219646472-219680016",
+            "ensembl_id": "ENSG00000135929"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:218781749-218815293",
+            "ensembl_id": "ENSG00000135929"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-08-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "CYP27A1",
+    "confidence_level": "3",
+    "penetrance": "unknown",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "25862734",
+      "26874936",
+      "28623566",
+      "27455001",
+      "29321515"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Cerebrotendinous xanthomatosis, 213700",
+      "progressive lower extremity spasticity,often disproportionate to any degree of weakness"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SPG49"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20582",
+      "gene_name": "cytochrome P450 family 2 subfamily U member 1",
+      "omim_gene": [
+        "610670"
+      ],
+      "alias_name": [
+        "spastic paraplegia 49"
+      ],
+      "gene_symbol": "CYP2U1",
+      "hgnc_symbol": "CYP2U1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "4:108852525-108874613",
+            "ensembl_id": "ENSG00000155016"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "4:107931369-107953457",
+            "ensembl_id": "ENSG00000155016"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-03-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "CYP2U1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Tesson et al. (2012)"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 56, autosomal recessive"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2652",
+      "gene_name": "cytochrome P450 family 7 subfamily B member 1",
+      "omim_gene": [
+        "603711"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CYP7B1",
+      "hgnc_symbol": "CYP7B1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:65500320-65711318",
+            "ensembl_id": "ENSG00000172817"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:64587763-64798761",
+            "ensembl_id": "ENSG00000172817"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-06-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "CYP7B1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "19439420",
+      "18252231",
+      "19187859",
+      "29126212"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "UKGTN",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 5A, autosomal recessive , OMIM:270800"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1705",
+        "PA-PLA1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:19714",
+      "gene_name": "DDHD domain containing 1",
+      "omim_gene": [
+        "614603"
+      ],
+      "alias_name": [
+        "phosphatidic acid-preferring phospholipase A1"
+      ],
+      "gene_symbol": "DDHD1",
+      "hgnc_symbol": "DDHD1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:53510686-53620000",
+            "ensembl_id": "ENSG00000100523"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:53036745-53153282",
+            "ensembl_id": "ENSG00000100523"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-11-20"
+    },
+    "entity_type": "gene",
+    "entity_name": "DDHD1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Tesson et al. (2012)"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 28, autosomal recessive"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0725",
+        "SPG54"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:29106",
+      "gene_name": "DDHD domain containing 2",
+      "omim_gene": [
+        "615003"
+      ],
+      "alias_name": null,
+      "gene_symbol": "DDHD2",
+      "hgnc_symbol": "DDHD2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:38082736-38133076",
+            "ensembl_id": "ENSG00000085788"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:38225218-38275558",
+            "ensembl_id": "ENSG00000085788"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-04-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "DDHD2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Schuurs-Hoeijmakers et al. (2012)"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 54, autosomal recessive"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NTPDase-1",
+        "ATPDase",
+        "SPG64"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3363",
+      "gene_name": "ectonucleoside triphosphate diphosphohydrolase 1",
+      "omim_gene": [
+        "601752"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ENTPD1",
+      "hgnc_symbol": "ENTPD1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:97471536-97637023",
+            "ensembl_id": "ENSG00000138185"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:95711779-95869695",
+            "ensembl_id": "ENSG00000138185"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-12-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "ENTPD1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24482476",
+      "29691679",
+      "30652007"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 64, autosomal recessive, OMIM:615683"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KE04",
+        "Erlin-1",
+        "SPG62"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16947",
+      "gene_name": "ER lipid raft associated 1",
+      "omim_gene": [
+        "611604"
+      ],
+      "alias_name": [
+        "Band_7 23-211 Keo4 (Interim) similar to C.elegans protein C42C1.9"
+      ],
+      "gene_symbol": "ERLIN1",
+      "hgnc_symbol": "ERLIN1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:101909851-101948091",
+            "ensembl_id": "ENSG00000107566"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:100150094-100188334",
+            "ensembl_id": "ENSG00000107566"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-01-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "ERLIN1",
+    "confidence_level": "3",
+    "penetrance": "unknown",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "24482476"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Hereditary spastic paraplegia",
+      "Spastic paraplegia 62, 615681"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NET32",
+        "Erlin-2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1356",
+      "gene_name": "ER lipid raft associated 2",
+      "omim_gene": [
+        "611605"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ERLIN2",
+      "hgnc_symbol": "ERLIN2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:37594117-37616619",
+            "ensembl_id": "ENSG00000147475"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:37736599-37759101",
+            "ensembl_id": "ENSG00000147475"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2007-01-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "ERLIN2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27824013",
+      "25977983",
+      "23897027",
+      "23109145",
+      "23109142",
+      "23085305",
+      "21796390",
+      "21330303",
+      "22554690",
+      "29528531",
+      "28832565"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 18, autosomal recessive,  611225",
+      "Spastic paraplegia, autosomal dominant",
+      "hereditary spastic paraplegia",
+      "neurodegeneration"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FAAH",
+        "FLJ25287"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:21197",
+      "gene_name": "fatty acid 2-hydroxylase",
+      "omim_gene": [
+        "611026"
+      ],
+      "alias_name": [
+        "fatty acid hydroxylase"
+      ],
+      "gene_symbol": "FA2H",
+      "hgnc_symbol": "FA2H",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:74746853-74808729",
+            "ensembl_id": "ENSG00000103089"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:74712955-74774831",
+            "ensembl_id": "ENSG00000103089"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-10-31"
+    },
+    "entity_type": "gene",
+    "entity_name": "FA2H",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Edvardson et al. (2008)"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 35, autosomal recessive"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "dJ236A3.1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:21062",
+      "gene_name": "phenylalanyl-tRNA synthetase 2, mitochondrial",
+      "omim_gene": [
+        "611592"
+      ],
+      "alias_name": [
+        "phenylalanine tRNA ligase 2, mitochondrial"
+      ],
+      "gene_symbol": "FARS2",
+      "hgnc_symbol": "FARS2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:5261277-5771813",
+            "ensembl_id": "ENSG00000145982"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:5261044-5771580",
+            "ensembl_id": "ENSG00000145982"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-12-03"
+    },
+    "entity_type": "gene",
+    "entity_name": "FARS2",
+    "confidence_level": "3",
+    "penetrance": "unknown",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "30250868",
+      "26553276",
+      "29126765",
+      "25851414"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 77, autosomal recessive, 617046"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1605",
+        "AD035",
+        "DKFZp762K054"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18986",
+      "gene_name": "glucosylceramidase beta 2",
+      "omim_gene": [
+        "609471"
+      ],
+      "alias_name": [
+        "bile acid beta-glucosidase",
+        "non-lysosomal glucosylceramidase"
+      ],
+      "gene_symbol": "GBA2",
+      "hgnc_symbol": "GBA2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:35736863-35749983",
+            "ensembl_id": "ENSG00000070610"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:35736866-35749228",
+            "ensembl_id": "ENSG00000070610"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-07-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "GBA2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23332916"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Expert list",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 46, autosomal recessive, 614409"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA1320"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:21033",
+      "gene_name": "HECT domain and ankyrin repeat containing E3 ubiquitin protein ligase 1",
+      "omim_gene": [
+        "610876"
+      ],
+      "alias_name": null,
+      "gene_symbol": "HACE1",
+      "hgnc_symbol": "HACE1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:105175968-105307794",
+            "ensembl_id": "ENSG00000085382"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:104728093-104859919",
+            "ensembl_id": "ENSG00000085382"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-05-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "HACE1",
+    "confidence_level": "3",
+    "penetrance": "unknown",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "26424145",
+      "26437029",
+      "29423242",
+      "31321300",
+      "33813722"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia",
+      "psychomotor retardation",
+      "seizure",
+      "Spastic paraplegia and psychomotor retardation with or without seizures, 616756"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HSPC138",
+        "HSPC179",
+        "OPI10"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:26938",
+      "gene_name": "Hikeshi, heat shock protein nuclear import factor",
+      "omim_gene": [
+        "614908"
+      ],
+      "alias_name": null,
+      "gene_symbol": "HIKESHI",
+      "hgnc_symbol": "HIKESHI",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:86013253-86056969",
+            "ensembl_id": "ENSG00000149196"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:86302211-86345931",
+            "ensembl_id": "ENSG00000149196"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2016-06-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "HIKESHI",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "26545878",
+      "28000699"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Leukodystrophy, hypomyelinating, 13, OMIM:616881"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": []
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GroEL",
+        "HSP60"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:5261",
+      "gene_name": "heat shock protein family D (Hsp60) member 1",
+      "omim_gene": [
+        "118190"
+      ],
+      "alias_name": null,
+      "gene_symbol": "HSPD1",
+      "hgnc_symbol": "HSPD1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:198351305-198381461",
+            "ensembl_id": "ENSG00000144381"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:197486581-197516737",
+            "ensembl_id": "ENSG00000144381"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-07-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "HSPD1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "10677329",
+      "11898127",
+      "17420924",
+      "18571143",
+      "27405012"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Expert list",
+      "UKGTN",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Leukodystrophy, hypomyelinating, 4, OMIM:612233 (AR)",
+      "Spastic paraplegia 13, autosomal dominant, OMIM:605280 (AD)"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DXS1272E",
+        "XE169"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11114",
+      "gene_name": "lysine demethylase 5C",
+      "omim_gene": [
+        "314690"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KDM5C",
+      "hgnc_symbol": "KDM5C",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:53220503-53254604",
+            "ensembl_id": "ENSG00000126012"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:53191321-53225422",
+            "ensembl_id": "ENSG00000126012"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2009-04-06"
+    },
+    "entity_type": "gene",
+    "entity_name": "KDM5C",
+    "confidence_level": "3",
+    "penetrance": "unknown",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "10982473",
+      "15586325",
+      "18697827",
+      "19826449",
+      "26919706",
+      "32279304"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Intellectual developmental disorder, X-linked syndromic, Claes-Jensen type, OMIM:300534"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ARMS"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:29508",
+      "gene_name": "kinase D interacting substrate 220",
+      "omim_gene": [
+        "615759"
+      ],
+      "alias_name": [
+        "ankyrin repeat-rich membrane-spanning protein"
+      ],
+      "gene_symbol": "KIDINS220",
+      "hgnc_symbol": "KIDINS220",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:8865408-8977760",
+            "ensembl_id": "ENSG00000134313"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:8721081-8837630",
+            "ensembl_id": "ENSG00000134313"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2008-11-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "KIDINS220",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "27005418",
+      "29667355",
+      "31630374",
+      "33763417"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia, intellectual disability, nystagmus, and obesity OMIM:617296"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "UNC104"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:888",
+      "gene_name": "kinesin family member 1A",
+      "omim_gene": [
+        "601255"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KIF1A",
+      "hgnc_symbol": "KIF1A",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:241653181-241759725",
+            "ensembl_id": "ENSG00000130294"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:240713764-240820308",
+            "ensembl_id": "ENSG00000130294"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-01-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "KIF1A",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21487076",
+      "22258533",
+      "28332297",
+      "25265257",
+      "25585697",
+      "26125038",
+      "26410750",
+      "28970574",
+      "31805580",
+      "31813911",
+      "32737135",
+      "32746806",
+      "34121983"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 30, autosomal dominant, OMIM:610357",
+      "Spastic paraplegia 30, autosomal recessive, OMIM:610357",
+      "NESCAV syndrome, OMIM:614255"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SPAX2",
+        "SPG58"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6317",
+      "gene_name": "kinesin family member 1C",
+      "omim_gene": [
+        "603060"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KIF1C",
+      "hgnc_symbol": "KIF1C",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:4901243-4931696",
+            "ensembl_id": "ENSG00000129250"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:4997948-5028401",
+            "ensembl_id": "ENSG00000129250"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-09-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "KIF1C",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24319291",
+      "24482476",
+      "24808017",
+      "29544888",
+      "31413903"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Spastic ataxia 2, autosomal recessive, OMIM:611302"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "D12S1889",
+        "NKHC",
+        "MY050"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6323",
+      "gene_name": "kinesin family member 5A",
+      "omim_gene": [
+        "602821"
+      ],
+      "alias_name": null,
+      "gene_symbol": "KIF5A",
+      "hgnc_symbol": "KIF5A",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:57943781-57980415",
+            "ensembl_id": "ENSG00000155980"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:57549998-57586632",
+            "ensembl_id": "ENSG00000155980"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-08-24"
+    },
+    "entity_type": "gene",
+    "entity_name": "KIF5A",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Reid et al. (2002)"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN",
+      "Expert list",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 10, autosomal dominant"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CD171"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6470",
+      "gene_name": "L1 cell adhesion molecule",
+      "omim_gene": [
+        "308840"
+      ],
+      "alias_name": [
+        "neural cell adhesion molecule L1"
+      ],
+      "gene_symbol": "L1CAM",
+      "hgnc_symbol": "L1CAM",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:153126969-153174677",
+            "ensembl_id": "ENSG00000198910"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:153861514-153909223",
+            "ensembl_id": "ENSG00000198910"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-06-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "L1CAM",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "PMID: 7920659"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "CRASH syndrome, OMIM:303350",
+      "MASA syndrome, OMIM:303350",
+      "Hydrocephalus due to aqueductal stenosis, OMIM:307000",
+      "Hydrocephalus with congential idiopathic intestinal pseudoobstruction, OMIM:307000",
+      "Hydrocephalus with Hirschsprung disease, OMIM:307000"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SIGLEC4A",
+        "SIGLEC-4A",
+        "S-MAG"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6783",
+      "gene_name": "myelin associated glycoprotein",
+      "omim_gene": [
+        "159460"
+      ],
+      "alias_name": [
+        "sialic acid binding Ig-like lectin 4A"
+      ],
+      "gene_symbol": "MAG",
+      "hgnc_symbol": "MAG",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:35783028-35804707",
+            "ensembl_id": "ENSG00000105695"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:35292125-35313804",
+            "ensembl_id": "ENSG00000105695"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "MAG",
+    "confidence_level": "3",
+    "penetrance": "unknown",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "24482476",
+      "26179919",
+      "31402626",
+      "32629324",
+      "32340215"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 75, autosomal recessive, OMIM:616680"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MGC35570"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17043",
+      "gene_name": "non imprinted in Prader-Willi/Angelman syndrome 1",
+      "omim_gene": [
+        "608145"
+      ],
+      "alias_name": null,
+      "gene_symbol": "NIPA1",
+      "hgnc_symbol": "NIPA1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:23043277-23100005",
+            "ensembl_id": "ENSG00000170113"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:22773063-22829791",
+            "ensembl_id": "ENSG00000170113"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-01-23"
+    },
+    "entity_type": "gene",
+    "entity_name": "NIPA1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Rainier et al. (2003)"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN",
+      "Expert list",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 6, autosomal dominant",
+      "Spasticparaplegia6,autosomaldominant,600363"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NKX6B",
+        "GTX",
+        "NKX6.1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:19321",
+      "gene_name": "NK6 homeobox 2",
+      "omim_gene": [
+        "605955"
+      ],
+      "alias_name": null,
+      "gene_symbol": "NKX6-2",
+      "hgnc_symbol": "NKX6-2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:134598297-134599556",
+            "ensembl_id": "ENSG00000148826"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:132783179-132786052",
+            "ensembl_id": "ENSG00000148826"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-10-03"
+    },
+    "entity_type": "gene",
+    "entity_name": "NKX6-2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "28575651",
+      "15601927"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Spastic ataxia 8, autosomal recessive, with hypomyelinating leukodystrophy, OMIM:617560"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PNT5",
+        "GMP",
+        "cN-II",
+        "SPG65"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8022",
+      "gene_name": "5'-nucleotidase, cytosolic II",
+      "omim_gene": [
+        "600417"
+      ],
+      "alias_name": [
+        "purine 5' nucleotidase"
+      ],
+      "gene_symbol": "NT5C2",
+      "hgnc_symbol": "NT5C2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:104845940-104953056",
+            "ensembl_id": "ENSG00000076685"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:103088017-103193306",
+            "ensembl_id": "ENSG00000076685"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-04-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "NT5C2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "24482476",
+      "28884889",
+      "28327087",
+      "29123918"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 45, autosomal recessive, 613162"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ22187",
+        "MGA3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8142",
+      "gene_name": "OPA3, outer mitochondrial membrane lipid metabolism regulator",
+      "omim_gene": [
+        "606580"
+      ],
+      "alias_name": null,
+      "gene_symbol": "OPA3",
+      "hgnc_symbol": "OPA3",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:46030685-46105470",
+            "ensembl_id": "ENSG00000125741"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:45527427-45602212",
+            "ensembl_id": "ENSG00000125741"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-03-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "OPA3",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25201222",
+      "11668429",
+      "24944951",
+      "25657044",
+      "20301646"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature",
+      "Other"
+    ],
+    "phenotypes": [
+      "3-methylglutaconic aciduria, type III, 258501",
+      "Costeff syndrome"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ET"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:8756",
+      "gene_name": "phosphate cytidylyltransferase 2, ethanolamine",
+      "omim_gene": [
+        "602679"
+      ],
+      "alias_name": [
+        "CTP:phosphoethanolamine cytidylyltransferase"
+      ],
+      "gene_symbol": "PCYT2",
+      "hgnc_symbol": "PCYT2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:79858841-79869340",
+            "ensembl_id": "ENSG00000185813"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:81900965-81911464",
+            "ensembl_id": "ENSG00000185813"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-06-09"
+    },
+    "entity_type": "gene",
+    "entity_name": "PCYT2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "31637422"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Complex hereditary spastic paraplegia",
+      "Spastic paraplegia 82, autosomal recessive, 618770"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GPM6C"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9086",
+      "gene_name": "proteolipid protein 1",
+      "omim_gene": [
+        "300401"
+      ],
+      "alias_name": [
+        "Pelizaeus-Merzbacher disease"
+      ],
+      "gene_symbol": "PLP1",
+      "hgnc_symbol": "PLP1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:103028647-103047548",
+            "ensembl_id": "ENSG00000123560"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:103773718-103792619",
+            "ensembl_id": "ENSG00000123560"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "PLP1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Saugier-Veber et al (1994)"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 2, X-linked"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NTE",
+        "sws",
+        "iPLA2delta",
+        "SPG39"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:16268",
+      "gene_name": "patatin like phospholipase domain containing 6",
+      "omim_gene": [
+        "603197"
+      ],
+      "alias_name": [
+        "neuropathy target esterase"
+      ],
+      "gene_symbol": "PNPLA6",
+      "hgnc_symbol": "PNPLA6",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:7598890-7626650",
+            "ensembl_id": "ENSG00000032444"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:7534004-7561764",
+            "ensembl_id": "ENSG00000032444"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-07-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "PNPLA6",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Rainier et al. (2008)"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 39, autosomal recessive"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "RPC1",
+        "RPC155",
+        "hRPC155"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:30074",
+      "gene_name": "RNA polymerase III subunit A",
+      "omim_gene": [
+        "614258"
+      ],
+      "alias_name": null,
+      "gene_symbol": "POLR3A",
+      "hgnc_symbol": "POLR3A",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:79734907-79789303",
+            "ensembl_id": "ENSG00000148606"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:77969251-78029545",
+            "ensembl_id": "ENSG00000148606"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-09-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "POLR3A",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "25655951",
+      "21855841"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Autosomal Recessive Ataxia",
+      "Leukodystrophy, hypomyelinating, 7, with or without oligodontia and/or hypogonadotropic hypogonadism"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ13110",
+        "SPG31",
+        "Yip2a"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25786",
+      "gene_name": "receptor accessory protein 1",
+      "omim_gene": [
+        "609139"
+      ],
+      "alias_name": [
+        "receptor expression enhancing protein 1"
+      ],
+      "gene_symbol": "REEP1",
+      "hgnc_symbol": "REEP1",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:86441116-86565206",
+            "ensembl_id": "ENSG00000068615"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:86213993-86338083",
+            "ensembl_id": "ENSG00000068615"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-02-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "REEP1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Zuchner et al. (2006)"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Expert list",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 31, autosomal dominant"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SGC32445",
+        "SPG72",
+        "Yip2d"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:17975",
+      "gene_name": "receptor accessory protein 2",
+      "omim_gene": [
+        "609347"
+      ],
+      "alias_name": null,
+      "gene_symbol": "REEP2",
+      "hgnc_symbol": "REEP2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:137774706-137782658",
+            "ensembl_id": "ENSG00000132563"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:138439017-138446969",
+            "ensembl_id": "ENSG00000132563"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-02-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "REEP2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "24388663",
+      "24482476",
+      "28491902",
+      "33526816"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other",
+      "Literature"
+    ],
+    "phenotypes": [
+      "?Spastic paraplegia 72, autosomal recessive, 615625",
+      "?Spastic paraplegia 72, autosomal dominant,615625"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ11712"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25671",
+      "gene_name": "ribonuclease H2 subunit B",
+      "omim_gene": [
+        "610326"
+      ],
+      "alias_name": null,
+      "gene_symbol": "RNASEH2B",
+      "hgnc_symbol": "RNASEH2B",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "13:51483814-51544592",
+            "ensembl_id": "ENSG00000136104"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "13:50909678-50973745",
+            "ensembl_id": "ENSG00000136104"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-08-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "RNASEH2B",
+    "confidence_level": "3",
+    "penetrance": "unknown",
+    "mode_of_pathogenicity": "Other",
+    "publications": [
+      "30223285",
+      "25243380",
+      "29691679",
+      "28762473"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "Aicardi-Goutieres syndrome 2, OMIM:610181"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "NSP2",
+        "NSPL1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10468",
+      "gene_name": "reticulon 2",
+      "omim_gene": [
+        "603183"
+      ],
+      "alias_name": [
+        "NSP-like protein 1",
+        "Neuroendocrine-specific protein-like 1"
+      ],
+      "gene_symbol": "RTN2",
+      "hgnc_symbol": "RTN2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:45988547-46000319",
+            "ensembl_id": "ENSG00000125744"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:45485289-45497061",
+            "ensembl_id": "ENSG00000125744"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1997-07-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "RTN2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22232211",
+      "38527963"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "Expert list",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 12, autosomal dominant, OMIM:604805",
+      "distal hereditary motor neuropathy, MONDO:0018894",
+      "Lower limb spasticity, HP:0002061"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ARSACS",
+        "KIAA0730",
+        "DKFZp686B15167",
+        "DNAJC29",
+        "SPAX6",
+        "PPP1R138"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10519",
+      "gene_name": "sacsin molecular chaperone",
+      "omim_gene": [
+        "604490"
+      ],
+      "alias_name": [
+        "protein phosphatase 1, regulatory subunit 138"
+      ],
+      "gene_symbol": "SACS",
+      "hgnc_symbol": "SACS",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "13:23902965-24007841",
+            "ensembl_id": "ENSG00000151835"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "13:23328826-23411513",
+            "ensembl_id": "ENSG00000151835"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-11-19"
+    },
+    "entity_type": "gene",
+    "entity_name": "SACS",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "UKGTN",
+      "Radboud University Medical Center, Nijmegen"
+    ],
+    "phenotypes": [
+      "Spastic ataxia, Charlevoix-Saguenay type"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ14917"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:21061",
+      "gene_name": "serine active site containing 1",
+      "omim_gene": [
+        "614725"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SERAC1",
+      "hgnc_symbol": "SERAC1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "6:158530536-158589312",
+            "ensembl_id": "ENSG00000122335"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "6:158109515-158168270",
+            "ensembl_id": "ENSG00000122335"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-05-12"
+    },
+    "entity_type": "gene",
+    "entity_name": "SERAC1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "29205472",
+      "22683713",
+      "16527507",
+      "28482397",
+      "28778788",
+      "27186703",
+      "27604308"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Other"
+    ],
+    "phenotypes": [
+      "3-methylglutaconic aciduria with deafness, encephalopathy, and Leigh-like syndrome, OMIM:614739"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "XPCT",
+        "MCT8",
+        "MCT7"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10923",
+      "gene_name": "solute carrier family 16 member 2",
+      "omim_gene": [
+        "300095"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SLC16A2",
+      "hgnc_symbol": "SLC16A2",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:73641085-73753752",
+            "ensembl_id": "ENSG00000147100"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:74421461-74533917",
+            "ensembl_id": "ENSG00000147100"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-04-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLC16A2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Friesema et al. (2003)"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Allan-Herndon-Dudley syndrome, OMIM:300523"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, biallelic mutations in females",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SATT",
+        "ASCT1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10942",
+      "gene_name": "solute carrier family 1 member 4",
+      "omim_gene": [
+        "600229"
+      ],
+      "alias_name": [
+        "alanine/serine/cysteine/threonine transporter"
+      ],
+      "gene_symbol": "SLC1A4",
+      "hgnc_symbol": "SLC1A4",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:65215611-65250999",
+            "ensembl_id": "ENSG00000115902"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:64988477-65023865",
+            "ensembl_id": "ENSG00000115902"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-12-16"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLC1A4",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "29989513",
+      "27193218",
+      "26138499",
+      "26041762",
+      "25930971"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Spastic tetraplegia, thin corpus callosum, and progressive microcephaly, 616657"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25198",
+      "gene_name": "solute carrier family 25 member 46",
+      "omim_gene": [
+        "610826"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SLC25A46",
+      "hgnc_symbol": "SLC25A46",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:110073837-110100857",
+            "ensembl_id": "ENSG00000164209"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:110738136-110765161",
+            "ensembl_id": "ENSG00000164209"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2006-09-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLC25A46",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26168012",
+      "28369803"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Neuropathy, hereditary motor and sensory, type VIB\t616505"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DYT18",
+        "DYT9"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11005",
+      "gene_name": "solute carrier family 2 member 1",
+      "omim_gene": [
+        "138140"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SLC2A1",
+      "hgnc_symbol": "SLC2A1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:43391052-43424530",
+            "ensembl_id": "ENSG00000117394"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:42925375-42959173",
+            "ensembl_id": "ENSG00000117394"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1994-11-18"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLC2A1",
+    "confidence_level": "3",
+    "penetrance": "unknown",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "11136715",
+      "21832227",
+      "18606970",
+      "27725288"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Developmental delay",
+      "seizure",
+      "paroxysmal choreoathetosis",
+      "spastic paraplegia",
+      "autosomal dominant, complicated hereditary spastic paraplegia (HSP)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0610",
+        "TAHCCP1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18514",
+      "gene_name": "spartin",
+      "omim_gene": [
+        "607111"
+      ],
+      "alias_name": [
+        "spartin"
+      ],
+      "gene_symbol": "SPART",
+      "hgnc_symbol": "SPART",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "13:36875775-36944317",
+            "ensembl_id": "ENSG00000133104"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "13:36301638-36370180",
+            "ensembl_id": "ENSG00000133104"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2017-05-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "SPART",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "12134148",
+      "18413476",
+      "20301556",
+      "20437587",
+      "27112432",
+      "28679690"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Troyer syndrome, OMIM:275900",
+      "Spastic paraplegia 20"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FSP2",
+        "ADPSP",
+        "KIAA1083"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11233",
+      "gene_name": "spastin",
+      "omim_gene": [
+        "604277"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SPAST",
+      "hgnc_symbol": "SPAST",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:32288680-32382706",
+            "ensembl_id": "ENSG00000021574"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:32063611-32157637",
+            "ensembl_id": "ENSG00000021574"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2005-03-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "SPAST",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26094131",
+      "23897027",
+      "10610178",
+      "10891911",
+      "11039577",
+      "34935948",
+      "39731306"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Eligibility statement prior genetic testing",
+      "Radboud University Medical Center, Nijmegen",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Expert list",
+      "UKGTN"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 4, autosomal dominant, OMIM:182601",
+      "hereditary spastic paraplegia 4, MONDO:0008438"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ21439"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11226",
+      "gene_name": "SPG11, spatacsin vesicle trafficking associated",
+      "omim_gene": [
+        "610844"
+      ],
+      "alias_name": [
+        "spatacsin"
+      ],
+      "gene_symbol": "SPG11",
+      "hgnc_symbol": "SPG11",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:44854894-44955876",
+            "ensembl_id": "ENSG00000104133"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:44562696-44663678",
+            "ensembl_id": "ENSG00000104133"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-10-08"
+    },
+    "entity_type": "gene",
+    "entity_name": "SPG11",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Stevanin et al. (2007)"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 11, autosomal recessive"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ACP33",
+        "GL010",
+        "BM-019",
+        "MAST"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20373",
+      "gene_name": "SPG21, maspardin",
+      "omim_gene": [
+        "608181"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SPG21",
+      "hgnc_symbol": "SPG21",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:65255362-65282648",
+            "ensembl_id": "ENSG00000090487"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:64963021-64990310",
+            "ensembl_id": "ENSG00000090487"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-04-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "SPG21",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Simpson et al. (2003)"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list",
+      "UKGTN",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Spastic Paraplegia, Recessive"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CAR",
+        "SPG5C"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11237",
+      "gene_name": "SPG7, paraplegin matrix AAA peptidase subunit",
+      "omim_gene": [
+        "602783"
+      ],
+      "alias_name": [
+        "paraplegin"
+      ],
+      "gene_symbol": "SPG7",
+      "hgnc_symbol": "SPG7",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:89557325-89624176",
+            "ensembl_id": "ENSG00000197912"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:89490917-89557768",
+            "ensembl_id": "ENSG00000197912"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1998-06-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "SPG7",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "9635427",
+      "16534102",
+      "17646629",
+      "18200586",
+      "20186691",
+      "22571692"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 7, autosomal recessive, OMIM:607259",
+      "hereditary spastic paraplegia 7, MONDO:0011803"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic (but BIALLELIC mutations cause a more SEVERE disease form), autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "TF6",
+        "FLJ36137",
+        "SPG57"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11758",
+      "gene_name": "TRK-fused gene",
+      "omim_gene": [
+        "602498"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TFG",
+      "hgnc_symbol": "TFG",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:100428205-100467810",
+            "ensembl_id": "ENSG00000114354"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:100709331-100748966",
+            "ensembl_id": "ENSG00000114354"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-06-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "TFG",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23479643",
+      "27492651",
+      "27601211",
+      "28124177",
+      "29971521",
+      "30467354",
+      "33767317"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 57, autosomal recessive, OMIM:615658"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "beta-5"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20774",
+      "gene_name": "tubulin beta 4A class IVa",
+      "omim_gene": [
+        "602662"
+      ],
+      "alias_name": [
+        "class IVa beta-tubulin"
+      ],
+      "gene_symbol": "TUBB4A",
+      "hgnc_symbol": "TUBB4A",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "19:6494330-6502859",
+            "ensembl_id": "ENSG00000104833"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "19:6494319-6502848",
+            "ensembl_id": "ENSG00000104833"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2011-10-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "TUBB4A",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "Expert Review"
+    ],
+    "phenotypes": [
+      "Dystonia 4, torsion, autosomal dominant \t128101",
+      "Leukodystrophy, hypomyelinating, 6 \t612438",
+      "ataxia"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:12461",
+      "gene_name": "ubiquitin associated protein 1",
+      "omim_gene": [
+        "609787"
+      ],
+      "alias_name": null,
+      "gene_symbol": "UBAP1",
+      "hgnc_symbol": "UBAP1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:34179003-34252521",
+            "ensembl_id": "ENSG00000165006"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:34179005-34252523",
+            "ensembl_id": "ENSG00000165006"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-08-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "UBAP1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "30929741"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Hereditary spastic paraplegia"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:28984",
+      "gene_name": "WASH complex subunit 5",
+      "omim_gene": [
+        "610657"
+      ],
+      "alias_name": [
+        "strumpellin"
+      ],
+      "gene_symbol": "WASHC5",
+      "hgnc_symbol": "WASHC5",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:126036502-126104082",
+            "ensembl_id": "ENSG00000164961"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:125024260-125091840",
+            "ensembl_id": "ENSG00000164961"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2016-10-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "WASHC5",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "17160902",
+      "20301727"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN",
+      "Expert list",
+      "Illumina TruGenome Clinical Sequencing Services"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 8, autosomal dominant, OMIM:603563"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "WIPI3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:25072",
+      "gene_name": "WD repeat domain 45B",
+      "omim_gene": [
+        "609226"
+      ],
+      "alias_name": null,
+      "gene_symbol": "WDR45B",
+      "hgnc_symbol": "WDR45B",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:80572438-80606429",
+            "ensembl_id": "ENSG00000141580"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:82614562-82648553",
+            "ensembl_id": "ENSG00000141580"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2013-01-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "WDR45B",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "21937992",
+      "28503735"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Neurodevelopmental disorder with spastic quadriplegia and brain abnormalities with or without seizures, OMIM:617977"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "KIAA0321"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:20761",
+      "gene_name": "zinc finger FYVE-type containing 26",
+      "omim_gene": [
+        "612012"
+      ],
+      "alias_name": [
+        "spastizin",
+        "FYVE-CENT"
+      ],
+      "gene_symbol": "ZFYVE26",
+      "hgnc_symbol": "ZFYVE26",
+      "hgnc_release": "2017-11-03T00:00:00",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:68194091-68283307",
+            "ensembl_id": "ENSG00000072121"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:67727374-67816590",
+            "ensembl_id": "ENSG00000072121"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-04-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "ZFYVE26",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "Hanein et al. (2008)"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "Radboud University Medical Center, Nijmegen",
+      "UKGTN",
+      "Illumina TruGenome Clinical Sequencing Services",
+      "Expert list"
+    ],
+    "phenotypes": [
+      "Spastic paraplegia 15, autosomal recessive, OMIM:270700"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 165,
+      "hash_id": "55ad019f22c1fc7042059038",
+      "name": "Hereditary spastic paraplegia",
+      "disease_group": "Neurology and neurodevelopmental disorders",
+      "disease_sub_group": "Motor Disorders of the CNS",
+      "status": "public",
+      "version": "1.314",
+      "version_created": "2025-03-12T16:49:48.289436Z",
+      "relevant_disorders": [],
+      "stats": {
+        "number_of_genes": 115,
+        "number_of_strs": 10,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "Rare Disease 100K",
+          "slug": "rare-disease-100k",
+          "description": "Rare Disease 100K"
+        }
+      ]
+    },
+    "transcript": null
+  }
+]

@@ -1,0 +1,3199 @@
+[
+  {
+    "gene_data": {
+      "alias": [
+        "JTK7",
+        "c-ABL",
+        "p150"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:76",
+      "gene_name": "ABL proto-oncogene 1, non-receptor tyrosine kinase",
+      "omim_gene": [
+        "189980"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ABL1",
+      "hgnc_symbol": "ABL1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:133589333-133763062",
+            "ensembl_id": "ENSG00000097007"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:130713946-130887675",
+            "ensembl_id": "ENSG00000097007"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "ABL1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "28288113"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "South West GLH",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Failure to thrive in infancy (HP:0001531)",
+      "Generalized joint laxity (HP:0002761)",
+      "Ascending aortic dilation (HP:0004970)",
+      "Congenital finger flexion contractures (HP:0005879)",
+      "Hypospadias (HP:0000047)",
+      "Pectus excavatum (HP:0000767)",
+      "Congenital heart defects and skeletal malformations syndrome, 617602",
+      "Scoliosis (HP:0002650)",
+      "Congenital septal defect (HP:0004760)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ACTSA"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:130",
+      "gene_name": "actin, alpha 2, smooth muscle, aorta",
+      "omim_gene": [
+        "102620"
+      ],
+      "alias_name": null,
+      "gene_symbol": "ACTA2",
+      "hgnc_symbol": "ACTA2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:90694831-90751147",
+            "ensembl_id": "ENSG00000107796"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:88935074-88991339",
+            "ensembl_id": "ENSG00000107796"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-12-07"
+    },
+    "entity_type": "gene",
+    "entity_name": "ACTA2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "17994018",
+      "26888179"
+    ],
+    "evidence": [
+      "North West GLH",
+      "South West GLH",
+      "London South GLH",
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "North West GLH"
+    ],
+    "phenotypes": [
+      "Aortic aneurysm, familial thoracic 6, 611788",
+      "Aortic aneurysm, familial thoracic 6 (611788)",
+      "Thoracic aortic aneurysm and dissection",
+      "Multisystemic smooth muscle dysfunction syndrome, 613834",
+      "Moyamoya disease 5 (614042)",
+      "Thoracic Aortic Aneurysms and Aortic Dissections",
+      "Multisystemic smooth muscle dysfunction syndrome (613834)",
+      "Moyamoya disease 5, 614042",
+      "Isolated familial thoracic aortic aneurysms and dissection"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "CASQ2BP1",
+        "BAH",
+        "JCTN",
+        "HAAH"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:757",
+      "gene_name": "aspartate beta-hydroxylase",
+      "omim_gene": [
+        "600582"
+      ],
+      "alias_name": [
+        "junctin",
+        "humbug",
+        "junctate"
+      ],
+      "gene_symbol": "ASPH",
+      "hgnc_symbol": "ASPH",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "8:62413116-62627155",
+            "ensembl_id": "ENSG00000198363"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "8:61500556-61714640",
+            "ensembl_id": "ENSG00000198363"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-06-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "ASPH",
+    "confidence_level": "3",
+    "penetrance": "unknown",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "35918038"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Traboulsi syndrome, OMIM:601552",
+      "facial dysmorphism-lens dislocation-anterior segment abnormalities-spontaneous filtering blebs syndrome, MONDO:0011106"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DSPG1",
+        "SLRR1A"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1044",
+      "gene_name": "biglycan",
+      "omim_gene": [
+        "301870"
+      ],
+      "alias_name": [
+        "biglycan proteoglycan"
+      ],
+      "gene_symbol": "BGN",
+      "hgnc_symbol": "BGN",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:152760397-152775012",
+            "ensembl_id": "ENSG00000182492"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:153494939-153509554",
+            "ensembl_id": "ENSG00000182492"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-07-18"
+    },
+    "entity_type": "gene",
+    "entity_name": "BGN",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "South West GLH",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "X-linked syndromic TAAD",
+      "syndromic thoracic aortic aneurysm and dissection"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HIP4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:1550",
+      "gene_name": "cystathionine-beta-synthase",
+      "omim_gene": [
+        "613381"
+      ],
+      "alias_name": null,
+      "gene_symbol": "CBS",
+      "hgnc_symbol": "CBS",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "21:44473301-44497053",
+            "ensembl_id": "ENSG00000160200"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "21:43053191-43076943",
+            "ensembl_id": "ENSG00000160200"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "CBS",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "747076",
+      "18799873",
+      "16733360",
+      "2041851",
+      "23525608",
+      "28980096"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "South West GLH",
+      "South West GLH"
+    ],
+    "phenotypes": [
+      "Marfan syndrome",
+      "Homocystinuria, B6-responsive and nonresponsive types, 236200"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "OI4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2197",
+      "gene_name": "collagen type I alpha 1 chain",
+      "omim_gene": [
+        "120150"
+      ],
+      "alias_name": null,
+      "gene_symbol": "COL1A1",
+      "hgnc_symbol": "COL1A1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "17:48260650-48278993",
+            "ensembl_id": "ENSG00000108821"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "17:50183289-50201632",
+            "ensembl_id": "ENSG00000108821"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "COL1A1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "14630726",
+      "26188975",
+      "35587586"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "South West GLH",
+      "London South GLH",
+      "South West GLH",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Ehlers-Danlos syndrome, arthrochalasia type, 1, OMIM:130060"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2201",
+      "gene_name": "collagen type III alpha 1 chain",
+      "omim_gene": [
+        "120180"
+      ],
+      "alias_name": null,
+      "gene_symbol": "COL3A1",
+      "hgnc_symbol": "COL3A1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:189839046-189877472",
+            "ensembl_id": "ENSG00000168542"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:188974320-189012746",
+            "ensembl_id": "ENSG00000168542"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "COL3A1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25758994",
+      "2243125",
+      "26888179"
+    ],
+    "evidence": [
+      "North West GLH",
+      "South West GLH",
+      "London South GLH",
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "North West GLH"
+    ],
+    "phenotypes": [
+      "Ehlers-Danlos syndrome, type IV, 130050",
+      "Loeys-Dietz syndrome",
+      "Ehlers-Danlos syndrome, vascular type (130050)"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2209",
+      "gene_name": "collagen type V alpha 1 chain",
+      "omim_gene": [
+        "120215"
+      ],
+      "alias_name": [
+        "alpha 1 type V collagen"
+      ],
+      "gene_symbol": "COL5A1",
+      "hgnc_symbol": "COL5A1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:137533620-137736686",
+            "ensembl_id": "ENSG00000130635"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:134641774-134844843",
+            "ensembl_id": "ENSG00000130635"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-02-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "COL5A1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "32938213",
+      "28868310",
+      "10946364",
+      "26188975"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "South West GLH",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Ehlers-Danlos syndrome, classic type, OMIM:130000",
+      "Fibromuscular dysplasia, multifocal, OMIM:619329"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:2210",
+      "gene_name": "collagen type V alpha 2 chain",
+      "omim_gene": [
+        "120190"
+      ],
+      "alias_name": [
+        "AB collagen"
+      ],
+      "gene_symbol": "COL5A2",
+      "hgnc_symbol": "COL5A2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "2:189896622-190044605",
+            "ensembl_id": "ENSG00000204262"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "2:189031896-189179879",
+            "ensembl_id": "ENSG00000204262"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "COL5A2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "28868310"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "South West GLH",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Ehlers-Danlos syndrome, classic type, 130000",
+      "multisystemic smooth muscle dysfunction syndrome"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FBLN4",
+        "UPH1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3219",
+      "gene_name": "EGF containing fibulin extracellular matrix protein 2",
+      "omim_gene": [
+        "604633"
+      ],
+      "alias_name": [
+        "fibulin 4"
+      ],
+      "gene_symbol": "EFEMP2",
+      "hgnc_symbol": "EFEMP2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "11:65633912-65641063",
+            "ensembl_id": "ENSG00000172638"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "11:65866441-65873592",
+            "ensembl_id": "ENSG00000172638"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2000-03-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "EFEMP2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "28868310",
+      "22440127",
+      "20019329",
+      "17937443"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "South West GLH",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Cutis laxa, autosomal recessive, type IB, 614437",
+      "aortic aneurysm"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "WBS",
+        "WS",
+        "SVAS"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3327",
+      "gene_name": "elastin",
+      "omim_gene": [
+        "130160"
+      ],
+      "alias_name": [
+        "tropoelastin",
+        "supravalvular aortic stenosis",
+        "Williams-Beuren syndrome"
+      ],
+      "gene_symbol": "ELN",
+      "hgnc_symbol": "ELN",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:73442119-73484237",
+            "ensembl_id": "ENSG00000049540"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:74027789-74069907",
+            "ensembl_id": "ENSG00000049540"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "ELN",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27866049",
+      "23250899",
+      "27080061",
+      "16085695"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "South West GLH",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Supravalvar aortic stenosis, 185500",
+      "Cutis laxa, autosomal dominant, 123700"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "EVEC",
+        "UP50",
+        "DANCE",
+        "ARMD3"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3602",
+      "gene_name": "fibulin 5",
+      "omim_gene": [
+        "604580"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FBLN5",
+      "hgnc_symbol": "FBLN5",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:92335756-92414331",
+            "ensembl_id": "ENSG00000140092"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:91869412-91947987",
+            "ensembl_id": "ENSG00000140092"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1999-06-25"
+    },
+    "entity_type": "gene",
+    "entity_name": "FBLN5",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "12189163",
+      "27089918",
+      "11805835",
+      "11805834",
+      "16153447"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "South West GLH",
+      "South West GLH"
+    ],
+    "phenotypes": [
+      "?Cutis laxa, autosomal dominant 2, OMIM:614434",
+      "Cutis laxa, autosomal recessive, type IA, OMIM:219100"
+    ],
+    "mode_of_inheritance": "BOTH monoallelic and biallelic, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MASS",
+        "OCTD",
+        "SGS"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3603",
+      "gene_name": "fibrillin 1",
+      "omim_gene": [
+        "134797"
+      ],
+      "alias_name": [
+        "Marfan syndrome",
+        "asprosin"
+      ],
+      "gene_symbol": "FBN1",
+      "hgnc_symbol": "FBN1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:48700503-48938046",
+            "ensembl_id": "ENSG00000166147"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:48408306-48645849",
+            "ensembl_id": "ENSG00000166147"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1987-09-11"
+    },
+    "entity_type": "gene",
+    "entity_name": "FBN1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26888179",
+      "20082464",
+      "7762551"
+    ],
+    "evidence": [
+      "North West GLH",
+      "South West GLH",
+      "London South GLH",
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "North West GLH"
+    ],
+    "phenotypes": [
+      "Weill-Marchesani syndrome 2, dominant, (608328)",
+      "Marfan syndrome (154700)",
+      "Ectopia lentis, familial (129600)",
+      "Marfan lipodystrophy syndrome (616914)",
+      "MASS syndrome (604308)",
+      "Stiff skin syndrome (184900)",
+      "Geleophysic dysplasia 2 (614185)",
+      "Marfan Syndrome",
+      "Aortic aneurysm, ascending, and dissection",
+      "ongenital contracturalarachnodactyly",
+      "Acromicric dysplasia (102370)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DA9"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3604",
+      "gene_name": "fibrillin 2",
+      "omim_gene": [
+        "612570"
+      ],
+      "alias_name": [
+        "fibrillin 5"
+      ],
+      "gene_symbol": "FBN2",
+      "hgnc_symbol": "FBN2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:127593601-127994878",
+            "ensembl_id": "ENSG00000138829"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:128257909-128659185",
+            "ensembl_id": "ENSG00000138829"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-08-21"
+    },
+    "entity_type": "gene",
+    "entity_name": "FBN2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25944730",
+      "29907982"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "South West GLH",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Congenital Contractural Arachnodactyly",
+      "Contractural arachnodactyly, congenital, 121050"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "FLJ20731",
+        "FKBP22"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:18625",
+      "gene_name": "FK506 binding protein 14",
+      "omim_gene": [
+        "614505"
+      ],
+      "alias_name": null,
+      "gene_symbol": "FKBP14",
+      "hgnc_symbol": "FKBP14",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "7:30050203-30066300",
+            "ensembl_id": "ENSG00000106080"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "7:30010587-30026684",
+            "ensembl_id": "ENSG00000106080"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2002-06-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "FKBP14",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22265013"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "South West GLH",
+      "South West GLH"
+    ],
+    "phenotypes": [
+      "Ehlers-Danlos syndrome, kyphoscoliotic type, 2 614557"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ABP-280"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:3754",
+      "gene_name": "filamin A",
+      "omim_gene": [
+        "300017"
+      ],
+      "alias_name": [
+        "actin binding protein 280",
+        "alpha filamin"
+      ],
+      "gene_symbol": "FLNA",
+      "hgnc_symbol": "FLNA",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "X:153576892-153603006",
+            "ensembl_id": "ENSG00000196924"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "X:154348524-154374638",
+            "ensembl_id": "ENSG00000196924"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-03-18"
+    },
+    "entity_type": "gene",
+    "entity_name": "FLNA",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "29334594",
+      "9883725",
+      "26188975",
+      "17172441"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "South West GLH",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Cardiac valvular dysplasia, X-linked, OMIM:314400",
+      "Heterotopia, periventricular, 1, OMIM:300049"
+    ],
+    "mode_of_inheritance": "X-LINKED: hemizygous mutation in males, monoallelic mutations in females may cause disease (may be less severe, later onset than males)",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "IMP8"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9853",
+      "gene_name": "importin 8",
+      "omim_gene": [
+        "605600"
+      ],
+      "alias_name": null,
+      "gene_symbol": "IPO8",
+      "hgnc_symbol": "IPO8",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:30781922-30848920",
+            "ensembl_id": "ENSG00000133704"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:30628988-30695986",
+            "ensembl_id": "ENSG00000133704"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2003-03-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "IPO8",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "34010604",
+      "34010605"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Loeys-Dietz syndrome-like",
+      "cardiovascular, neurologic, skeletal and immunologic abnormalities"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6664",
+      "gene_name": "lysyl oxidase",
+      "omim_gene": [
+        "153455"
+      ],
+      "alias_name": null,
+      "gene_symbol": "LOX",
+      "hgnc_symbol": "LOX",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "5:121398890-121413980",
+            "ensembl_id": "ENSG00000113083"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "5:122063195-122078360",
+            "ensembl_id": "ENSG00000113083"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1986-01-01"
+    },
+    "entity_type": "gene",
+    "entity_name": "LOX",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26838787",
+      "27432961"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "South West GLH",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Aortic aneurysm, familial thoracic 10, 617168",
+      "aortic aneurysm"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MAGP2",
+        "MP25"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:29673",
+      "gene_name": "microfibril associated protein 5",
+      "omim_gene": [
+        "601103"
+      ],
+      "alias_name": [
+        "microfibril-associated glycoprotein-2"
+      ],
+      "gene_symbol": "MFAP5",
+      "hgnc_symbol": "MFAP5",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "12:8789942-8815484",
+            "ensembl_id": "ENSG00000197614"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "12:8637346-8662888",
+            "ensembl_id": "ENSG00000197614"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-04-05"
+    },
+    "entity_type": "gene",
+    "entity_name": "MFAP5",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "South West GLH",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Aortic aneurysm, familial thoracic 9, 616166"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SMMHC",
+        "SMHC"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7569",
+      "gene_name": "myosin heavy chain 11",
+      "omim_gene": [
+        "160745"
+      ],
+      "alias_name": null,
+      "gene_symbol": "MYH11",
+      "hgnc_symbol": "MYH11",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "16:15797029-15950890",
+            "ensembl_id": "ENSG00000133392"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "16:15703172-15857033",
+            "ensembl_id": "ENSG00000133392"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-09-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "MYH11",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "17666408",
+      "16444274",
+      "27081537",
+      "26888179"
+    ],
+    "evidence": [
+      "North West GLH",
+      "South West GLH",
+      "London South GLH",
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "North West GLH"
+    ],
+    "phenotypes": [
+      "Aortic aneurysm, familial thoracic 4, 132900",
+      "Aortic aneurysm, familial thoracic 4 (132900)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MLCK",
+        "smMLCK",
+        "MYLK1",
+        "MLCK1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7590",
+      "gene_name": "myosin light chain kinase",
+      "omim_gene": [
+        "600922"
+      ],
+      "alias_name": [
+        "smooth muscle myosin light chain kinase"
+      ],
+      "gene_symbol": "MYLK",
+      "hgnc_symbol": "MYLK",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:123328896-123603178",
+            "ensembl_id": "ENSG00000065534"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:123610049-123884331",
+            "ensembl_id": "ENSG00000065534"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1995-07-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "MYLK",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "27586135",
+      "21055718",
+      "25907466"
+    ],
+    "evidence": [
+      "North West GLH",
+      "South West GLH",
+      "London South GLH",
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "North West GLH"
+    ],
+    "phenotypes": [
+      "Aortic aneurysm, familial thoracic 7, OMIM:613780"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:7881",
+      "gene_name": "notch 1",
+      "omim_gene": [
+        "190198"
+      ],
+      "alias_name": null,
+      "gene_symbol": "NOTCH1",
+      "hgnc_symbol": "NOTCH1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:139388896-139440314",
+            "ensembl_id": "ENSG00000148400"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:136494444-136545862",
+            "ensembl_id": "ENSG00000148400"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1992-02-13"
+    },
+    "entity_type": "gene",
+    "entity_name": "NOTCH1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "29907982",
+      "18593716",
+      "16729972",
+      "26820064"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "South West GLH",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Aortic valve disease 1, 109730"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "LH1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9081",
+      "gene_name": "procollagen-lysine,2-oxoglutarate 5-dioxygenase 1",
+      "omim_gene": [
+        "153454"
+      ],
+      "alias_name": [
+        "lysyl hydroxlase 1"
+      ],
+      "gene_symbol": "PLOD1",
+      "hgnc_symbol": "PLOD1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:11994262-12035595",
+            "ensembl_id": "ENSG00000083444"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:11934205-11975538",
+            "ensembl_id": "ENSG00000083444"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-12-14"
+    },
+    "entity_type": "gene",
+    "entity_name": "PLOD1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "South West GLH",
+      "London South GLH",
+      "South West GLH",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "kyphoscoliotic EDS",
+      "Ehlers-Danlos syndrome, type VI, 225400"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "STAG1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:14107",
+      "gene_name": "prostate transmembrane protein, androgen induced 1",
+      "omim_gene": [
+        "606564"
+      ],
+      "alias_name": [
+        "solid tumor-associated 1"
+      ],
+      "gene_symbol": "PMEPA1",
+      "hgnc_symbol": "PMEPA1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:56223448-56286592",
+            "ensembl_id": "ENSG00000124225"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:57648392-57711536",
+            "ensembl_id": "ENSG00000124225"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2008-04-03"
+    },
+    "entity_type": "gene",
+    "entity_name": "PMEPA1",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "36928819"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "Research"
+    ],
+    "phenotypes": [
+      "thoracic aortic aneurysm, MONDO:0005396",
+      "tall stature",
+      "dolichocephaly",
+      "abnormal axial skeletal morphology",
+      "pes planus",
+      "Loeys-Dietz syndrome, MONDO:0018954"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [
+      "gene-checked"
+    ],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "PGK",
+        "PKG"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:9414",
+      "gene_name": "protein kinase, cGMP-dependent, type I",
+      "omim_gene": [
+        "176894"
+      ],
+      "alias_name": null,
+      "gene_symbol": "PRKG1",
+      "hgnc_symbol": "PRKG1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "10:52750945-54058110",
+            "ensembl_id": "ENSG00000185532"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "10:50991358-52298350",
+            "ensembl_id": "ENSG00000185532"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1991-07-17"
+    },
+    "entity_type": "gene",
+    "entity_name": "PRKG1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23910461",
+      "30577811",
+      "27442293"
+    ],
+    "evidence": [
+      "NHS GMS",
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "South West GLH",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Aortic aneurysm, familial thoracic 8, 615436"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "SBP2"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:30972",
+      "gene_name": "SECIS binding protein 2",
+      "omim_gene": [
+        "607693"
+      ],
+      "alias_name": [
+        "Sec insertion sequence-binding protein 2"
+      ],
+      "gene_symbol": "SECISBP2",
+      "hgnc_symbol": "SECISBP2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:91933421-91974557",
+            "ensembl_id": "ENSG00000187742"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:89318506-89359662",
+            "ensembl_id": "ENSG00000187742"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-05-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "SECISBP2",
+    "confidence_level": "3",
+    "penetrance": "Complete",
+    "mode_of_pathogenicity": null,
+    "publications": [
+      "21084748",
+      "38042913"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "Literature"
+    ],
+    "phenotypes": [
+      "Thyroid hormone metabolism, abnormal, 1, OMIM:609698",
+      "thoracic aortic aneurysm"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:10896",
+      "gene_name": "SKI proto-oncogene",
+      "omim_gene": [
+        "164780"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SKI",
+      "hgnc_symbol": "SKI",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:2160134-2241558",
+            "ensembl_id": "ENSG00000157933"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:2228695-2310119",
+            "ensembl_id": "ENSG00000157933"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-06-22"
+    },
+    "entity_type": "gene",
+    "entity_name": "SKI",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "23023332"
+    ],
+    "evidence": [
+      "North West GLH",
+      "South West GLH",
+      "London South GLH",
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "North West GLH"
+    ],
+    "phenotypes": [
+      "Shprintzen-Goldberg Craniosynostosis Syndrome, 182212",
+      "Shprintzen-Goldberg syndrome (182212)",
+      "Marfan Syndrome, Thoracic Aortic Aneurysm & Dissection (TAAD), and Related Disorders"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "GLUT10"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:13444",
+      "gene_name": "solute carrier family 2 member 10",
+      "omim_gene": [
+        "606145"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SLC2A10",
+      "hgnc_symbol": "SLC2A10",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "20:45338126-45364965",
+            "ensembl_id": "ENSG00000197496"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "20:46709487-46736347",
+            "ensembl_id": "ENSG00000197496"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2001-04-02"
+    },
+    "entity_type": "gene",
+    "entity_name": "SLC2A10",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "22001912",
+      "16550171",
+      "25944730",
+      "17935213"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "South West GLH",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Arterial tortuosity syndrome, 208050",
+      "Marfan Syndrome, Thoracic Aortic Aneurysm & Dissection (TAAD), and Related Disorders"
+    ],
+    "mode_of_inheritance": "BIALLELIC, autosomal or pseudoautosomal",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "MADR2",
+        "JV18-1"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6768",
+      "gene_name": "SMAD family member 2",
+      "omim_gene": [
+        "601366"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SMAD2",
+      "hgnc_symbol": "SMAD2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "18:45357922-45457515",
+            "ensembl_id": "ENSG00000175387"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "18:47808957-47931146",
+            "ensembl_id": "ENSG00000175387"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-05-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "SMAD2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "South West GLH",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "arterial aneurysms and dissections"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "JV15-2",
+        "HsT17436"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6769",
+      "gene_name": "SMAD family member 3",
+      "omim_gene": [
+        "603109"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SMAD3",
+      "hgnc_symbol": "SMAD3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:67356101-67487533",
+            "ensembl_id": "ENSG00000166949"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:67063763-67195195",
+            "ensembl_id": "ENSG00000166949"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-05-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "SMAD3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "26888179",
+      "21217753",
+      "29392890"
+    ],
+    "evidence": [
+      "North West GLH",
+      "South West GLH",
+      "London South GLH",
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "North West GLH"
+    ],
+    "phenotypes": [
+      "Loeys Dietz syndrome, type 3 (613795)",
+      "Loeys Dietz syndrome, type 3, 613795"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "DPC4"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6770",
+      "gene_name": "SMAD family member 4",
+      "omim_gene": [
+        "600993"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SMAD4",
+      "hgnc_symbol": "SMAD4",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "18:48494410-48611415",
+            "ensembl_id": "ENSG00000141646"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "18:51028394-51085045",
+            "ensembl_id": "ENSG00000141646"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-05-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "SMAD4",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [],
+    "evidence": [
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "South West GLH",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Juvenile polyposis/hereditary hemorrhagic telangiectasia syndrome, 175050"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "HsT17432"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:6772",
+      "gene_name": "SMAD family member 6",
+      "omim_gene": [
+        "602931"
+      ],
+      "alias_name": null,
+      "gene_symbol": "SMAD6",
+      "hgnc_symbol": "SMAD6",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "15:66994566-67074338",
+            "ensembl_id": "ENSG00000137834"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "15:66702228-66782848",
+            "ensembl_id": "ENSG00000137834"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "2004-05-26"
+    },
+    "entity_type": "gene",
+    "entity_name": "SMAD6",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "30796334",
+      "28659821",
+      "30963242",
+      "39069920",
+      "40133303"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "NHS GMS",
+      "London South GLH",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Aortic valve disease 2 614823"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown",
+    "tags": [
+      "Q2_25_ demote_red",
+      "Q2_25_ NHS_review",
+      "Q2_25_expert_review"
+    ],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11768",
+      "gene_name": "transforming growth factor beta 2",
+      "omim_gene": [
+        "190220"
+      ],
+      "alias_name": [
+        "prepro-transforming growth factor beta-2"
+      ],
+      "gene_symbol": "TGFB2",
+      "hgnc_symbol": "TGFB2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "1:218519577-218617961",
+            "ensembl_id": "ENSG00000092969"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "1:218346235-218444619",
+            "ensembl_id": "ENSG00000092969"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-05-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "TGFB2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "29392890",
+      "22772368"
+    ],
+    "evidence": [
+      "North West GLH",
+      "South West GLH",
+      "London South GLH",
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "North West GLH"
+    ],
+    "phenotypes": [
+      "Loeys-Dietz syndrome 4, 614816",
+      "Loeys-Dietz syndrome 4 (614816)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11769",
+      "gene_name": "transforming growth factor beta 3",
+      "omim_gene": [
+        "190230"
+      ],
+      "alias_name": [
+        "prepro-transforming growth factor beta-3"
+      ],
+      "gene_symbol": "TGFB3",
+      "hgnc_symbol": "TGFB3",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "14:76424442-76449334",
+            "ensembl_id": "ENSG00000119699"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "14:75958099-75982991",
+            "ensembl_id": "ENSG00000119699"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1989-05-10"
+    },
+    "entity_type": "gene",
+    "entity_name": "TGFB3",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "25835445"
+    ],
+    "evidence": [
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "South West GLH",
+      "London South GLH"
+    ],
+    "phenotypes": [
+      "Loeys-Dietz syndrome 5, 615582",
+      "Arrhythmogenic right ventricular dysplasia 1, 107970"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [
+        "ALK-5",
+        "ACVRLK4",
+        "ALK5"
+      ],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11772",
+      "gene_name": "transforming growth factor beta receptor 1",
+      "omim_gene": [
+        "190181"
+      ],
+      "alias_name": [
+        "activin A receptor type II-like kinase, 53kDa"
+      ],
+      "gene_symbol": "TGFBR1",
+      "hgnc_symbol": "TGFBR1",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "9:101866320-101916474",
+            "ensembl_id": "ENSG00000106799"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "9:99104038-99154192",
+            "ensembl_id": "ENSG00000106799"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-09-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "TGFBR1",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "16928994",
+      "16791849",
+      "26888179"
+    ],
+    "evidence": [
+      "North West GLH",
+      "South West GLH",
+      "London South GLH",
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "North West GLH"
+    ],
+    "phenotypes": [
+      "Loeys Dietz syndrome, type 2A, 608967",
+      "Loeys-Dietz syndrome",
+      "Loeys Dietz syndrome, type 1A, 609192",
+      "Loeys Dietz syndrome, type 1A (609192)"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  },
+  {
+    "gene_data": {
+      "alias": [],
+      "biotype": "protein_coding",
+      "hgnc_id": "HGNC:11773",
+      "gene_name": "transforming growth factor beta receptor 2",
+      "omim_gene": [
+        "190182"
+      ],
+      "alias_name": null,
+      "gene_symbol": "TGFBR2",
+      "hgnc_symbol": "TGFBR2",
+      "hgnc_release": "2017-11-03",
+      "ensembl_genes": {
+        "GRch37": {
+          "82": {
+            "location": "3:30647994-30735634",
+            "ensembl_id": "ENSG00000163513"
+          }
+        },
+        "GRch38": {
+          "90": {
+            "location": "3:30606502-30694142",
+            "ensembl_id": "ENSG00000163513"
+          }
+        }
+      },
+      "hgnc_date_symbol_changed": "1993-09-30"
+    },
+    "entity_type": "gene",
+    "entity_name": "TGFBR2",
+    "confidence_level": "3",
+    "penetrance": null,
+    "mode_of_pathogenicity": "",
+    "publications": [
+      "16928994",
+      "16027248",
+      "26888179"
+    ],
+    "evidence": [
+      "North West GLH",
+      "South West GLH",
+      "London South GLH",
+      "Expert Review Green",
+      "South West GLH",
+      "London South GLH",
+      "North West GLH"
+    ],
+    "phenotypes": [
+      "Loeys-Dietz syndrome",
+      "Loeys Dietz syndrome, type 1B, 610168",
+      "Loeys Dietz syndrome, type 2 (610168)",
+      "Loeys Dietz syndrome, type 2B, 610380"
+    ],
+    "mode_of_inheritance": "MONOALLELIC, autosomal or pseudoautosomal, NOT imprinted",
+    "tags": [],
+    "panel": {
+      "id": 700,
+      "hash_id": null,
+      "name": "Thoracic aortic aneurysm or dissection (GMS)",
+      "disease_group": "",
+      "disease_sub_group": "",
+      "status": "public",
+      "version": "4.1",
+      "version_created": "2025-04-30T16:35:50.532929Z",
+      "relevant_disorders": [
+        "Thoracic aortic aneurysm and dissection",
+        "R125"
+      ],
+      "stats": {
+        "number_of_genes": 71,
+        "number_of_strs": 0,
+        "number_of_regions": 0
+      },
+      "types": [
+        {
+          "name": "GMS Rare Disease Virtual",
+          "slug": "gms-rare-disease-virtual",
+          "description": "This is a panel for the Genomic Medicine Service for an exome/genome/panel based test that requires a virtual gene panel for rare disease in the Test Directory."
+        },
+        {
+          "name": "GMS signed-off",
+          "slug": "gms-signed-off",
+          "description": "This panel has undergone review by a NHSE GMS disease specialist group and processes to be signed-off for use within the GMS."
+        }
+      ]
+    },
+    "transcript": null
+  }
+]
