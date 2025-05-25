@@ -1,7 +1,0 @@
-   3791 results/clinically_relevant_genes.tsv
-   5200 results/genes_excluded.tsv
-  30919 results/genes_filtered.tsv
-  36119 results/genes_unfiltered.tsv
-     40 results/panels_excluded.tsv
-    412 results/panels_filtered.tsv
-    452 results/panels_unfiltered.tsv

@@ -1,4 +1,5 @@
 import re
+from panelapp.panels.PanelDto import PanelDto
 
 
 class PanelFilter:
@@ -6,7 +7,7 @@ class PanelFilter:
     def __init__(self, filters):
         self.filters = filters
 
-    def filter(self, panels):
+    def filter(self, panels:list[PanelDto]) -> list[PanelDto]:
         return [
             item
             for item in panels

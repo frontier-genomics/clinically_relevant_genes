@@ -1,4 +1,5 @@
 
+from .genes.GeneDto import GeneDto
 from .genes.GeneFilter import GeneFilter
 from .genes.GeneApi import IGeneApi
 from .panels import PanelFilter
@@ -12,7 +13,7 @@ class Process:
         self.genes_api = genes_api
         self.filterGenes = filterGenes
 
-    def execute(self):
+    def execute(self)-> list[GeneDto]:
         print("🔵 Starting panel processing...")
 
         panels = self.panel_api.fetch_panels()

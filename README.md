@@ -28,6 +28,12 @@ Credit to the `Genomics England PanelApp`
 snakemake --cores 1
 ```
 
+- To execute the equivalent without snakemake
+```sh
+python -m panelapp.cli
+```
+
+
 - To execute the tests using `pytest`
 ```sh
 pytest
@@ -42,6 +48,8 @@ coverage report
 coverage lcov -o coverage.xml
 coverage html
 ```
+- Show coverage in vscode
+- press Ctrl+Shift+P → Coverage Gutters: Display Coverage
 
 ## Executing in a docker environment
 

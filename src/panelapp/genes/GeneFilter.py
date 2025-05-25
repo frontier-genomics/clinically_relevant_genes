@@ -1,4 +1,5 @@
 import re
+from panelapp.genes.GeneDto import GeneDto
 
 
 class GeneFilter:
@@ -6,8 +7,8 @@ class GeneFilter:
     def __init__(self, filters):
         self.filters = filters
 
-    def filter(self, genes):
-         return [
+    def filter(self, genes: list[GeneDto]) -> list[GeneDto]:
+        return [
             item
             for item in genes
             if not any(
