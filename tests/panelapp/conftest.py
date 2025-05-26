@@ -9,7 +9,7 @@ from panelapp.genes.GeneDto import GeneDto
 from panelapp.panels.PanelDto import PanelDto
 
 @pytest.fixture
-def gene_dto_factory():
+def gene_builder():
     def _factory(**overrides: Any) -> GeneDto:
         defaults = dict(
             panel_id=1,
@@ -26,7 +26,7 @@ def gene_dto_factory():
 
 
 @pytest.fixture
-def panel_dto_factory():
+def panel_builder():
     def _factory(**overrides: Any) -> PanelDto:
         defaults = dict(
             id=1,
