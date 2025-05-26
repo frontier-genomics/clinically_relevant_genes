@@ -32,6 +32,7 @@ snakemake --cores 4
 - To execute the equivalent without snakemake
 ```sh
 python -m panelapp.cli
+python -m omim.cli
 ```
 
 
