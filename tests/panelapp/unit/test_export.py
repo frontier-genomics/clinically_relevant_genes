@@ -16,7 +16,7 @@ def temp_dir_fixture():
     shutil.rmtree(temp_dir)  # Cleanup after tests
 
 
-def test_panels_can_be_written_to_a_file(temp_dir_fixture, panel_dto_factory):
+def test_panels_can_be_written_to_a_file(temp_dir_fixture, panel_builder):
     # arrange
     test_file = os.path.join(temp_dir_fixture, 'test_panels_write.tsv')
     now1= str(datetime.now())
@@ -24,7 +24,9 @@ def test_panels_can_be_written_to_a_file(temp_dir_fixture, panel_dto_factory):
     panels = [
         PanelDto('id1', 'name1','x','1',now1),
         PanelDto('id2', 'name2','x','1',now2),
-    ] # act
+    ] 
+    
+    # act
     PanelDto.write_to_csv(test_file, panels)
 
     # assert
