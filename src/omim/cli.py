@@ -1,15 +1,21 @@
 import pandas as pd
 
 def main():
-    # Load OMIM genemap file and HGNC gene list
-
-    input_file = "./omim/genemap2_march_2023.txt"
-    output_file = "./omim/genemap2_march_2023.csv"
     
-    header_lines = 4  # Number of header lines to skip
+    input_file = "./omim/omim_genemap2_march_2023.txt"
+    output_file = "./omim/omim_genemap2_march_2023.csv"
+
+    # Check if input file exists and has no comments
+    # Comments can be stripped with:
+    # grep -v ^# omim_genemap2_march_2023.txt > omim_genemap2_march_2023_tmp1.txt
+    with open(input_file, "r") as f:
+        for i, line in enumerate(f, 1):
+            if line.lstrip().startswith("#"):
+                raise Exception(f"Input file contains a comment line starting with '#' at line {i}")
+    
+    # Load OMIM genemap file and HGNC gene list
     genemap = pd.read_csv(input_file,
         sep="\t",
-        header=header_lines,
         names=[
             "chromosome", "genomic_position_start", "genomic_position_end",
             "cyto_location", "computed_cyto_location", "mim_number", "gene_symbols",
