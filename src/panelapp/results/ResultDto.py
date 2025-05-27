@@ -1,6 +1,7 @@
 from collections import defaultdict
 import csv
 from dataclasses import dataclass
+from datetime import datetime
 
 from panelapp.config import Config
 from panelapp.genes.GeneDto import GeneDto
@@ -65,6 +66,26 @@ class ResultDto:
         results.sort(key=lambda r: (r.hgnc_id, r.ensembl_gene_id, r.hgnc_symbol))
         return results
 
+    @staticmethod
+    def write_report(file:str, results: list["ResultDto"]):
+
+        duplicates = ResultDto.get_duplicates(results)
+        with open(file, 'w') as f:
+            f.write(f"Report generated at {datetime.now()}\n")
+            f.write(f"Validating {len(results)} results...\n")
+            f.write(f"Found {len(duplicates)} duplicate HGNC IDs:\n")
+        
+    @staticmethod
+    def get_duplicates(results: list["ResultDto"]) -> list[str]:
+        seen = set()
+        duplicates = set()
+        for result in results:
+            if result.hgnc_id in seen:
+                duplicates.add(result.hgnc_id)
+            else:
+                seen.add(result.hgnc_id)
+        return list(duplicates)
+    
     @staticmethod
     def read_from_csv(filename) -> list["ResultDto"]:
         rows = []

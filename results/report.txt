@@ -1,0 +1,3 @@
+Report generated at 2025-05-27 06:58:57.880579
+Validating 3790 results...
+Found 0 duplicate HGNC IDs:

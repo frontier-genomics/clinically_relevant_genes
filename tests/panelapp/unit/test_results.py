@@ -3,6 +3,23 @@ import json
 from panelapp.config import Config
 from panelapp.results.ResultDto import ResultDto
 
+def test_validate_duplicates(result_builder):
+    results = [
+        result_builder(hgnc_id="1"),
+        result_builder(hgnc_id="1")
+    ]
+    duplicates = ResultDto.get_duplicates(results)
+    assert len(duplicates) == 1
+    assert duplicates[0] == "1"
+
+def test_validate_unique(result_builder):
+    results = [
+        result_builder(hgnc_id="1"),
+        result_builder(hgnc_id="2")
+    ]
+    duplicates = ResultDto.get_duplicates(results)
+    assert len(duplicates) == 0
+
 def test_transform(gene_builder, panel_builder):
     # arrange
     panels = [
