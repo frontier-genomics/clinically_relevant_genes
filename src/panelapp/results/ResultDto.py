@@ -67,6 +67,16 @@ class ResultDto:
         return results
 
     @staticmethod
+    def handle_results(file:str, results: list["ResultDto"]):        
+        duplicates = ResultDto.get_duplicates(results)
+        if(len(duplicates)==0):
+            print("✅ No duplicate results found")
+            ResultDto.write_to_csv(file, results)
+        else:
+            print(f"⚠️ Found {len(duplicates)} duplicate results, writing to CSV")
+            ResultDto.write_to_csv(file, duplicates)
+
+    @staticmethod
     def write_report(file:str, results: list["ResultDto"]):
 
         duplicates = ResultDto.get_duplicates(results)
