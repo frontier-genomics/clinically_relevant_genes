@@ -34,6 +34,7 @@ class Process:
         results = ResultDto.transform(filtered_panels, all_filtered_genes)
         
         ResultDto.write_to_csv(Config.OUTPUT_FILE_NAME, results)
+        ResultDto.write_report(Config.REPORT_FILE_NAME, results)
 
         print("🟢 Processing complete")
         return results

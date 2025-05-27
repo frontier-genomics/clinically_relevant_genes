@@ -15,9 +15,10 @@ genes_unfiltered = "results/genes_unfiltered.tsv"
 genes_filtered = "results/genes_filtered.tsv"
 genes_excluded = "results/genes_excluded.tsv"
 clinically_relevant_genes = "results/clinically_relevant_genes.tsv"
-        
+report_txt = "results/report.txt"
+
 rule all:
-  input: clinically_relevant_genes, genes_excluded, panels_excluded
+  input: clinically_relevant_genes, report_txt, genes_excluded, panels_excluded
 
 # Download the panels via the API and write them to a file     
 rule download_panels:
@@ -86,11 +87,12 @@ rule filter_genes:
 
 rule generate_results:
     input:  rules.filter_panels.output, rules.filter_genes.output
-    output: clinically_relevant_genes
+    output: clinically_relevant_genes, report_txt
     run:
         file_panels = input[0]
         file_genes = input[1]
         file_out = output[0]
+        report_out = output[1]
 
         panels = PanelDto.read_from_csv(file_panels)
         print(f'Loaded {len(panels)} panels from {file_panels}')
@@ -100,8 +102,10 @@ rule generate_results:
 
         results = ResultDto.transform(panels, genes)
 
+        print(f'Generating csv')
         ResultDto.write_to_csv(file_out, results)
-        print(f'Extracted {len(results)} clinically relevant genes and written to {file_out}')
+        print(f'Generating report')
+        ResultDto.write_report(report_out, results)
 
 # Produce a difference report between the filtered and unfiltered panels
 rule diff_panels:

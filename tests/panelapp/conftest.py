@@ -1,12 +1,12 @@
 # tests/conftest.py
 
 import pytest
-import random
 from datetime import datetime
-from typing import Any, Optional
+from typing import Any
 
 from panelapp.genes.GeneDto import GeneDto
 from panelapp.panels.PanelDto import PanelDto
+from panelapp.results.ResultDto import ResultDto
 
 @pytest.fixture
 def gene_builder():
@@ -39,4 +39,20 @@ def panel_builder():
         )
         defaults.update(overrides)
         return PanelDto(**defaults)
+    return _factory
+
+
+@pytest.fixture
+def result_builder():
+    def _factory(**overrides: Any) -> ResultDto:
+        defaults = dict(
+            hgnc_id="HGNC:1234",
+            gene_symbol="GENE1",
+            hgnc_symbol="GENE1_B",
+            ensembl_gene_id="ENSG00000123456",
+            confidence_level=3,
+            panels="1;2;3"
+        )
+        defaults.update(overrides)
+        return ResultDto(**defaults)
     return _factory

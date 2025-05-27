@@ -18,4 +18,5 @@ class Config:
     CONFIDENCE_LEVEL = 3
 
     OUTPUT_FILE_NAME = "results.tsv"
+    REPORT_FILE_NAME = "results.txt"
     
