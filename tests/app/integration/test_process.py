@@ -1,7 +1,3 @@
-import dataclasses
-import json
-
-from app.config import Config
 from app.panelapp.GeneApi import GeneApi
 from app.hgnc.HgncApi import HgncApi
 from app.omim.OmimApi import OmimApi
@@ -10,7 +6,7 @@ from app.panelapp.PanelFilter import PanelFilter
 from app.panelapp.GeneFilter import GeneFilter
 from app.process import Process
 
-def test_process_with_no_filters_passthrough():
+def test_process_with_no_filters():
     
     hgncApi = HgncApi()
     omimApi = OmimApi()
