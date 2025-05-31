@@ -160,6 +160,8 @@ cython_debug/
 #.idea/
 .snakemake
 
+# Custom
+.cache
 *.tsv
 *.csv
 workspace.xml

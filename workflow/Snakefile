@@ -1,12 +1,12 @@
-from panelapp.config import Config
 from common import Files
-from panelapp.genes.GeneApi import GeneApi
-from panelapp.genes.GeneFilter import GeneFilter
-from panelapp.genes.GeneDto import GeneDto
-from panelapp.panels.PanelFilter import PanelFilter
-from panelapp.panels.PanelApi import PanelApi
-from panelapp.panels.PanelDto import PanelDto
-from panelapp.results.ResultDto import ResultDto
+from app.config import Config
+from app.panelapp.GeneApi import GeneApi
+from app.panelapp.GeneFilter import GeneFilter
+from app.panelapp.GeneDto import GeneDto
+from app.panelapp.PanelFilter import PanelFilter
+from app.panelapp.PanelApi import PanelApi
+from app.panelapp.PanelDto import PanelDto
+from app.panelapp.GenePanelsDto import GenePanelsDto
 
 panels_unfiltered = "results/panels_unfiltered.tsv" 
 panels_filtered = "results/panels_filtered.tsv"
@@ -14,10 +14,10 @@ panels_excluded = "results/panels_excluded.tsv"
 genes_unfiltered = "results/genes_unfiltered.tsv"
 genes_filtered = "results/genes_filtered.tsv"
 genes_excluded = "results/genes_excluded.tsv"
-clinically_relevant_genes = "results/clinically_relevant_genes.tsv"
+gene_panels = "results/gene_panels.tsv"
 
 rule all:
-  input: clinically_relevant_genes, genes_excluded, panels_excluded
+  input: gene_panels, genes_excluded, panels_excluded
 
 # Download the panels via the API and write them to a file     
 rule download_panels:
@@ -84,9 +84,9 @@ rule filter_genes:
         GeneDto.write_to_csv(file_out, results)
         print(f'Filtered down to {len(results)} and written to {file_out}')
 
-rule generate_results:
+rule generate_gene_panels:
     input:  rules.filter_panels.output, rules.filter_genes.output
-    output: clinically_relevant_genes
+    output: gene_panels
     run:
         file_panels = input[0]
         file_genes = input[1]
@@ -98,9 +98,8 @@ rule generate_results:
         genes = GeneDto.read_from_csv(file_genes)
         print(f'Loaded {len(genes)} genes from {file_genes}')
 
-        results = ResultDto.transform(panels, genes)
-
-        ResultDto.handle_results(file_out, results)
+        genePanels = GenePanelsDto.combine(panels, genes)
+        GenePanelsDto.write_to_csv(file_out, genePanels)
 
 # Produce a difference report between the filtered and unfiltered panels
 rule diff_panels:

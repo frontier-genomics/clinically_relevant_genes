@@ -31,8 +31,13 @@ snakemake --cores 4
 
 - To execute the equivalent without snakemake
 ```sh
-python -m panelapp.cli
-python -m omim.cli
+python -m app.cli
+```
+
+- The log level can be configured via the `LOG_LEVEL` env var
+```sh
+LOG_LEVEL=DEBUG python -m app.cli
+LOG_LEVEL=INFO python -m app.cli
 ```
 
 
