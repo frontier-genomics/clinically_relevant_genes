@@ -20,7 +20,7 @@ def main():
 
     hgncApi = HgncApi()
     
-    omimApi = OmimTransformer("files/omim_unprocessed.tsv", "results/omim_processed.tsv")
+    omimApi = OmimTransformer(".files/omim_unprocessed.tsv", "results/omim_processed.tsv")
     
     panelApi = PanelApi()
     genesApi = GeneApi()
