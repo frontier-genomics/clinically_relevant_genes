@@ -20,6 +20,6 @@ class HgncApi:
             with open(file, "wb") as f:
                 f.write(response.content)
             log.debug(f"Downloaded and saved to {file}")
-        records = HgncDto.read_gene_tsv(file)
+        records = HgncDto.read_from_file(file)
         log.debug(f"Read {len(records)}")
         return records

@@ -1,27 +1,25 @@
 import logging
-import os
 import pandas as pd
+
+from app.omim.OmimDto import OmimDto
+
 log = logging.getLogger(__name__)
 
-class OmimApi:
-    
-    @staticmethod
-    def download():
-        # TODO: Can download be implemented ?
-        file = os.path.join(".cache", f"omim.tsv")
-        if os.path.exists(file):
-            log.debug("Cache hit, using existing file: %s", file)
-            return file
-            
-        log.debug("Cache miss, downloading...")
-        # todo: download and write to cache_file
-        raise ValueError("Not implemented")
- 
-    @staticmethod
-    def process(input_file: str, output_file:str):
+class OmimTransformer:
+    # init with input file
+    def __init__(self,input_file: str, output_file: str):
+        self.input_file = input_file
+        self.output_file = output_file
+
+    def transform(self) -> list[OmimDto]:
+        input_file = self.input_file
+        output_file = self.output_file
+        log.debug("Transforming %s to %s", input_file, output_file)
+
         # Check if input file exists and has no comments
         # Comments can be stripped with:
         # grep -v ^# omim_genemap2_march_2023.txt > omim_genemap2_march_2023_tmp1.txt
+        
         with open(input_file, "r") as f:
             for i, line in enumerate(f, 1):
                 if line.lstrip().startswith("#"):
@@ -93,5 +91,8 @@ class OmimApi:
 
         # Save to file
         output_columns = ["mim_number", "approved_gene_symbol", "entrez_gene_id", "ensembl_gene_id"]
+
+        log.debug("Processed OMIM data with %s records", len(final_list))
         final_list[output_columns].to_csv(output_file, index=False)
-        return output_file
+
+        return OmimDto.read_from_file(output_file)

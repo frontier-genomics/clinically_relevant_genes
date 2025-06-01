@@ -1,5 +1,10 @@
+import shutil
 from common import Files
 from app.config import Config
+# hgnc
+from app.hgnc.HgncApi import HgncApi
+from app.hgnc.HgncDto import HgncDto
+# panelapp
 from app.panelapp.GeneApi import GeneApi
 from app.panelapp.GeneFilter import GeneFilter
 from app.panelapp.GeneDto import GeneDto
@@ -7,6 +12,11 @@ from app.panelapp.PanelFilter import PanelFilter
 from app.panelapp.PanelApi import PanelApi
 from app.panelapp.PanelDto import PanelDto
 from app.panelapp.GenePanelsDto import GenePanelsDto
+# omim
+from app.omim.OmimTransformer import OmimTransformer
+from app.omim.OmimDto import OmimDto
+# combined
+from app.combined.CombinedDto import CombinedDto
 
 panels_unfiltered = "results/panels_unfiltered.tsv" 
 panels_filtered = "results/panels_filtered.tsv"
@@ -15,9 +25,22 @@ genes_unfiltered = "results/genes_unfiltered.tsv"
 genes_filtered = "results/genes_filtered.tsv"
 genes_excluded = "results/genes_excluded.tsv"
 gene_panels = "results/gene_panels.tsv"
+omim_unprocessed = "results/omim_unprocessed.tsv"
+omim_processed = "results/omim_processed.tsv"
+hgnc_downloaded = "results/hgnc_downloaded.tsv"
+results = "results/results.tsv"
 
 rule all:
-  input: gene_panels, genes_excluded, panels_excluded
+  input: results, omim_processed, hgnc_downloaded, gene_panels, genes_excluded, panels_excluded
+
+rule download_hgnc:
+    output: hgnc_downloaded
+    run:
+        print("Downloading HGNC data...")
+        file_out = output[0]
+        api = HgncApi()
+        records = api.download()
+        HgncDto.write_to_file(file_out, records)
 
 # Download the panels via the API and write them to a file     
 rule download_panels:
@@ -84,22 +107,6 @@ rule filter_genes:
         GeneDto.write_to_csv(file_out, results)
         print(f'Filtered down to {len(results)} and written to {file_out}')
 
-rule generate_gene_panels:
-    input:  rules.filter_panels.output, rules.filter_genes.output
-    output: gene_panels
-    run:
-        file_panels = input[0]
-        file_genes = input[1]
-        file_out = output[0]
-
-        panels = PanelDto.read_from_csv(file_panels)
-        print(f'Loaded {len(panels)} panels from {file_panels}')
-
-        genes = GeneDto.read_from_csv(file_genes)
-        print(f'Loaded {len(genes)} genes from {file_genes}')
-
-        genePanels = GenePanelsDto.combine(panels, genes)
-        GenePanelsDto.write_to_csv(file_out, genePanels)
 
 # Produce a difference report between the filtered and unfiltered panels
 rule diff_panels:
@@ -122,3 +129,65 @@ rule diff_genes:
         file_diff = output[0]
 
         Files.diff(file_in, file_out, file_diff)
+
+rule generate_gene_panels:
+    input:  rules.filter_panels.output, rules.filter_genes.output
+    output: gene_panels
+    run:
+        file_panels = input[0]
+        file_genes = input[1]
+        file_out = output[0]
+
+        panels = PanelDto.read_from_csv(file_panels)
+        print(f'Loaded {len(panels)} panels from {file_panels}')
+
+        genes = GeneDto.read_from_csv(file_genes)
+        print(f'Loaded {len(genes)} genes from {file_genes}')
+
+        genePanels = GenePanelsDto.combine(panels, genes)
+        GenePanelsDto.write_to_csv(file_out, genePanels)
+
+rule download_omim:
+    output: omim_unprocessed
+    run:
+        file_out = output[0]
+        print("Downloading OMIM data...")
+        shutil.copyfile("./files/omim_unprocessed.tsv", file_out)
+        
+
+rule process_omim:
+    input: omim_unprocessed
+    output: omim_processed
+    run:
+        file_out_unprocessed = input[0]
+        file_out_processed = output[0]
+
+        transformer = OmimTransformer(file_out_unprocessed, file_out_processed)
+        transformer.transform()
+
+# combine when gene panels, omim and hgnc are ready
+rule combine:
+    input: 
+        rules.download_hgnc.output, 
+        rules.process_omim.output,
+        rules.generate_gene_panels.output
+    output: results
+    run:
+        file_hgnc = input[0]
+        file_omim = input[1]
+        file_gene_panels = input[2]
+        
+        file_out = output[0]
+
+        hgnc_records = HgncDto.read_from_file(file_hgnc)
+        print(f'Loaded {len(hgnc_records)} HGNC records from {file_hgnc}')
+
+        gene_panels = GenePanelsDto.read_from_csv(file_gene_panels)
+        print(f'Loaded {len(gene_panels)} gene panels from {file_gene_panels}')
+
+        omim_data = OmimDto.read_from_file(file_omim)
+        print(f'Loaded {len(omim_data)} OMIM entries from {file_omim}')
+
+        combined_results = CombinedDto.combine(hgnc_records, omim_data, gene_panels)
+        CombinedDto.write_to_combined_file(file_out, combined_results)
+        print(f'Combined results written to {file_out}')

@@ -24,7 +24,7 @@ class GenePanelsDto:
         if not panels or not genes:
             raise ValueError("Both panels and genes must be provided for transformation.")
 
-        log.info(f"🔍 Combining {len(panels)} panels and {len(genes)} genes into gene panels...")
+        log.debug(f"🔍 Combining {len(panels)} panels and {len(genes)} genes into gene panels...")
 
         # Build a lookup for PanelDto by ID for quick access
         panel_lookup = {panel.id: panel for panel in panels}

@@ -14,8 +14,8 @@ class IPanelApi(ABC):
         pass
 
 class PanelApi(IPanelApi):
-    def __init__(self, cache_file=".cache/panels.json"):
-        self.cache_file = cache_file
+    def __init__(self):
+        self.cache_file = ".cache/panels.json"
         os.makedirs(os.path.dirname(self.cache_file), exist_ok=True)
 
     def fetch_panels(self) -> list[PanelDto]:
@@ -31,11 +31,13 @@ class PanelApi(IPanelApi):
         return [PanelDto.read_from_json(item) for item in records]
 
     def __read_from_cache(self):
+        log.debug(f"Reading from cache file: {self.cache_file}")
         with open(self.cache_file, "r") as f:
             records = json.load(f)
         return records
 
     def __write_to_cache(self, raw_data):
+        log.debug(f"Writing to cache file: {self.cache_file}")
         with open(self.cache_file, "w") as f:
             json.dump(raw_data, f, indent=2)
 
