@@ -1,8 +1,7 @@
-from collections import defaultdict
 import csv
-from dataclasses import dataclass
-from datetime import datetime
 import logging
+from collections import defaultdict
+from dataclasses import dataclass
 
 from app.config import Config
 from .GeneDto import GeneDto

@@ -25,7 +25,7 @@ genes_unfiltered = "results/genes_unfiltered.tsv"
 genes_filtered = "results/genes_filtered.tsv"
 genes_excluded = "results/genes_excluded.tsv"
 gene_panels = "results/gene_panels.tsv"
-omim_unprocessed = ".files/omim_unprocessed.tsv"
+omim_unprocessed = ".files/omim_genemap2_march_2023.txt"
 omim_processed = "results/omim_processed.tsv"
 hgnc_downloaded = "results/hgnc_downloaded.tsv"
 results = "results/results.tsv"
@@ -152,7 +152,7 @@ rule download_omim:
     run:
         file_out = output[0]
         print("Downloading OMIM data...")
-        shutil.copyfile(".files/omim_unprocessed.tsv", file_out)
+        shutil.copyfile(".files/omim_genemap2_march_2023.txt", file_out)
         
 
 rule process_omim:

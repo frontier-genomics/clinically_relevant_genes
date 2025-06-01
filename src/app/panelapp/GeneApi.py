@@ -2,18 +2,12 @@ import logging
 import os
 import json
 import requests
-from abc import ABC, abstractmethod
 from ..config import Config
 from .GeneDto import GeneDto
 
 log = logging.getLogger(__name__)
 
-class IGeneApi(ABC):
-    @abstractmethod
-    def fetch_genes(self, panelId: int) -> list[GeneDto]:
-        pass
-
-class GeneApi(IGeneApi):
+class GeneApi():
     def __init__(self):
         self.cache_dir = ".cache/genes"
         os.makedirs(self.cache_dir, exist_ok=True)

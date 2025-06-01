@@ -1,15 +1,14 @@
 import logging
 import os
-from app.hgnc.HgncApi import HgncApi
-from app.combined.CombinedDto import CombinedDto
-from app.omim.OmimTransformer import OmimTransformer
-from app.panelapp.GenePanelsProcessor import GenePanelsProcessor
-
 from .config import Config
+from .hgnc.HgncApi import HgncApi
+from .omim.OmimTransformer import OmimTransformer
+from .combined.CombinedDto import CombinedDto
 from .panelapp.GeneApi import GeneApi
 from .panelapp.GeneFilter import GeneFilter
 from .panelapp.PanelApi import PanelApi
 from .panelapp.PanelFilter import PanelFilter
+from .panelapp.GenePanelsProcessor import GenePanelsProcessor
 from .process import Process
 log = logging.getLogger(__name__)
 
@@ -20,7 +19,7 @@ def main():
 
     hgncApi = HgncApi()
     
-    omimApi = OmimTransformer(".files/omim_unprocessed.tsv", "results/omim_processed.tsv")
+    omimApi = OmimTransformer(".files/omim_genemap2_march_2023.txt", "results/omim_processed.tsv")
     
     panelApi = PanelApi()
     genesApi = GeneApi()

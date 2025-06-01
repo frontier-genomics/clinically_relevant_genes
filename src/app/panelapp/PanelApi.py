@@ -2,18 +2,12 @@ import logging
 import os
 import json
 import requests
-from abc import ABC, abstractmethod
 from ..config import Config
 from .PanelDto import PanelDto
 
 log = logging.getLogger(__name__)
 
-class IPanelApi(ABC):
-    @abstractmethod
-    def fetch_panels(self) -> list[PanelDto]:
-        pass
-
-class PanelApi(IPanelApi):
+class PanelApi():
     def __init__(self):
         self.cache_file = ".cache/panels.json"
         os.makedirs(os.path.dirname(self.cache_file), exist_ok=True)

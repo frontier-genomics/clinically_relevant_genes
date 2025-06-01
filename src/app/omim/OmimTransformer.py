@@ -1,7 +1,6 @@
 import logging
 import pandas as pd
-
-from app.omim.OmimDto import OmimDto
+from .OmimDto import OmimDto
 
 log = logging.getLogger(__name__)
 

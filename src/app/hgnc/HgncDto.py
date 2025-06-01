@@ -1,6 +1,5 @@
 import csv
 from dataclasses import asdict, dataclass
-import os
 from typing import List, Optional
 
 

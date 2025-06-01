@@ -1,9 +1,8 @@
 import csv
 import logging
+from dataclasses import asdict, dataclass, fields
 from typing import Optional
 from app.hgnc.HgncDto import HgncDto
-from dataclasses import asdict, dataclass, fields
-
 from app.omim.OmimDto import OmimDto
 from app.panelapp.GenePanelsDto import GenePanelsDto
 

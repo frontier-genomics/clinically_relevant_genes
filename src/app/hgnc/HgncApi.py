@@ -1,7 +1,7 @@
 import logging
 import os
 import requests
-from app.hgnc.HgncDto import HgncDto
+from .HgncDto import HgncDto
 
 log = logging.getLogger(__name__)
 

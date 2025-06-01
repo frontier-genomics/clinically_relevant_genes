@@ -1,6 +1,6 @@
 import logging
 from app.hgnc.HgncApi import HgncApi
-from app.combined.HgncExtendedDto import CombinedDto
+from app.combined.CombinedDto import CombinedDto
 from app.omim.OmimTransformer import OmimTransformer
 from app.panelapp.GenePanelsProcessor import GenePanelsProcessor
 log = logging.getLogger(__name__)
