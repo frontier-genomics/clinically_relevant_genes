@@ -15,7 +15,7 @@ class CombinedDto(HgncDto):
 
     @staticmethod
     def combine(hgnc_records:list[HgncDto], omim_records:list[OmimDto], gene_panels:list[GenePanelsDto])->list["CombinedDto"]:
-        log.info("Combining")
+        log.debug("Combining")
         omim_entrez_ids = {x.entrez_gene_id for x in omim_records if x.entrez_gene_id}
         omim_ensembl_gene_ids = {x.ensembl_gene_id for x in omim_records if x.ensembl_gene_id}
         hgnc_hgnc_ids = {x.hgnc_id for x in gene_panels if x.hgnc_id}

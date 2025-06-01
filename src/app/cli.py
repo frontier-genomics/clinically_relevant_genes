@@ -15,24 +15,22 @@ log = logging.getLogger(__name__)
 def main():
     log_level = os.environ.get("LOG_LEVEL", "INFO").upper()
     logging.basicConfig(level=getattr(logging, log_level))
-    log.info("Initializing APIs and filters...")
 
+    log.info("🔵 Initialising...")
     hgncApi = HgncApi()
-    
     omimApi = OmimTransformer(".files/omim_genemap2_march_2023.txt", "results/omim_processed.tsv")
-    
     panelApi = PanelApi()
     genesApi = GeneApi()
     panelFilter = PanelFilter(Config.EXCLUDE_PANELS)
     geneFilter = GeneFilter(Config.EXCLUDE_GENES)
     genePanelProcessor = GenePanelsProcessor(panelApi, panelFilter, genesApi, geneFilter)
-    
-    log.info("Starting processing...")
-    process = Process (omimApi, hgncApi, genePanelProcessor)
+    process = Process(omimApi, hgncApi, genePanelProcessor)
+    log.info("🟢 Initialisation complete.")
+
+    log.info("🔵 Starting processing...")
     results = process.execute()
-    log.info(f"Processing complete.")
-    
     CombinedDto.write_to_combined_file("results/output.tsv", results)
+    log.info(f"🟢 Processing complete.")
 
 
 if __name__ == "__main__":
