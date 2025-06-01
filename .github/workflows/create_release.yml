@@ -33,8 +33,13 @@ jobs:
       - name: Build Docker Image
         run: docker build -t genes .
 
-      - name: Run Docker Image
-        run: docker run --rm -v "/$(pwd)/results:/app/results" genes
+      - name: Run Docker Image (with cache)
+        run: |
+          docker run \
+            --rm \
+            -v "/$(pwd)/.cache:/app/.cache" \
+            -v "/$(pwd)/.files:/app/.files" \
+            -v "/$(pwd)/results:/app/results" genes
 
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
