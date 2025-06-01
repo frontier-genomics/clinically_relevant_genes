@@ -12,7 +12,7 @@ class OmimDto:
 
     @staticmethod
     def read_from_file(file_path: str) -> List["OmimDto"]:
-        items = []
+        items:list[OmimDto] = []
         with open(file_path, newline='', encoding='utf-8') as f:
             reader = csv.DictReader(f, delimiter='\t')
             for row in reader:

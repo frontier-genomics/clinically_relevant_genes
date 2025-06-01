@@ -1,24 +1,31 @@
 # tests/conftest.py
 
+import random
+import string
 import pytest
-from datetime import datetime
 from typing import Any
-
+from app.hgnc.HgncDto import HgncDto
+from app.omim.OmimDto import OmimDto
 from app.panelapp.GeneDto import GeneDto
 from app.panelapp.PanelDto import PanelDto
 from app.panelapp.GenePanelsDto import GenePanelsDto
+
+
+@staticmethod
+def random_str(length: int = 8)->str:
+    return ''.join(random.choices(string.ascii_letters + string.digits, k=length))
 
 @pytest.fixture
 def gene_builder():
     def _factory(**overrides: Any) -> GeneDto:
         defaults = dict(
             panel_id=1,
-            hgnc_id="HGNC:1234",
-            gene_symbol="GENE1",
-            hgnc_symbol="GENE1",
-            ensembl_gene_id="ENSG00000123456",
-            location="chr1:123456-123789",
-            mode="monoallelic"
+            hgnc_id=random_str(),
+            gene_symbol=random_str(),
+            hgnc_symbol=random_str(),
+            ensembl_gene_id=random_str(),
+            location=random_str(),
+            mode=random_str()
         )
         defaults.update(overrides)
         return GeneDto(**defaults)
@@ -30,12 +37,12 @@ def panel_builder():
     def _factory(**overrides: Any) -> PanelDto:
         defaults = dict(
             id=1,
-            name="Test Panel",
-            status="public",
-            version="1.0",
-            version_created=str(datetime.now()),
-            disease_group="Skeletal disorders",
-            disease_sub_group="Skeletal dysplasias"
+            name=random_str(),
+            status=random_str(),
+            version=random_str(),
+            version_created=random_str(),
+            disease_group=random_str(),
+            disease_sub_group=random_str()
         )
         defaults.update(overrides)
         return PanelDto(**defaults)
@@ -52,6 +59,73 @@ def result_builder():
             ensembl_gene_id="ENSG00000123456",
             confidence_level=3,
             panels="1;2;3"
+        )
+        defaults.update(overrides)
+        return GenePanelsDto(**defaults)
+    return _factory
+
+
+@pytest.fixture
+def hgnc_dto_builder():
+    def _factory(**overrides: Any) -> HgncDto:
+        defaults = dict(
+            hgnc_id=random_str(),
+            symbol=random_str(),
+            name=random_str(),
+            locus_group=random_str(),
+            locus_type=random_str(),
+            status=random_str(),
+            location=random_str(),
+            location_sortable=random_str(),
+            alias_symbol=random_str(),
+            alias_name=random_str(),
+            prev_symbol=random_str(),
+            prev_name=random_str(),
+            gene_group=random_str(),
+            gene_group_id=random_str(),
+            date_approved_reserved=random_str(),
+            date_symbol_changed=random_str(),
+            date_name_changed=random_str(),
+            date_modified=random_str(),
+            entrez_id=random_str(),
+            ensembl_gene_id=random_str(),
+            vega_id=random_str(),
+            ucsc_id=random_str(),
+            ena=random_str(),
+            refseq_accession=random_str(),
+            ccds_id=random_str(),
+            uniprot_ids=random_str(),
+            pubmed_id=random_str(),
+        )
+        defaults.update(overrides)
+        return HgncDto(**defaults)
+    return _factory
+
+
+@pytest.fixture
+def omim_dto_builder():
+    def _factory(**overrides: Any) -> OmimDto:
+        defaults = dict(
+            mim_number=random_str(),
+            approved_gene_symbol=random_str(),
+            entrez_gene_id=random_str(),
+            ensembl_gene_id=random_str()
+        )
+        defaults.update(overrides)
+        return OmimDto(**defaults)
+    return _factory
+
+
+@pytest.fixture
+def gene_panels_dto_builder():
+    def _factory(**overrides: Any) -> GenePanelsDto:
+        defaults = dict(
+            hgnc_id=random_str(),
+            gene_symbol=random_str(),
+            hgnc_symbol =random_str(),
+            ensembl_gene_id=random_str(),
+            confidence_level =random_str(),
+            panels=random_str()
         )
         defaults.update(overrides)
         return GenePanelsDto(**defaults)

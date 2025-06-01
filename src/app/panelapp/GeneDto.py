@@ -29,7 +29,7 @@ class GeneDto:
         )
 
     @staticmethod
-    def read_from_csv(filename) -> list["GeneDto"]:
+    def read_from_csv(filename :str) -> list["GeneDto"]:
         rows = []
         with open(filename, 'r') as file:
             reader = csv.reader(file, delimiter='\t')
