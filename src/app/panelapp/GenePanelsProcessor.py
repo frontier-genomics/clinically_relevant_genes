@@ -1,9 +1,9 @@
 import logging
 from .PanelFilter import PanelFilter
-from .PanelApi import IPanelApi, PanelApi
+from .PanelApi import PanelApi
 from .GeneDto import GeneDto
 from .GeneFilter import GeneFilter
-from .GeneApi import GeneApi, IGeneApi
+from .GeneApi import GeneApi
 from .GenePanelsDto import GenePanelsDto
 log = logging.getLogger(__name__)
 
