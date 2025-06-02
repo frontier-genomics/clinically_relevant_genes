@@ -32,7 +32,9 @@ class CombinedDto(HgncDto):
             if hgnc_record.hgnc_id in hgnc_hgnc_ids or hgnc_record.ensembl_gene_id in hgnc_ensemble_gene_ids:
                 in_hgnc = True
             result = CombinedDto(**asdict(hgnc_record), in_omim=in_omim, in_hgnc=in_hgnc)
-            results.append(result)            
+            if in_hgnc or in_omim:
+                log.debug(f"Found in both OMIM and PanelApp: {result.hgnc_id} - {result.symbol}")
+                results.append(result)
         return results
 
     @staticmethod
