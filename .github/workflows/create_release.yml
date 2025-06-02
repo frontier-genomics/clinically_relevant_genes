@@ -38,7 +38,7 @@ jobs:
           docker run \
             --rm \
             -v "/$(pwd)/.cache:/app/.cache" \
-            -v "/$(pwd)/.files:/app/.files" \
+            -v "/$(pwd)/files:/app/files" \
             -v "/$(pwd)/results:/app/results" genes
 
       - name: Upload artifacts
