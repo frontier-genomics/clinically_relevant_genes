@@ -1,3 +1,2 @@
 .cache/** filter=lfs diff=lfs merge=lfs -text
-.files/** filter=lfs diff=lfs merge=lfs -text
-.results/** filter=lfs diff=lfs merge=lfs -text
+files/** filter=lfs diff=lfs merge=lfs -text
