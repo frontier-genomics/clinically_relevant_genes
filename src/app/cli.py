@@ -22,7 +22,7 @@ def main():
 
     log.info("🔵 Initialising...")
     hgncApi = HgncApi()
-    omimApi = OmimTransformer(".files/omim_genemap2_march_2023.txt", f"{output_dir}/omim_processed.tsv")
+    omimApi = OmimTransformer("files/omim_genemap2_march_2023.txt", f"{output_dir}/omim_processed.tsv")
     panelApi = PanelApi()
     genesApi = GeneApi()
     panelFilter = PanelFilter(Config.EXCLUDE_PANELS)
@@ -33,7 +33,7 @@ def main():
 
     log.info("🔵 Starting processing...")
     results = process.execute()
-    CombinedDto.write_to_combined_file(f"{output_dir}/output.tsv", results)
+    CombinedDto.write_to_combined_file(f"{output_dir}/results.tsv", results)
     log.info(f"🟢 Processing complete.")
 
 

@@ -20,5 +20,3 @@ coverage.xml
 .hypothesis
 .snakemake
 results
-.cache
-.files
