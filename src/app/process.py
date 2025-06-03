@@ -31,7 +31,6 @@ class Process:
         log.info(f"🟢 Found {len(hgnc_records)} HGNC records, {len(omim_records)} OMIM records, and {len(gene_panels)} gene panels")
 
         combined_records = CombinedDto.combine(hgnc_records, omim_records, gene_panels)
-        CombinedDto.write_to_combined_file(os.path.join(self.config.WORK_DIR, "combined_hgnc_omim_panelapp.tsv"), combined_records)
 
         log.info(f"🔵 Combined records: {len(combined_records)}")
         return combined_records
