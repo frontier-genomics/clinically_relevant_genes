@@ -4,7 +4,7 @@ from app.combined.CombinedDto import CombinedDto, GenePanelsDto
 from app.common.config import Config
 from app.hgnc.HgncApi import HgncApi
 from app.hgnc.HgncDto import HgncDto
-from app.omim.OmimFile import OmimFile
+from app.omim.OmimDto import OmimDto
 from app.omim.OmimApi import OmimApi
 from app.panelapp.GenePanelsProcessor import GenePanelsProcessor
 
@@ -23,7 +23,7 @@ class Process:
         HgncDto.write_tv(os.path.join(self.config.WORK_DIR, "hgnc.tsv"), hgnc_records)
 
         omim_records = self.imim_transformer.transform()
-        OmimFile.write_tsv(os.path.join(self.config.WORK_DIR, "omim.tsv"), omim_records)
+        OmimDto.write_tsv(os.path.join(self.config.WORK_DIR, "omim.tsv"), omim_records)
 
         gene_panels = self.gene_panels_processor.process()
         GenePanelsDto.write_tsv(os.path.join(self.config.WORK_DIR, "panelapp_gene_panels_combined.tsv"), gene_panels)
