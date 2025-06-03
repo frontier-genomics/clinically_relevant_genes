@@ -4,7 +4,7 @@ from app.combined.CombinedDto import CombinedDto, GenePanelsDto
 from app.common.config import Config
 from app.hgnc.HgncApi import HgncApi
 from app.hgnc.HgncDto import HgncDto
-from app.omim.OmimDto import OmimDto
+from app.omim.OmimFile import OmimFile
 from app.omim.OmimApi import OmimApi
 from app.panelapp.GenePanelsProcessor import GenePanelsProcessor
 
@@ -20,13 +20,13 @@ class Process:
 
     def execute(self) -> list[CombinedDto]:
         hgnc_records = self.hgnc_api.download()
-        HgncDto.write_to_file(os.path.join(self.config.WORK_DIR, "hgnc.tsv"), hgnc_records)
+        HgncDto.write_tv(os.path.join(self.config.WORK_DIR, "hgnc.tsv"), hgnc_records)
 
         omim_records = self.imim_transformer.transform()
-        OmimDto.write_to_file(os.path.join(self.config.WORK_DIR, "omim.tsv"), omim_records)
+        OmimFile.write_tsv(os.path.join(self.config.WORK_DIR, "omim.tsv"), omim_records)
 
         gene_panels = self.gene_panels_processor.process()
-        GenePanelsDto.write_to_file(os.path.join(self.config.WORK_DIR, "panelapp_gene_panels_combined.csv"), gene_panels)
+        GenePanelsDto.write_tsv(os.path.join(self.config.WORK_DIR, "panelapp_gene_panels_combined.tsv"), gene_panels)
 
         log.info(f"🟢 Found {len(hgnc_records)} HGNC records, {len(omim_records)} OMIM records, and {len(gene_panels)} gene panels")
 

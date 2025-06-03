@@ -85,7 +85,7 @@ class GenePanelsDto:
         return list(duplicates)
 
     @staticmethod
-    def read_from_csv(filename) -> list["GenePanelsDto"]:
+    def read_tsv(filename:str) -> list["GenePanelsDto"]:
         rows = []
         with open(filename, "r", encoding="utf-8") as file:
             reader = csv.reader(file, delimiter="\t")
@@ -95,7 +95,7 @@ class GenePanelsDto:
         return rows
 
     @staticmethod
-    def write_to_file(filename: str, results: list["GenePanelsDto"]):
+    def write_tsv(filename: str, results: list["GenePanelsDto"]):
         with open(filename, "w", newline="", encoding="utf-8") as file:
             writer = csv.writer(file, delimiter="\t")
             writer.writerow(["hgnc_id", "gene_symbol", "hgnc_symbol", "ensembl_gene_id", "confidence_level", "panels"])

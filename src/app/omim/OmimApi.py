@@ -92,7 +92,10 @@ class OmimApi:
 
         # Convert the DataFrame to a list of OmimDto
         dto_list = [
-            OmimDto(mim_number=row["mim_number"], approved_gene_symbol=row["approved_gene_symbol"], entrez_gene_id=row["entrez_gene_id"], ensembl_gene_id=row["ensembl_gene_id"])
+            OmimDto(mim_number=row["mim_number"], 
+                    approved_gene_symbol=row["approved_gene_symbol"], 
+                    entrez_gene_id=row["entrez_gene_id"], 
+                    ensembl_gene_id=row["ensembl_gene_id"])
             for _, row in final_list[output_columns].iterrows()
         ]
 

@@ -34,7 +34,7 @@ class HgncDto:
     pubmed_id: Optional[str]
 
     @staticmethod
-    def read_from_file(file_path: str) -> list["HgncDto"]:
+    def read_tsv(file_path: str) -> list["HgncDto"]:
         items = []
         with open(file_path, newline="", encoding="utf-8") as f:
             reader = csv.DictReader(f, delimiter="\t")
@@ -44,7 +44,7 @@ class HgncDto:
         return items
 
     @staticmethod
-    def write_to_file(file_path: str, items: List["HgncDto"]):
+    def write_tv(file_path: str, items: List["HgncDto"]):
         with open(file_path, "w", newline="", encoding="utf-8") as f:
             writer = csv.DictWriter(f, fieldnames=list(HgncDto.__annotations__.keys()), delimiter="\t")
             writer.writeheader()
