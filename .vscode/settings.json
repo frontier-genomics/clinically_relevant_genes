@@ -12,5 +12,5 @@
   "python.analysis.languageServerMode": "light",
   "python.analysis.typeCheckingMode":"strict",
 
-  "pylint.args": ["--disable=C0111", "--max-line-length=120"]
+  "pylint.args": ["--disable=C0111", "--disable=C0301", "--max-line-length=120"]
 }

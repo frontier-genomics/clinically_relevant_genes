@@ -1,9 +1,9 @@
+from datetime import datetime
 import csv
 import os
 import shutil
 import tempfile
 import pytest
-from datetime import datetime
 from app.panelapp.GeneDto import GeneDto
 from app.panelapp.PanelDto import PanelDto
 
@@ -15,7 +15,7 @@ def temp_dir_fixture():
     shutil.rmtree(temp_dir)  # Cleanup after tests
 
 
-def test_panels_can_be_written_to_a_file(temp_dir_fixture: str, panel_builder) -> None:
+def test_panels_can_be_written_to_a_file(temp_dir_fixture: str) -> None:
     # arrange
     test_file = os.path.join(temp_dir_fixture, 'test_panels_write.tsv')
     now1 = str(datetime.now())
@@ -29,7 +29,7 @@ def test_panels_can_be_written_to_a_file(temp_dir_fixture: str, panel_builder) -
     PanelDto.write_to_csv(test_file, panels)
 
     # assert
-    with open(test_file, 'r') as file:
+    with open(test_file, 'r',encoding='utf-8') as file:
         reader = csv.reader(file, delimiter='\t')
         header = next(reader)
         row1 = next(reader)
@@ -99,7 +99,7 @@ def test_genes_can_be_written_to_a_file(temp_dir_fixture: str) -> None:
     GeneDto.write_to_csv(test_file, genes)
 
     # assert
-    with open(test_file, 'r') as file:
+    with open(test_file, 'r', encoding='utf-8') as file:
         reader = csv.reader(file, delimiter='\t')
         header = next(reader)
         row1 = next(reader)
