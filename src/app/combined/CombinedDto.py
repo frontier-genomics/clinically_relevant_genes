@@ -8,13 +8,14 @@ from app.panelapp.GenePanelsDto import GenePanelsDto
 
 log = logging.getLogger(__name__)
 
+
 @dataclass
 class CombinedDto(HgncDto):
     in_omim: Optional[bool] = False
     in_hgnc: Optional[bool] = False
 
     @staticmethod
-    def combine(hgnc_records:list[HgncDto], omim_records:list[OmimDto], gene_panels:list[GenePanelsDto])->list["CombinedDto"]:
+    def combine(hgnc_records: list[HgncDto], omim_records: list[OmimDto], gene_panels: list[GenePanelsDto]) -> list["CombinedDto"]:
         log.debug("Combining")
         omim_entrez_ids = {x.entrez_gene_id for x in omim_records if x.entrez_gene_id}
         omim_ensembl_gene_ids = {x.ensembl_gene_id for x in omim_records if x.ensembl_gene_id}
@@ -41,8 +42,8 @@ class CombinedDto(HgncDto):
     def write_to_combined_file(file_path: str, items: list["CombinedDto"]):
         # Collect all field names from the dataclass, including inherited fields
         fieldnames = [f.name for f in fields(CombinedDto)]
-        with open(file_path, 'w', newline='', encoding='utf-8') as f:
-            writer = csv.DictWriter(f, fieldnames=fieldnames, delimiter='\t')
+        with open(file_path, "w", newline="", encoding="utf-8") as f:
+            writer = csv.DictWriter(f, fieldnames=fieldnames, delimiter="\t")
             writer.writeheader()
             for item in items:
                 writer.writerow(asdict(item))

@@ -25,15 +25,13 @@ Credit to the `Genomics England PanelApp`
 
 - To execute
 ```sh
+# Simplest
 python -m app.cli
-```
 
-- The log level can be configured via the `LOG_LEVEL` env var
-```sh
+# Adjjust log levels
 LOG_LEVEL=DEBUG python -m app.cli
 LOG_LEVEL=INFO python -m app.cli
 ```
-
 
 - To execute the tests using `pytest`
 ```sh
@@ -49,6 +47,12 @@ coverage report
 coverage lcov -o coverage.xml
 coverage html
 ```
+
+- Format code
+```sh
+ruff format .
+```
+
 - Show coverage in vscode
 - press Ctrl+Shift+P → Coverage Gutters: Display Coverage
 

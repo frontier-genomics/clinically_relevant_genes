@@ -5,8 +5,8 @@ from .HgncDto import HgncDto
 
 log = logging.getLogger(__name__)
 
-class HgncApi:
 
+class HgncApi:
     @staticmethod
     def download() -> list[HgncDto]:
         url = "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt"

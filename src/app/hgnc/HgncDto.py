@@ -34,19 +34,19 @@ class HgncDto:
     pubmed_id: Optional[str]
 
     @staticmethod
-    def read_from_file(file_path: str)->list["HgncDto"]:
+    def read_from_file(file_path: str) -> list["HgncDto"]:
         items = []
-        with open(file_path, newline='', encoding='utf-8') as f:
-            reader = csv.DictReader(f, delimiter='\t')
+        with open(file_path, newline="", encoding="utf-8") as f:
+            reader = csv.DictReader(f, delimiter="\t")
             for row in reader:
                 gene_data = {field: row.get(field) for field in HgncDto.__annotations__}
                 items.append(HgncDto(**gene_data))
         return items
-    
+
     @staticmethod
     def write_to_file(file_path: str, items: List["HgncDto"]):
-        with open(file_path, 'w', newline='', encoding='utf-8') as f:
-            writer = csv.DictWriter(f, fieldnames=list(HgncDto.__annotations__.keys()), delimiter='\t')
+        with open(file_path, "w", newline="", encoding="utf-8") as f:
+            writer = csv.DictWriter(f, fieldnames=list(HgncDto.__annotations__.keys()), delimiter="\t")
             writer.writeheader()
             for item in items:
                 writer.writerow(asdict(item))

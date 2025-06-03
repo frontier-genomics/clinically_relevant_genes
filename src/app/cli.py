@@ -10,6 +10,7 @@ from .panelapp.PanelApi import PanelApi
 from .panelapp.PanelFilter import PanelFilter
 from .panelapp.GenePanelsProcessor import GenePanelsProcessor
 from .process import Process
+
 log = logging.getLogger(__name__)
 
 
@@ -33,7 +34,7 @@ def main():
     log.info("🟢 Initialisation complete.")
 
     log.info("🔵 Starting processing...")
-    results=process.execute()
+    results = process.execute()
     CombinedDto.write_to_combined_file(os.path.join(config.RESULTS_DIR, "results.tsv"), results)
     log.info("🟢 Processing complete.")
 

@@ -2,12 +2,10 @@ class Config:
     BASE_URL = "https://panelapp.genomicsengland.co.uk"
 
     # Expression used to filter panels
-    EXCLUDE_PANELS = ['susceptibility',
-                      'predisposition', 'covid', 'additional', 'viral']
+    EXCLUDE_PANELS = ["susceptibility", "predisposition", "covid", "additional", "viral"]
 
     # Expression used to filter genes
-    EXCLUDE_GENES = [
-        'Other - please specifiy in evaluation comments', 'Unknown']
+    EXCLUDE_GENES = ["Other - please specifiy in evaluation comments", "Unknown"]
 
     # Confidence Level
     # Per https://prod-media-panelapp.genomicsengland.co.uk/media/files/PanelApp_User_Guide.pdf
@@ -20,4 +18,4 @@ class Config:
     CONFIDENCE_LEVEL = "3"
 
     RESULTS_DIR: str = "results"
-    WORK_DIR:str = f"{RESULTS_DIR}/work"
+    WORK_DIR: str = f"{RESULTS_DIR}/work"

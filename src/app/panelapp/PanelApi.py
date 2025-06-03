@@ -7,7 +7,8 @@ from .PanelDto import PanelDto
 
 log = logging.getLogger(__name__)
 
-class PanelApi():
+
+class PanelApi:
     def __init__(self):
         self.cache_file = ".cache/panels.json"
         os.makedirs(os.path.dirname(self.cache_file), exist_ok=True)
@@ -19,8 +20,8 @@ class PanelApi():
             self.__write_to_cache(data)
         else:
             log.debug("🟡 Cache hit for panel api")
-            
-        records = self.__read_from_cache()   
+
+        records = self.__read_from_cache()
 
         return [PanelDto.read_from_json(item) for item in records]
 

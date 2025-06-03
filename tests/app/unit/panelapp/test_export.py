@@ -17,34 +17,34 @@ def temp_dir_fixture():
 
 def test_panels_can_be_written_to_a_file(temp_dir_fixture: str) -> None:
     # arrange
-    test_file = os.path.join(temp_dir_fixture, 'test_panels_write.tsv')
+    test_file = os.path.join(temp_dir_fixture, "test_panels_write.tsv")
     now1 = str(datetime.now())
     now2 = str(datetime.now())
     panels = [
-        PanelDto(1, 'name1', 'x', '1', now1),
-        PanelDto(2, 'name2', 'x', '1', now2),
+        PanelDto(1, "name1", "x", "1", now1),
+        PanelDto(2, "name2", "x", "1", now2),
     ]
 
     # act
     PanelDto.write_tsv(test_file, panels)
 
     # assert
-    with open(test_file, 'r',encoding='utf-8') as file:
-        reader = csv.reader(file, delimiter='\t')
+    with open(test_file, "r", encoding="utf-8") as file:
+        reader = csv.reader(file, delimiter="\t")
         header = next(reader)
         row1 = next(reader)
         row2 = next(reader)
         assert header == ["id", "name", "status", "version", "version_created", "disease_group", "disease_sub_group"]
-        assert row1 == ["1", 'name1', 'x', '1', now1, '', '']
-        assert row2 == ["2", 'name2', 'x', '1', now2, '', '']
+        assert row1 == ["1", "name1", "x", "1", now1, "", ""]
+        assert row2 == ["2", "name2", "x", "1", now2, "", ""]
 
 
-def test_panels_can_be_written_to_a_file_and_read_back(temp_dir_fixture:str):
+def test_panels_can_be_written_to_a_file_and_read_back(temp_dir_fixture: str):
     # arrange
-    test_file = os.path.join(temp_dir_fixture, 'test_panels_write_read.tsv')
+    test_file = os.path.join(temp_dir_fixture, "test_panels_write_read.tsv")
     panels = [
-        PanelDto(1, 'name1', 'x', '1', str(datetime.now())),
-        PanelDto(2, 'name2', 'x', '1', str(datetime.now())),
+        PanelDto(1, "name1", "x", "1", str(datetime.now())),
+        PanelDto(2, "name2", "x", "1", str(datetime.now())),
     ]
 
     # act
@@ -62,12 +62,10 @@ def test_panels_can_be_written_to_a_file_and_read_back(temp_dir_fixture:str):
 
 def test_genes_can_be_written_to_a_file_and_read_back(temp_dir_fixture: str) -> None:
     # arrange
-    test_file = os.path.join(temp_dir_fixture, 'test_genes_write_read.tsv')
+    test_file = os.path.join(temp_dir_fixture, "test_genes_write_read.tsv")
     genes = [
-        GeneDto(1, 'hgnc_id_1', 'gene_symbol_1',
-                'hgnc_symbol_1', 'ensemble_id_1', 'location_1', 'mode_1'),
-        GeneDto(2, 'hgnc_id_2', 'gene_symbol_2',
-                'hgnc_symbol_2', 'ensemble_id_2', 'location_2', 'mode_2'),
+        GeneDto(1, "hgnc_id_1", "gene_symbol_1", "hgnc_symbol_1", "ensemble_id_1", "location_1", "mode_1"),
+        GeneDto(2, "hgnc_id_2", "gene_symbol_2", "hgnc_symbol_2", "ensemble_id_2", "location_2", "mode_2"),
     ]
 
     # act
@@ -89,21 +87,21 @@ def test_genes_can_be_written_to_a_file_and_read_back(temp_dir_fixture: str) -> 
 
 def test_genes_can_be_written_to_a_file(temp_dir_fixture: str) -> None:
     # arrange
-    test_file = os.path.join(temp_dir_fixture, 'test_genes.tsv')
+    test_file = os.path.join(temp_dir_fixture, "test_genes.tsv")
     genes = [
-        GeneDto(1, 'hgnc_id_1', 'gene_symbol_1','hgnc_symbol_1', 'ensembl_gene_id_1', 'location_1', 'mode_1'),
-        GeneDto(2, 'hgnc_id_2', 'gene_symbol_2','hgnc_symbol_2', 'ensembl_gene_id_2', 'location_2', 'mode_2'),
+        GeneDto(1, "hgnc_id_1", "gene_symbol_1", "hgnc_symbol_1", "ensembl_gene_id_1", "location_1", "mode_1"),
+        GeneDto(2, "hgnc_id_2", "gene_symbol_2", "hgnc_symbol_2", "ensembl_gene_id_2", "location_2", "mode_2"),
     ]
 
     # act
     GeneDto.write_tsv(test_file, genes)
 
     # assert
-    with open(test_file, 'r', encoding='utf-8') as file:
-        reader = csv.reader(file, delimiter='\t')
+    with open(test_file, "r", encoding="utf-8") as file:
+        reader = csv.reader(file, delimiter="\t")
         header = next(reader)
         row1 = next(reader)
         row2 = next(reader)
-        assert header == ['panel_id', 'hgnc_id', 'gene_symbol','hgnc_symbol', 'ensembl_gene_id', 'location', 'mode']
-        assert row1 == ['1', 'hgnc_id_1', 'gene_symbol_1','hgnc_symbol_1', 'ensembl_gene_id_1', 'location_1', 'mode_1']
-        assert row2 == ['2', 'hgnc_id_2', 'gene_symbol_2','hgnc_symbol_2', 'ensembl_gene_id_2', 'location_2', 'mode_2']
+        assert header == ["panel_id", "hgnc_id", "gene_symbol", "hgnc_symbol", "ensembl_gene_id", "location", "mode"]
+        assert row1 == ["1", "hgnc_id_1", "gene_symbol_1", "hgnc_symbol_1", "ensembl_gene_id_1", "location_1", "mode_1"]
+        assert row2 == ["2", "hgnc_id_2", "gene_symbol_2", "hgnc_symbol_2", "ensembl_gene_id_2", "location_2", "mode_2"]

@@ -22,6 +22,6 @@ def test_api_return_result():
     assert gene.hgnc_id == "HGNC:4982"
     assert gene.gene_symbol == "HMBS"
     assert gene.hgnc_symbol == "HMBS"
-    assert gene.ensembl_gene_id =="ENSG00000256269"
+    assert gene.ensembl_gene_id == "ENSG00000256269"
     assert gene.location == "11:119084866-119093549"
     assert gene.mode == "MONOALLELIC, autosomal or pseudoautosomal, imprinted status unknown"

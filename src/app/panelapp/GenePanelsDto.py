@@ -9,6 +9,7 @@ from .PanelDto import PanelDto
 
 log = logging.getLogger(__name__)
 
+
 @dataclass
 class GenePanelsDto:
     hgnc_id: str
@@ -16,8 +17,8 @@ class GenePanelsDto:
     hgnc_symbol: str
     ensembl_gene_id: str
     confidence_level: str
-    panels:str
-    
+    panels: str
+
     @staticmethod
     def combine(panels: list[PanelDto], genes: list[GeneDto]) -> list["GenePanelsDto"]:
         if not panels or not genes:
@@ -42,7 +43,7 @@ class GenePanelsDto:
 
             # log a warning if the gene_symbol is not the same for all genes in the group
             if any(g.gene_symbol != representative.gene_symbol for g in grouped_genes):
-                gene_symbol_list = ', '.join(g.gene_symbol for g in grouped_genes)
+                gene_symbol_list = ", ".join(g.gene_symbol for g in grouped_genes)
                 log.warning(f"⚠️ Warning: Mismatched gene symbols for {hgnc_id} ({gene_symbol_list}). Using {representative.gene_symbol} as representative.")
 
             # Collect all matching panel IDs from the group
@@ -57,21 +58,21 @@ class GenePanelsDto:
                 hgnc_symbol=hgnc_symbol,
                 ensembl_gene_id=ensembl_id,
                 confidence_level=Config.CONFIDENCE_LEVEL,
-                panels=";".join(str(pid) for pid in sorted(panel_ids))
+                panels=";".join(str(pid) for pid in sorted(panel_ids)),
             )
             results.append(result)
 
         # Sort results
         results.sort(key=lambda r: (r.hgnc_id, r.ensembl_gene_id, r.hgnc_symbol))
-        
-        # Ensure no duplicates are present     
+
+        # Ensure no duplicates are present
         duplicates = GenePanelsDto.get_duplicates(results)
-        if(len(duplicates)==0):
+        if len(duplicates) == 0:
             return results
         for duplicate in duplicates:
             log.error(f"⚠️ Duplicate found for hgnc_id: {duplicate}")
         raise ValueError(f"⚠️ Found {len(duplicates)} duplicate results")
-        
+
     @staticmethod
     def get_duplicates(results: list["GenePanelsDto"]) -> list[str]:
         seen = set()
@@ -82,12 +83,12 @@ class GenePanelsDto:
             else:
                 seen.add(result.hgnc_id)
         return list(duplicates)
-    
+
     @staticmethod
     def read_from_csv(filename) -> list["GenePanelsDto"]:
         rows = []
-        with open(filename, 'r', encoding='utf-8') as file:
-            reader = csv.reader(file, delimiter='\t')
+        with open(filename, "r", encoding="utf-8") as file:
+            reader = csv.reader(file, delimiter="\t")
             next(reader)  # skip header
             for row in reader:
                 rows.append(GenePanelsDto(row[0], row[1], row[2], row[3], row[4], row[5]))
@@ -95,12 +96,11 @@ class GenePanelsDto:
 
     @staticmethod
     def write_to_file(filename: str, results: list["GenePanelsDto"]):
-        with open(filename, 'w', newline='', encoding='utf-8') as file:
-            writer = csv.writer(file, delimiter='\t')
+        with open(filename, "w", newline="", encoding="utf-8") as file:
+            writer = csv.writer(file, delimiter="\t")
             writer.writerow(["hgnc_id", "gene_symbol", "hgnc_symbol", "ensembl_gene_id", "confidence_level", "panels"])
             for _ in results:
                 writer.writerow([_.hgnc_id, _.gene_symbol, _.hgnc_symbol, _.ensembl_gene_id, _.confidence_level, _.panels])
-
 
     @staticmethod
     def create(gene: GeneDto, panels: list[PanelDto]) -> "GenePanelsDto":
@@ -110,7 +110,5 @@ class GenePanelsDto:
             hgnc_symbol=gene.hgnc_symbol,
             ensembl_gene_id=gene.ensembl_gene_id,
             confidence_level=Config.CONFIDENCE_LEVEL,
-            panels=";".join(str(panel.id) for panel in panels)
+            panels=";".join(str(panel.id) for panel in panels),
         )
-    
-
