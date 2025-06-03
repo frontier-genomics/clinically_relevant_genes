@@ -5,20 +5,21 @@ from .OmimEntry import OmimEntry
 class OmimTransformer:
     def __init__(self, entries: List[OmimEntry]):
         self.entries:list[OmimEntry] = entries
-
+    
+    # https://www.omim.org/help/faq
+    # Brackets, "[ ]", indicate "nondiseases," mainly genetic variations that lead to apparently abnormal laboratory test values (e.g., dysalbuminemic euthyroidal hyperthyroxinemia).
+    # Braces, "{ }", indicate mutations that contribute to susceptibility to multifactorial disorders (e.g., diabetes, asthma) or to susceptibility to infection (e.g., malaria).
+    # A question mark, "?", before the phenotype name indicates that the relationship between the phenotype and gene is provisional. More details about this relationship are provided in the comment field of the map and in the gene and phenotype OMIM entries.
     def filter_on_phenotype(self):
-        filtered :list[OmimEntry]= []
-        for item in self.entries:
-            remove_item = False
-            for phenotype in item.phenotypes.split(';'):
-                if item.phenotypes.strip() == '' or '?' in phenotype or '[' in phenotype or ']' in phenotype or '{' in phenotype or '}' in phenotype:
-                    remove_item = True
-                    break
-            if not remove_item:
-                filtered.append(item)
-        self.entries = filtered
+        self.entries = [
+            item for item in self.entries
+            if item.phenotypes.strip() != '' and not any(
+                char in phenotype for phenotype in item.phenotypes.split(';')
+                for char in ['?', '[', ']', '{', '}']
+            )
+        ]
         return self
-
+    
     def get_unique_genes(self):
         seen = set()
         unique = []
@@ -37,7 +38,7 @@ class OmimTransformer:
     def filter_with_ids(self):
         self.entries = [
             item for item in self.entries
-            if item.entrez_gene_id and item.entrez_gene_id.lower() != 'null' or item.ensembl_gene_id != ''
+            if len(item.entrez_gene_id) > 0 or len(item.ensembl_gene_id)>0
         ]
         return self
 

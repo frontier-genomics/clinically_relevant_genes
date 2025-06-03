@@ -6,6 +6,7 @@ import pytest
 from typing import Any
 from app.hgnc.HgncDto import HgncDto
 from app.omim.OmimDto import OmimDto
+from app.omim.OmimEntry import OmimEntry
 from app.panelapp.GeneDto import GeneDto
 from app.panelapp.PanelDto import PanelDto
 from app.panelapp.GenePanelsDto import GenePanelsDto
@@ -100,5 +101,30 @@ def gene_panels_dto_builder():
         defaults = dict(hgnc_id=random_str(), gene_symbol=random_str(), hgnc_symbol=random_str(), ensembl_gene_id=random_str(), confidence_level=random_str(), panels=random_str())
         defaults.update(overrides)
         return GenePanelsDto(**defaults)
+
+    return _factory
+
+
+@pytest.fixture
+def omim_entry_builder():
+    def _factory(**overrides: Any) -> OmimEntry:
+        defaults = dict(
+            mim_number=random_str(),
+            approved_gene_symbol=random_str(),
+            entrez_gene_id=random_str(),
+            ensembl_gene_id=random_str(),
+            phenotypes="Some disease",
+            chromosome="1",
+            genomic_position_start="1000",
+            genomic_position_end="2000",
+            gene_name="Gene",
+            gene_symbols="GENE",
+            cyto_location="1p36",
+            computed_cyto_location="1p36.3",
+            comments="",
+            mouse_gene_symbol_id="MGI:123456"
+        )
+        defaults.update(overrides)
+        return OmimEntry(**defaults)
 
     return _factory
