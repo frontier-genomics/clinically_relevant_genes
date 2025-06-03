@@ -23,13 +23,7 @@ Credit to the `Genomics England PanelApp`
 
 ## Executing in a python environment
 
-- To execute the `snakemake` process run the below command. 
-```sh
-snakemake --delete-all-output --cores 1
-snakemake --cores 4
-```
-
-- To execute the equivalent without snakemake
+- To execute
 ```sh
 python -m app.cli
 ```

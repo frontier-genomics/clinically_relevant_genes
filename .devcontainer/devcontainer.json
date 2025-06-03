@@ -17,7 +17,6 @@
 				"ryanluker.vscode-coverage-gutters",
 				"ms-python.black-formatter",
 				"mechatroner.rainbow-csv",
-				"snakemake.snakemake-lang",
 				"ms-python.pylint"
 			]
 		}
