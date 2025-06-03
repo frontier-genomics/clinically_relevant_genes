@@ -25,9 +25,9 @@ class PanelDto:
         )
 
     @staticmethod
-    def read_from_csv(filename:str) -> list["PanelDto"]:
+    def read_tsv(filename:str) -> list["PanelDto"]:
         rows = []
-        with open(filename, 'r') as file:
+        with open(filename, 'r', encoding='utf-8') as file:
             reader = csv.reader(file, delimiter='\t')
             next(reader)  # skip header
             for row in reader:
@@ -35,8 +35,8 @@ class PanelDto:
         return rows
 
     @staticmethod
-    def write_to_csv(filename: str, panels: list["PanelDto"]):
-        with open(filename, 'w', newline='') as file:
+    def write_tsv(filename: str, panels: list["PanelDto"]):
+        with open(filename, 'w', newline='', encoding='utf-8') as file:
             writer = csv.writer(file, delimiter='\t')
             writer.writerow(["id", "name", "status", "version", "version_created", "disease_group", "disease_sub_group"])
             for _ in panels:

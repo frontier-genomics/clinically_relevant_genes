@@ -2,7 +2,7 @@ import logging
 import os
 import json
 import requests
-from ..config import Config
+from app.common.config import Config
 from .GeneDto import GeneDto
 
 log = logging.getLogger(__name__)

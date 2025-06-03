@@ -29,7 +29,7 @@ class GeneDto:
         )
 
     @staticmethod
-    def read_from_csv(filename :str) -> list["GeneDto"]:
+    def read_tsv(filename :str) -> list["GeneDto"]:
         rows = []
         with open(filename, 'r') as file:
             reader = csv.reader(file, delimiter='\t')
@@ -39,7 +39,7 @@ class GeneDto:
         return rows
 
     @staticmethod
-    def write_to_csv(filename: str, genes: list["GeneDto"]):
+    def write_tsv(filename: str, genes: list["GeneDto"]):
         with open(filename, 'w', newline='') as file:
             writer = csv.writer(file, delimiter='\t')
             writer.writerow(["panel_id", "hgnc_id", "gene_symbol", "hgnc_symbol", "ensembl_gene_id", "location", "mode"])

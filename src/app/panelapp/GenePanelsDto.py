@@ -3,7 +3,7 @@ import logging
 from collections import defaultdict
 from dataclasses import dataclass
 
-from app.config import Config
+from app.common.config import Config
 from .GeneDto import GeneDto
 from .PanelDto import PanelDto
 
@@ -86,7 +86,7 @@ class GenePanelsDto:
     @staticmethod
     def read_from_csv(filename) -> list["GenePanelsDto"]:
         rows = []
-        with open(filename, 'r') as file:
+        with open(filename, 'r', encoding='utf-8') as file:
             reader = csv.reader(file, delimiter='\t')
             next(reader)  # skip header
             for row in reader:
@@ -94,8 +94,8 @@ class GenePanelsDto:
         return rows
 
     @staticmethod
-    def write_to_csv(filename: str, results: list["GenePanelsDto"]):
-        with open(filename, 'w', newline='') as file:
+    def write_to_file(filename: str, results: list["GenePanelsDto"]):
+        with open(filename, 'w', newline='', encoding='utf-8') as file:
             writer = csv.writer(file, delimiter='\t')
             writer.writerow(["hgnc_id", "gene_symbol", "hgnc_symbol", "ensembl_gene_id", "confidence_level", "panels"])
             for _ in results:

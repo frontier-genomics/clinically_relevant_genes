@@ -4,22 +4,19 @@ from .OmimDto import OmimDto
 
 log = logging.getLogger(__name__)
 
-class OmimTransformer:
-    # init with input file
-    def __init__(self,input_file: str, output_file: str):
+class OmimApi:
+    def __init__(self,input_file: str):
         self.input_file = input_file
-        self.output_file = output_file
 
     def transform(self) -> list[OmimDto]:
         input_file = self.input_file
-        output_file = self.output_file
-        log.debug("Transforming %s to %s", input_file, output_file)
+        log.debug("Transforming %s", input_file)
 
         # Check if input file exists and has no comments
         # Comments can be stripped with:
         # grep -v ^# omim_genemap2_march_2023.txt > omim_genemap2_march_2023_tmp1.txt
         
-        with open(input_file, "r") as f:
+        with open(input_file, "r",encoding='utf-8') as f:
             for i, line in enumerate(f, 1):
                 if line.lstrip().startswith("#"):
                     raise Exception(f"Input file contains a comment line starting with '#' at line {i}")
@@ -92,6 +89,16 @@ class OmimTransformer:
         output_columns = ["mim_number", "approved_gene_symbol", "entrez_gene_id", "ensembl_gene_id"]
 
         log.debug("Processed OMIM data with %s records", len(final_list))
-        final_list[output_columns].to_csv(output_file, index=False)
 
-        return OmimDto.read_from_file(output_file)
+        # Convert the DataFrame to a list of OmimDto
+        dto_list = [
+            OmimDto(
+            mim_number=row["mim_number"],
+            approved_gene_symbol=row["approved_gene_symbol"],
+            entrez_gene_id=row["entrez_gene_id"],
+            ensembl_gene_id=row["ensembl_gene_id"]
+            )
+            for _, row in final_list[output_columns].iterrows()
+        ]
+
+        return dto_list

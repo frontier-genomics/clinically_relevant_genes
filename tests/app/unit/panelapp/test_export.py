@@ -26,7 +26,7 @@ def test_panels_can_be_written_to_a_file(temp_dir_fixture: str) -> None:
     ]
 
     # act
-    PanelDto.write_to_csv(test_file, panels)
+    PanelDto.write_tsv(test_file, panels)
 
     # assert
     with open(test_file, 'r',encoding='utf-8') as file:
@@ -48,8 +48,8 @@ def test_panels_can_be_written_to_a_file_and_read_back(temp_dir_fixture:str):
     ]
 
     # act
-    PanelDto.write_to_csv(test_file, panels)
-    results = PanelDto.read_from_csv(test_file)
+    PanelDto.write_tsv(test_file, panels)
+    results = PanelDto.read_tsv(test_file)
     print(results)
 
     # assert
@@ -71,8 +71,8 @@ def test_genes_can_be_written_to_a_file_and_read_back(temp_dir_fixture: str) -> 
     ]
 
     # act
-    GeneDto.write_to_csv(test_file, genes)
-    results = GeneDto.read_from_csv(test_file)
+    GeneDto.write_tsv(test_file, genes)
+    results = GeneDto.read_tsv(test_file)
     print(results)
 
     # assert
@@ -96,7 +96,7 @@ def test_genes_can_be_written_to_a_file(temp_dir_fixture: str) -> None:
     ]
 
     # act
-    GeneDto.write_to_csv(test_file, genes)
+    GeneDto.write_tsv(test_file, genes)
 
     # assert
     with open(test_file, 'r', encoding='utf-8') as file:
