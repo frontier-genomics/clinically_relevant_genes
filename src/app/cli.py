@@ -24,7 +24,7 @@ def main():
     os.makedirs(config.RESULTS_DIR, exist_ok=True)
 
     hgnc_api = HgncApi()
-    omim_api = OmimApi("files/omim_genemap2_march_2023.txt")
+    omim_api = OmimApi(config, "files/omim_genemap2_march_2023.txt")
     panel_api = PanelApi()
     gene_api = GeneApi()
     panel_filter = PanelFilter(Config.EXCLUDE_PANELS)
