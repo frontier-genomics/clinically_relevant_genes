@@ -1,4 +1,47 @@
 from app.omim.OmimTransformer import OmimTransformer
+# todo consolidate with test cases
+
+# filter_on_having_phenotype
+
+def test_filter_on_having_phenotype_when_phenotype_present(omim_entry_builder):
+    valid = omim_entry_builder(phenotypes="x")
+    assert len(OmimTransformer([valid]).filter_on_having_phenotype().entries) == 1
+
+def test_filter_on_having_phenotype_when_phenotype_absent(omim_entry_builder):
+    valid = omim_entry_builder(phenotypes="")
+    assert len(OmimTransformer([valid]).filter_on_having_phenotype().entries) == 0
+
+def test_filter_on_having_phenotype_when_phenotype_whitespace(omim_entry_builder):
+    valid = omim_entry_builder(phenotypes=" ")
+    assert len(OmimTransformer([valid]).filter_on_having_phenotype().entries) == 0
+
+def test_filter_on_having_phenotype_when_phenotype_none(omim_entry_builder):
+    valid = omim_entry_builder(phenotypes=None)
+    assert len(OmimTransformer([valid]).filter_on_having_phenotype().entries) == 0
+
+# filter_on_provisional_phenotype
+
+def test_filter_on_provisional_phenotype_when_phenotype_is_provisional(omim_entry_builder):
+    valid = omim_entry_builder(phenotypes="?X")
+    assert len(OmimTransformer([valid]).filter_on_provisional_phenotype().entries) == 0
+
+def test_filter_on_provisional_phenotype_when_phenotype_is_nondisease_and_provisional(omim_entry_builder):
+    valid = omim_entry_builder(phenotypes="[?X]")
+    assert len(OmimTransformer([valid]).filter_on_provisional_phenotype().entries) == 0
+
+def test_filter_on_provisional_phenotype_when_phenotype_is_multifactorial_and_provisional(omim_entry_builder):
+    valid = omim_entry_builder(phenotypes="{?X}")
+    assert len(OmimTransformer([valid]).filter_on_provisional_phenotype().entries) == 0
+
+def test_filter_on_provisional_phenotype_when_second_phenotype_is_provisional(omim_entry_builder):
+    valid = omim_entry_builder(phenotypes="X; ?Y")
+    assert len(OmimTransformer([valid]).filter_on_provisional_phenotype().entries) == 0
+
+def test_filter_on_provisional_phenotype_when_third_phenotype_is_provisional(omim_entry_builder):
+    valid = omim_entry_builder(phenotypes="X; Y; ?Y")
+    assert len(OmimTransformer([valid]).filter_on_provisional_phenotype().entries) == 0
+
+# filter_on_all
 
 def test_filter_on_phenotype_with_mixed_entries(omim_entry_builder):
     valid = omim_entry_builder(phenotypes="Some disease")
@@ -6,12 +49,16 @@ def test_filter_on_phenotype_with_mixed_entries(omim_entry_builder):
     uncertain = omim_entry_builder(phenotypes="?Uncertain")
     nondisease = omim_entry_builder(phenotypes="[Non-disease]")
     multifactorial = omim_entry_builder(phenotypes="{Multifactorial}")
-    mixed = omim_entry_builder(phenotypes="Some disease; ?Uncertain")
+    mixed = omim_entry_builder(phenotypes="A; ?Uncertain")
+    multifactorial_2 = omim_entry_builder(phenotypes="Some other disease; {Multifactorial2}")
+    mixed_second_is_both = omim_entry_builder(phenotypes="B; [?Uncertain]")
+    mixed_second_is_both_other = omim_entry_builder(phenotypes="C; {?Uncertain}")
 
-    entries = [valid, empty, uncertain, nondisease, multifactorial, mixed]
+    entries = [valid, empty, uncertain, nondisease,
+               multifactorial, multifactorial_2,
+               mixed, mixed_second_is_both, mixed_second_is_both_other]
 
-    transformer = OmimTransformer(entries)
-    result = transformer.filter_on_phenotype().entries
+    result = OmimTransformer(entries).filter_on_all().entries
 
     assert len(result) == 1
     assert result[0].phenotypes == "Some disease"

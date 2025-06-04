@@ -17,7 +17,7 @@ class OmimApi:
             .clean()
             .read()
             .to_transformer()
-            .filter_on_phenotype()
+            .filter_on_all()
             .get_unique_genes()
             .filter_with_ids()
             .to_dtos()
