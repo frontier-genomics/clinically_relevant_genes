@@ -12,78 +12,51 @@ class OmimTransformer:
     # see
     # https://www.omim.org/help/faq
     def filter_on_all(self):
-        log.info("Filtering on all criteria")
+        logging.debug("Filtering on all entries")
         (self.filter_on_having_phenotype()
-            .filter_on_provisional_phenotype()
-            .filter_on_nondisease_phenotype()
-            .filter_on_susceptibility_phenotype())
+            .filter_on_phenotype(['?','[','{']))
         return self
 
     def filter_on_having_phenotype(self):
         self.log_before()
-
-        kept_entries = []
-        removed_entries = []
-
+        after = []
         for item in self.entries:
             if item.phenotypes and len(item.phenotypes.strip()) > 0:
-                kept_entries.append(item)
+                after.append(item)
             else:
-                removed_entries.append(item)
-
-        for item in removed_entries:
-            logging.debug(f"❌ Removed due to missing phenotype: {item}")
-
-        self.entries = kept_entries
+                logging.debug(f"❌ Removed due to missing phenotype: {item}")
+        self.entries = after
         self.log_after()
         return self
 
-    # Braces, "{ }", indicate mutations that contribute to susceptibility to multifactorial disorders (e.g., diabetes, asthma) or to susceptibility to infection (e.g., malaria).
-    def filter_on_susceptibility_phenotype(self):
+    def filter_on_phenotype(self, disallowed_prefixes: list[str]) -> None:
         self.log_before()
-        self.filter_on_phenotype_starts_with(['{'])
-        self.log_after()
-        return self
-
-    # A question mark, "?", before the phenotype name indicates that the relationship between the phenotype and gene is provisional. More details about this relationship are provided in the comment field of the map and in the gene and phenotype OMIM entries.
-    def filter_on_provisional_phenotype(self):
-        self.log_before()
-        self.filter_on_phenotype_starts_with(['?','[?','{?'])
-        self.log_after()
-        return self
-
-    # Brackets, "[ ]", indicate "nondiseases," mainly genetic variations that lead to apparently abnormal laboratory test values (e.g., dysalbuminemic euthyroidal hyperthyroxinemia).
-    def filter_on_nondisease_phenotype(self):
-        self.log_before()
-        self.filter_on_phenotype_starts_with(['['])
-        self.log_after()
-        return self
-
-    def filter_on_phenotype_starts_with(self, disallowed_prefixes: list[str]) -> None:
         before = self.entries
-        after = [
-            item for item in self.entries
-            if item.phenotypes.strip() != '' and not any(
-                phenotype.strip().startswith(prefix)
-                for phenotype in item.phenotypes.split(';')
-                for prefix in disallowed_prefixes
+        after = []
+
+        for item in self.entries:
+            if not item.phenotypes or len(item.phenotypes.strip()) == 0:
+                logging.debug(f"Removed due to missing phenotype: {item}")
+                continue
+
+            log.debug(f"Examining phenotypes: {item.phenotypes}")
+
+            phenotypes = item.phenotypes.split(';')
+            # Check if any phenotype is allowed (does not start with disallowed prefixes)
+            allowed = any(
+                not any(phenotype.strip().startswith(disallowed_prefix) for disallowed_prefix in disallowed_prefixes)
+                for phenotype in phenotypes
             )
-        ]
+
+            if allowed:
+                logging.debug(f"Keeping phenotype: {item.phenotypes}")
+                after.append(item)
+            else:
+                logging.debug(f"Removed due to all phenotypes disallowed: {item.phenotypes}")
+
         self.entries = after
         self.log_removed_phenotypes(before, disallowed_prefixes, after)
-
-    def filter_on_phenotype_contains(self, disallowed_prefixes: list[str]) -> None:
-        before = self.entries
-        after = [
-            item for item in self.entries
-            if item.phenotypes.strip() != '' and not any(
-                prefix in phenotype.strip()
-                for phenotype in item.phenotypes.split(';')
-                for prefix in disallowed_prefixes
-            )
-        ]
-        self.entries = after
-        self.log_removed_phenotypes(before, disallowed_prefixes, after)
+        self.log_after()
 
     @staticmethod
     def log_removed_phenotypes(before_entries: list, disallowed_prefixes:list, after_entries: list) -> None:
