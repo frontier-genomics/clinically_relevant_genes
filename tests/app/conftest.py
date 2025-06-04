@@ -11,11 +11,18 @@ from app.panelapp.GeneDto import GeneDto
 from app.panelapp.PanelDto import PanelDto
 from app.panelapp.GenePanelsDto import GenePanelsDto
 
+import logging
 
-@staticmethod
+
+def pytest_configure(config):
+    logging.basicConfig(
+        level=logging.DEBUG,
+        format="%(asctime)s - %(levelname)s - %(message)s"
+    )
+
+
 def random_str(length: int = 8) -> str:
     return "".join(random.choices(string.ascii_letters + string.digits, k=length))
-
 
 @pytest.fixture
 def gene_builder():
