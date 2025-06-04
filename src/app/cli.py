@@ -15,11 +15,16 @@ log = logging.getLogger(__name__)
 
 
 def main():
-    log_level = os.environ.get("LOG_LEVEL", "INFO").upper()
-    logging.basicConfig(level=getattr(logging, log_level))
-
     log.info("🔵 Initialising...")
     config = Config()
+
+    log_level = os.environ.get("LOG_LEVEL", "INFO").upper()
+    logging.basicConfig(
+        level=getattr(logging, log_level),
+        filename=os.path.join(config.RESULTS_DIR, "log.txt"),
+        filemode="w",
+        format="%(asctime)s - %(levelname)s - %(module)s - %(message)s"
+    )
     os.makedirs(config.WORK_DIR, exist_ok=True)
     os.makedirs(config.RESULTS_DIR, exist_ok=True)
 
