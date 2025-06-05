@@ -1,9 +1,11 @@
-from datetime import datetime
 import csv
 import os
 import shutil
 import tempfile
+from datetime import datetime
+
 import pytest
+
 from app.panelapp.GeneDto import GeneDto
 from app.panelapp.PanelDto import PanelDto
 

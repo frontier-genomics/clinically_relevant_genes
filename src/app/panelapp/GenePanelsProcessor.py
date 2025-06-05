@@ -1,12 +1,13 @@
 import logging
 import os
+
 from app.common.config import Config
-from .PanelFilter import PanelFilter
-from .PanelApi import PanelApi
+from .GeneApi import GeneApi
 from .GeneDto import GeneDto
 from .GeneFilter import GeneFilter
-from .GeneApi import GeneApi
 from .GenePanelsDto import GenePanelsDto, PanelDto
+from .PanelApi import PanelApi
+from .PanelFilter import PanelFilter
 
 log = logging.getLogger(__name__)
 

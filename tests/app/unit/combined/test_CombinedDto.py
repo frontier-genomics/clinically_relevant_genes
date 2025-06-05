@@ -1,4 +1,5 @@
 from typing import Callable, List
+
 from app.combined.CombinedDto import CombinedDto
 from app.hgnc.HgncDto import HgncDto
 from app.omim.OmimDto import OmimDto

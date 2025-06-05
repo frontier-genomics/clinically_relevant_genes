@@ -2,6 +2,7 @@ import csv
 from dataclasses import asdict, dataclass
 from typing import List
 
+
 @dataclass
 class OmimDto:
     mim_number: str
@@ -16,7 +17,7 @@ class OmimDto:
             reader = csv.DictReader(f, delimiter="\t")
             if reader.fieldnames != required_fields:
                 raise ValueError(f"Incorrect fields. {reader.fieldnames} do not match fields {required_fields}")
-            instances :list[OmimDto] = []
+            instances: list[OmimDto] = []
             for row in reader:
                 for field in required_fields:
                     if row[field].strip() == "":

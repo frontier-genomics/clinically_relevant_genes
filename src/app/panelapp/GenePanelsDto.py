@@ -85,7 +85,7 @@ class GenePanelsDto:
         return list(duplicates)
 
     @staticmethod
-    def read_tsv(filename:str) -> list["GenePanelsDto"]:
+    def read_tsv(filename: str) -> list["GenePanelsDto"]:
         rows = []
         with open(filename, "r", encoding="utf-8") as file:
             reader = csv.reader(file, delimiter="\t")

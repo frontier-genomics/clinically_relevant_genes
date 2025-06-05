@@ -1,5 +1,6 @@
 import dataclasses
 import json
+
 from app.panelapp.PanelApi import PanelApi
 
 

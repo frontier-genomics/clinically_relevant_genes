@@ -1,4 +1,6 @@
 from app.omim.OmimTransformer import OmimTransformer
+
+
 # todo consolidate with test cases
 
 # filter_on_all
@@ -11,12 +13,13 @@ def test_filter_on_valid_phenotypes(omim_entry_builder):
     valid5 = omim_entry_builder(phenotypes="E; {?E}")
     valid6 = omim_entry_builder(phenotypes="{F}; {?F}; F")
 
-    entries = [valid1, valid2, valid3,valid4, valid5, valid6]
+    entries = [valid1, valid2, valid3, valid4, valid5, valid6]
 
     result = OmimTransformer(entries).filter_on_all().entries
 
-    assert len(result) ==len(entries)
+    assert len(result) == len(entries)
     assert result == entries
+
 
 def test_filter_on_phenotype_with_invalid_entries(omim_entry_builder):
     invalid1 = omim_entry_builder(phenotypes="")
@@ -24,11 +27,12 @@ def test_filter_on_phenotype_with_invalid_entries(omim_entry_builder):
     invalid3 = omim_entry_builder(phenotypes="[X]")
     invalid4 = omim_entry_builder(phenotypes="{X}")
 
-    entries = [invalid1,invalid2,invalid3,invalid4]
+    entries = [invalid1, invalid2, invalid3, invalid4]
 
     result = OmimTransformer(entries).filter_on_all().entries
 
     assert len(result) == 0
+
 
 def test_filter_on_valid_phenotypes_with_suspect_inheritance_model(omim_entry_builder):
     # In this example the phenotype is valid but the mode of inheritance is suspect
@@ -68,6 +72,7 @@ def test_get_unique_genes_removes_duplicates(omim_entry_builder):
     assert len(result) == 2
     assert entry1 in result
     assert entry3 in result
+
 
 def test_filter_with_ids_filters_empty_ids(omim_entry_builder):
     valid_entry_1 = omim_entry_builder(entrez_gene_id="123", ensembl_gene_id="")

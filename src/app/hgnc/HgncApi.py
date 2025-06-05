@@ -1,6 +1,8 @@
 import logging
 import os
+
 import requests
+
 from .HgncDto import HgncDto
 
 log = logging.getLogger(__name__)
@@ -15,7 +17,7 @@ class HgncApi:
             log.debug(f"Cache hit, using existing file: {file}")
         else:
             log.debug("Cache miss, downloading...")
-            response = requests.get(url,timeout=60)
+            response = requests.get(url, timeout=60)
             response.raise_for_status()
             with open(file, "wb") as f:
                 f.write(response.content)

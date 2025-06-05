@@ -6,23 +6,24 @@ from .OmimEntry import OmimEntry
 
 log = logging.getLogger(__name__)
 
+
 class OmimTransformer:
     def __init__(self, entries: List[OmimEntry]):
-        self.entries:list[OmimEntry] = entries
+        self.entries: list[OmimEntry] = entries
 
     # see
     # https://www.omim.org/help/faq
     def filter_on_all(self):
-        (self.filter_on_phenotype(['?','[','{']))
+        (self.filter_on_phenotype(['?', '[', '{']))
         return self
 
     def filter_on_phenotype(self, disallowed_prefixes: list[str]) -> None:
         logging.info("Filtering on phenotypes")
         after = []
-        i=0
+        i = 0
         distinct_inheritance = []
         for item in self.entries:
-            i=i+1
+            i = i + 1
             logging.debug("Processing row %s with phenotypes '%s'", i, item.phenotypes)
             if not item.phenotypes or len(item.phenotypes.strip()) == 0:
                 logging.debug(f"❌ Removed due to missing phenotype: {item}")
@@ -72,7 +73,7 @@ class OmimTransformer:
         logging.info("Filtering with IDs")
         self.entries = [
             item for item in self.entries
-            if len(item.entrez_gene_id) > 0 or len(item.ensembl_gene_id)>0
+            if len(item.entrez_gene_id) > 0 or len(item.ensembl_gene_id) > 0
         ]
         log.info(f"Remaining entries: {len(self.entries)}")
         return self

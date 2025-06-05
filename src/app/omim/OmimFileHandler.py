@@ -4,6 +4,7 @@ import logging
 from .OmimEntry import OmimEntry
 from .OmimTransformer import OmimTransformer
 
+
 class OmimFileHandler:
     def __init__(self, input_file: str, output_file: str):
         self.input_file = input_file
@@ -15,13 +16,13 @@ class OmimFileHandler:
             lines = f.readlines()
 
         cleaned = []
-        i=1
+        i = 1
         for line in lines:
             if line.lstrip().startswith('#'):
-                logging.debug("Skipping line: %s: %s", i,line.strip())
+                logging.debug("Skipping line: %s: %s", i, line.strip())
             else:
                 cleaned.append(line)
-            i=i+1
+            i = i + 1
         with open(self.output_file, 'w', encoding='utf-8') as f:
             f.writelines(cleaned)
 

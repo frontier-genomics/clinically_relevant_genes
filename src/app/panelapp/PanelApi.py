@@ -1,7 +1,9 @@
+import json
 import logging
 import os
-import json
+
 import requests
+
 from app.common.config import Config
 from .PanelDto import PanelDto
 
@@ -27,13 +29,13 @@ class PanelApi:
 
     def __read_from_cache(self):
         log.debug(f"Reading from cache file: {self.cache_file}")
-        with open(self.cache_file, "r",encoding='utf-8') as f:
+        with open(self.cache_file, "r", encoding='utf-8') as f:
             records = json.load(f)
         return records
 
     def __write_to_cache(self, raw_data):
         log.debug(f"Writing to cache file: {self.cache_file}")
-        with open(self.cache_file, "w",encoding='utf-8') as f:
+        with open(self.cache_file, "w", encoding='utf-8') as f:
             json.dump(raw_data, f, indent=2)
 
     def __is_cached(self):

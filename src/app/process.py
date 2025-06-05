@@ -1,11 +1,12 @@
 import logging
 import os
+
 from app.combined.CombinedDto import CombinedDto, GenePanelsDto
 from app.common.config import Config
 from app.hgnc.HgncApi import HgncApi
 from app.hgnc.HgncDto import HgncDto
-from app.omim.OmimDto import OmimDto
 from app.omim.OmimApi import OmimApi
+from app.omim.OmimDto import OmimDto
 from app.panelapp.GenePanelsProcessor import GenePanelsProcessor
 
 log = logging.getLogger(__name__)
