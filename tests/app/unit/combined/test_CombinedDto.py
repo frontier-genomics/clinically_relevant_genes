@@ -25,7 +25,7 @@ def test_in_omim_flag_on_entrez_id(hgnc_dto_builder: Callable[..., HgncDto], omi
     # assert
     assert len(combined) == 1
     assert combined[0].in_omim is True  # 101 Found
-    assert combined[0].in_panelappuk is False  # No GenePanels provided
+    assert combined[0].in_panelapp_uk is False  # No GenePanels provided
 
 
 def test_in_omim_flag_on_ensembl_gene_id(hgnc_dto_builder: Callable[..., HgncDto], omim_dto_builder: Callable[..., OmimDto]) -> None:
@@ -47,7 +47,7 @@ def test_in_omim_flag_on_ensembl_gene_id(hgnc_dto_builder: Callable[..., HgncDto
     # assert
     assert len(combined) == 1
     assert combined[0].in_omim is True  # 101 Found
-    assert combined[0].in_panelappuk is False  # No GenePanels provided
+    assert combined[0].in_panelapp_uk is False  # No GenePanels provided
 
 
 def test_in_panel_flag_on_hgnc_id(hgnc_dto_builder: Callable[..., HgncDto], gene_panels_dto_builder: Callable[..., GenePanelsDto]) -> None:
@@ -68,7 +68,7 @@ def test_in_panel_flag_on_hgnc_id(hgnc_dto_builder: Callable[..., HgncDto], gene
 
     # assert
     assert len(combined) == 1
-    assert combined[0].in_panelappuk is True  # 101 Found
+    assert combined[0].in_panelapp_uk is True  # 101 Found
     assert combined[0].in_omim is False  # No Omim data provided
 
 
@@ -89,7 +89,7 @@ def test_in_panel_flag_on_ensembl_gene_id(hgnc_dto_builder: Callable[..., HgncDt
     combined: List[CombinedDto] = CombinedDto.combine(hgnc, omim, genePanels)
 
     # assert
-    assert combined[0].in_panelappuk is True  # 101 Found
+    assert combined[0].in_panelapp_uk is True  # 101 Found
     assert combined[0].in_omim is False
 
 
@@ -103,4 +103,4 @@ def test_combine_no_matches() -> None:
     combined: List[CombinedDto] = CombinedDto.combine(hgnc_records, [], [])
     for item in combined:
         assert item.in_omim is False
-        assert item.in_panelappuk is False
+        assert item.in_panelapp_uk is False
