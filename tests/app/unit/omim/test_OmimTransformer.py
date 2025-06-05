@@ -3,28 +3,42 @@ from app.omim.OmimTransformer import OmimTransformer
 
 # filter_on_all
 
-def test_filter_on_phenotype_with_mixed_entries(omim_entry_builder):
+def test_filter_on_valid_phenotypes(omim_entry_builder):
     valid1 = omim_entry_builder(phenotypes="A")
-    valid2 = omim_entry_builder(phenotypes="B; ?Uncertain")
-    valid3 = omim_entry_builder(phenotypes="C; {Multifactorial2}")
-    valid4 = omim_entry_builder(phenotypes="D; [?Uncertain]")
-    valid5 = omim_entry_builder(phenotypes="E; {?Uncertain}")
+    valid2 = omim_entry_builder(phenotypes="B; ?B")
+    valid3 = omim_entry_builder(phenotypes="C; {C}")
+    valid4 = omim_entry_builder(phenotypes="D; [?D]")
+    valid5 = omim_entry_builder(phenotypes="E; {?E}")
+    valid6 = omim_entry_builder(phenotypes="{F}; {?F}; F")
 
-    empty = omim_entry_builder(phenotypes="")
-    uncertain = omim_entry_builder(phenotypes="?Uncertain")
-    nondisease = omim_entry_builder(phenotypes="[Non-disease]")
-    multifactorial = omim_entry_builder(phenotypes="{Multifactorial}")
-
-    entries = [valid1, valid2, valid3,valid4, valid5, empty,uncertain,nondisease,multifactorial]
+    entries = [valid1, valid2, valid3,valid4, valid5, valid6]
 
     result = OmimTransformer(entries).filter_on_all().entries
 
-    assert len(result) == 5
-    assert result[0].phenotypes == "A"
-    assert result[1].phenotypes == "B; ?Uncertain"
-    assert result[2].phenotypes == "C; {Multifactorial2}"
-    assert result[3].phenotypes == "D; [?Uncertain]"
-    assert result[4].phenotypes == "E; {?Uncertain}"
+    assert len(result) ==len(entries)
+    assert result == entries
+
+def test_filter_on_phenotype_with_invalid_entries(omim_entry_builder):
+    invalid1 = omim_entry_builder(phenotypes="")
+    invalid2 = omim_entry_builder(phenotypes="?X")
+    invalid3 = omim_entry_builder(phenotypes="[X]")
+    invalid4 = omim_entry_builder(phenotypes="{X}")
+
+    entries = [invalid1,invalid2,invalid3,invalid4]
+
+    result = OmimTransformer(entries).filter_on_all().entries
+
+    assert len(result) == 0
+
+def test_filter_on_valid_phenotypes_with_suspect_inheritance_model(omim_entry_builder):
+    # In this example the phenotype is valid but the mode of inheritance is suspect
+    # Confirmed with Himanshu that this record should be included
+    # https://www.omim.org/entry/600593
+    valid1 = omim_entry_builder(phenotypes="Craniosynostosis, Adelaide type, 600593 (2), ?Autosomal dominant")
+    entries = [valid1]
+    result = OmimTransformer(entries).filter_on_all().entries
+    assert len(result) == 1
+
 
 def test_get_unique_genes_removes_duplicates(omim_entry_builder):
     # Unique entry

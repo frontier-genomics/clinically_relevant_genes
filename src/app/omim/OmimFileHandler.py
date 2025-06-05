@@ -1,4 +1,6 @@
 import csv
+import logging
+
 from .OmimEntry import OmimEntry
 from .OmimTransformer import OmimTransformer
 
@@ -12,8 +14,14 @@ class OmimFileHandler:
         with open(self.input_file, 'r', encoding='utf-8') as f:
             lines = f.readlines()
 
-        cleaned = [line for line in lines if not line.lstrip().startswith('#')]
-
+        cleaned = []
+        i=1
+        for line in lines:
+            if line.lstrip().startswith('#'):
+                logging.debug("Skipping line: %s: %s", i,line.strip())
+            else:
+                cleaned.append(line)
+            i=i+1
         with open(self.output_file, 'w', encoding='utf-8') as f:
             f.writelines(cleaned)
 
