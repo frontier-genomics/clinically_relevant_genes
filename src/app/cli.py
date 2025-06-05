@@ -1,14 +1,15 @@
 import logging
 import os
+
+from .combined.CombinedDto import CombinedDto
 from .common.config import Config
 from .hgnc.HgncApi import HgncApi
 from .omim.OmimApi import OmimApi
-from .combined.CombinedDto import CombinedDto
 from .panelapp.GeneApi import GeneApi
 from .panelapp.GeneFilter import GeneFilter
+from .panelapp.GenePanelsProcessor import GenePanelsProcessor
 from .panelapp.PanelApi import PanelApi
 from .panelapp.PanelFilter import PanelFilter
-from .panelapp.GenePanelsProcessor import GenePanelsProcessor
 from .process import Process
 
 log = logging.getLogger(__name__)
