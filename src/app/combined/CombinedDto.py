@@ -13,7 +13,7 @@ log = logging.getLogger(__name__)
 @dataclass
 class CombinedDto(HgncDto):
     in_omim: Optional[bool] = False
-    in_hgnc: Optional[bool] = False
+    in_panelappuk: Optional[bool] = False
 
     @staticmethod
     def combine(hgnc_records: list[HgncDto], omim_records: list[OmimDto], gene_panels: list[GenePanelsDto]) -> list["CombinedDto"]:
@@ -24,17 +24,17 @@ class CombinedDto(HgncDto):
         hgnc_ensemble_gene_ids = {x.ensembl_gene_id for x in gene_panels if x.ensembl_gene_id}
 
         results: list[CombinedDto] = []
-        for hgnc_record in hgnc_records:
+        for record in hgnc_records:
             in_omim: bool = False
-            in_hgnc: bool = False
+            in_panelappuk: bool = False
             # Check if the record is in OMIM
-            if hgnc_record.entrez_id in omim_entrez_ids or hgnc_record.ensembl_gene_id in omim_ensembl_gene_ids:
+            if record.entrez_id in omim_entrez_ids or record.ensembl_gene_id in omim_ensembl_gene_ids:
                 in_omim = True
             # Check if the record is in PanelApp
-            if hgnc_record.hgnc_id in hgnc_hgnc_ids or hgnc_record.ensembl_gene_id in hgnc_ensemble_gene_ids:
-                in_hgnc = True
-            result = CombinedDto(**asdict(hgnc_record), in_omim=in_omim, in_hgnc=in_hgnc)
-            if in_hgnc or in_omim:
+            if record.hgnc_id in hgnc_hgnc_ids or record.ensembl_gene_id in hgnc_ensemble_gene_ids:
+                in_panelappuk = True
+            result = CombinedDto(**asdict(record), in_omim=in_omim, in_panelappuk=in_panelappuk)
+            if in_panelappuk or in_omim:
                 log.debug(f"Found in both OMIM and PanelApp: {result.hgnc_id} - {result.symbol}")
                 results.append(result)
         return results
