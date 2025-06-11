@@ -18,6 +18,8 @@ log = logging.getLogger(__name__)
 def main():
     log.info("🔵 Initialising...")
     config = Config()
+    os.makedirs(config.WORK_DIR, exist_ok=True)
+    os.makedirs(config.RESULTS_DIR, exist_ok=True)
 
     log_level = os.environ.get("LOG_LEVEL", "INFO").upper()
     logging.basicConfig(
@@ -26,8 +28,6 @@ def main():
         filemode="w",
         format="%(asctime)s - %(levelname)s - %(module)s - %(message)s"
     )
-    os.makedirs(config.WORK_DIR, exist_ok=True)
-    os.makedirs(config.RESULTS_DIR, exist_ok=True)
 
     hgnc_api = HgncApi()
     omim_api = OmimApi(config, "files/omim_genemap2_march_2023.txt")
