@@ -3,9 +3,9 @@ import logging
 from dataclasses import asdict, dataclass, fields
 from typing import Optional
 
-from app.hgnc.HgncDto import HgncDto
-from app.omim.OmimDto import OmimDto
-from app.panelapp.GenePanelsDto import GenePanelsDto
+from hgnc.HgncDto import HgncDto
+from omim.OmimDto import OmimDto
+from panelapp.GenePanelsDto import GenePanelsDto
 
 log = logging.getLogger(__name__)
 

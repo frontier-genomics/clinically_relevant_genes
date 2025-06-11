@@ -1,7 +1,7 @@
 import logging
 import os
 
-from app.common.config import Config
+from common.config import Config
 from .GeneApi import GeneApi
 from .GeneDto import GeneDto
 from .GeneFilter import GeneFilter

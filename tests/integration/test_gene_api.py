@@ -1,7 +1,7 @@
 import dataclasses
 import json
 
-from app.panelapp.GeneApi import GeneApi
+from panelapp.GeneApi import GeneApi
 
 
 def test_api_return_result():

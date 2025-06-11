@@ -2,5 +2,5 @@
 
 set -e
 
-docker build --target=tests -t genes:integration-tests .
-docker run genes:integration-tests bash -c "python -m pytest"
+docker build --target=tests -t clinicially_relevant_genes:integration-tests .
+docker run clinicially_relevant_genes:integration-tests bash -c "python -m pytest"

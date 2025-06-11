@@ -1,4 +1,4 @@
-from app.panelapp.PanelDto import PanelDto
+from panelapp.PanelDto import PanelDto
 
 
 def test_panel_can_be_parsed():

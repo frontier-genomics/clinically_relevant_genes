@@ -7,12 +7,12 @@ from typing import Any
 
 import pytest
 
-from app.hgnc.HgncDto import HgncDto
-from app.omim.OmimDto import OmimDto
-from app.omim.OmimEntry import OmimEntry
-from app.panelapp.GeneDto import GeneDto
-from app.panelapp.GenePanelsDto import GenePanelsDto
-from app.panelapp.PanelDto import PanelDto
+from hgnc.HgncDto import HgncDto
+from omim.OmimDto import OmimDto
+from omim.OmimEntry import OmimEntry
+from panelapp.GeneDto import GeneDto
+from panelapp.GenePanelsDto import GenePanelsDto
+from panelapp.PanelDto import PanelDto
 
 
 def pytest_configure(config):

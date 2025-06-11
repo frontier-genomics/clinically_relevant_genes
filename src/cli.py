@@ -24,9 +24,11 @@ def main():
     log_level = os.environ.get("LOG_LEVEL", "INFO").upper()
     logging.basicConfig(
         level=getattr(logging, log_level),
-        filename=os.path.join(config.RESULTS_DIR, "log.txt"),
-        filemode="w",
-        format="%(asctime)s - %(levelname)s - %(module)s - %(message)s"
+        format="%(asctime)s - %(levelname)s - %(module)s - %(message)s",
+        handlers=[
+            logging.FileHandler(os.path.join(config.RESULTS_DIR, "log.txt"), mode='w'),
+            logging.StreamHandler()  # This sends logs to the console
+        ]
     )
 
     hgnc_api = HgncApi()

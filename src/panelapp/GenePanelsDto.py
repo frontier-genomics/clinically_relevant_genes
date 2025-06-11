@@ -3,7 +3,7 @@ import logging
 from collections import defaultdict
 from dataclasses import dataclass
 
-from app.common.config import Config
+from common.config import Config
 from .GeneDto import GeneDto
 from .PanelDto import PanelDto
 

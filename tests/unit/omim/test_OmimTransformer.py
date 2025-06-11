@@ -1,4 +1,4 @@
-from app.omim.OmimTransformer import OmimTransformer
+from omim.OmimTransformer import OmimTransformer
 
 
 # todo consolidate with test cases

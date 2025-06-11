@@ -26,11 +26,11 @@ Credit to the `Genomics England PanelApp`
 - To execute
 ```sh
 # Simplest
-python -m app.cli
+python -m src.cli
 
-# Adjjust log levels
-LOG_LEVEL=DEBUG python -m app.cli
-LOG_LEVEL=INFO python -m app.cli
+# Adjust log levels
+LOG_LEVEL=DEBUG python -m src.cli
+LOG_LEVEL=INFO python -m src.cli
 ```
 
 - To execute the tests using `pytest`
