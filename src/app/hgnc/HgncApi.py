@@ -1,5 +1,6 @@
 import logging
 import os
+from datetime import datetime
 
 import requests
 
@@ -14,9 +15,10 @@ class HgncApi:
         url = "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt"
         file = os.path.join(".cache", f"hgnc.tsv")
         if os.path.exists(file) and os.path.getsize(file) > 0:
-            log.debug(f"Cache hit, using existing file: {file}")
+            date_accessed = datetime.fromtimestamp(os.path.getmtime(file))
+            log.info(f"Loading from {file} cached at {date_accessed}")
         else:
-            log.debug("Cache miss, downloading...")
+            log.debug("Downloading...")
             response = requests.get(url, timeout=60)
             response.raise_for_status()
             with open(file, "wb") as f:
