@@ -1,6 +1,7 @@
 import json
 import logging
 import os
+from datetime import datetime
 
 import requests
 
@@ -28,7 +29,8 @@ class PanelApi:
         return [PanelDto.read_from_json(item) for item in records]
 
     def __read_from_cache(self):
-        log.debug(f"Reading from cache file: {self.cache_file}")
+        date_accessed = datetime.fromtimestamp(os.path.getmtime(self.cache_file))
+        log.info(f"Reading from cache file: {self.cache_file}, cached at {date_accessed}")
         with open(self.cache_file, "r", encoding='utf-8') as f:
             records = json.load(f)
         return records

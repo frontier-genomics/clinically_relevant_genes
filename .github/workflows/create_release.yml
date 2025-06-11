@@ -47,6 +47,12 @@ jobs:
           name: results
           path: results
 
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: work
+          path: results/work
+
       - name: Generate version number
         id: tag_version
         uses: anothrNick/github-tag-action@1.73.0

@@ -1,9 +1,12 @@
 import csv
 import logging
+import os
+from datetime import datetime
 
 from .OmimEntry import OmimEntry
 from .OmimTransformer import OmimTransformer
 
+log = logging.getLogger(__name__)
 
 class OmimFileHandler:
     def __init__(self, input_file: str, output_file: str):
@@ -12,6 +15,8 @@ class OmimFileHandler:
         self.entries: list[OmimEntry] = []
 
     def clean(self):
+        date_accessed = datetime.fromtimestamp(os.path.getmtime(self.input_file))
+        log.info(f"Reading from {self.input_file} cached at {date_accessed}")
         with open(self.input_file, 'r', encoding='utf-8') as f:
             lines = f.readlines()
 

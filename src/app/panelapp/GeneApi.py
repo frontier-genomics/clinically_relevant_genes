@@ -1,6 +1,7 @@
 import json
 import logging
 import os
+from datetime import datetime
 
 import requests
 
@@ -51,7 +52,8 @@ class GeneApi:
         return os.path.exists(cache_file) and os.path.getsize(cache_file) > 0
 
     def __read_from_cache(self, cache_file: str) -> list[dict]:
-        log.debug(f"Reading from cache file: {cache_file}")
+        date_accessed = datetime.fromtimestamp(os.path.getmtime(cache_file))
+        log.info(f"Reading from cache file: {cache_file} cached at {date_accessed}")
         with open(cache_file, "r") as f:
             return json.load(f)
 
