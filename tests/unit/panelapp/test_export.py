@@ -6,8 +6,8 @@ from datetime import datetime
 
 import pytest
 
-from app.panelapp.GeneDto import GeneDto
-from app.panelapp.PanelDto import PanelDto
+from panelapp.GeneDto import GeneDto
+from panelapp.PanelDto import PanelDto
 
 
 @pytest.fixture

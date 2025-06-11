@@ -1,8 +1,8 @@
 import dataclasses
 import json
 
-from app.common.config import Config
-from app.panelapp.GenePanelsDto import GenePanelsDto
+from common.config import Config
+from panelapp.GenePanelsDto import GenePanelsDto
 
 
 def test_validate_duplicates(result_builder):

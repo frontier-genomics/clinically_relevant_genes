@@ -1,5 +1,5 @@
-from app.common.config import Config
-from app.omim.OmimApi import OmimApi
+from common.config import Config
+from omim.OmimApi import OmimApi
 
 
 def test_api_coverage():

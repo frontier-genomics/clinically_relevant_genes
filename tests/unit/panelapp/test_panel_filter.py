@@ -1,5 +1,5 @@
-from app.panelapp.PanelDto import PanelDto
-from app.panelapp.PanelFilter import PanelFilter
+from panelapp.PanelDto import PanelDto
+from panelapp.PanelFilter import PanelFilter
 
 
 def test_filters_are_not_case_sensitive():

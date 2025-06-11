@@ -31,4 +31,4 @@ ENV PYTHONPATH=src
 WORKDIR /app
 COPY --from=build /app /app
 COPY --from=build /usr/local /usr/local
-ENTRYPOINT ["python", "-m", "app.cli"]
+ENTRYPOINT ["python", "-m", "src.cli"]

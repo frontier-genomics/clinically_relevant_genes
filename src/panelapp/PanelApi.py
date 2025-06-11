@@ -5,7 +5,7 @@ from datetime import datetime
 
 import requests
 
-from app.common.config import Config
+from common.config import Config
 from .PanelDto import PanelDto
 
 log = logging.getLogger(__name__)

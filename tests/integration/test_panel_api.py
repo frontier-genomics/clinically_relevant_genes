@@ -1,7 +1,7 @@
 import dataclasses
 import json
 
-from app.panelapp.PanelApi import PanelApi
+from panelapp.PanelApi import PanelApi
 
 
 def test_fetch_panels_maps_json_to_dto():

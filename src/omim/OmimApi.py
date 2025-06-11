@@ -1,6 +1,6 @@
 import os
 
-from app.common.config import Config
+from common.config import Config
 from .OmimDto import OmimDto
 from .OmimFileHandler import OmimFileHandler
 
