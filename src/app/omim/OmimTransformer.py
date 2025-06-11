@@ -18,7 +18,7 @@ class OmimTransformer:
         return self
 
     def filter_on_phenotype(self, disallowed_prefixes: list[str]) -> None:
-        log.info("\n\nFiltering on phenotypes")
+        log.info("Filtering on phenotypes")
         after = []
         i = 0
         distinct_inheritance = []
