@@ -32,7 +32,7 @@ def main():
     )
 
     hgnc_api = HgncApi()
-    omim_api = OmimApi(config, "files/omim_genemap2_march_2023.txt")
+    omim_api = OmimApi(config, "files/omim_genemap2_june_2025.txt")
     panel_api = PanelApi()
     gene_api = GeneApi()
     panel_filter = PanelFilter(Config.EXCLUDE_PANELS)
